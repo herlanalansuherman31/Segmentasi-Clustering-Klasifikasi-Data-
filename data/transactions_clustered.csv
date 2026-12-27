@@ -1,0 +1,2136 @@
+TransactionAmount,TransactionType,Location,Channel,CustomerAge,CustomerOccupation,TransactionDuration,LoginAttempts,AccountBalance,Cluster,SegmentName
+14.089999999999977,Debit,San Diego,ATM,70,Doctor,81,1,5112.21,1,Older Moderate-Balance
+376.24,Debit,Houston,ATM,68,Doctor,141,1,13758.91,3,Senior High-Balance
+126.29,Debit,Mesa,Online,19,Student,55,1,1122.3499999999997,0,Young Low-Balance
+184.5,Debit,Raleigh,Online,26,Student,25,1,8569.06,2,Mid-Career Growing
+92.15,Debit,Oklahoma City,ATM,18,Student,172,1,781.6799999999998,0,Young Low-Balance
+7.080000000000041,Credit,Seattle,ATM,37,Doctor,139,1,13316.71,3,Senior High-Balance
+171.42,Credit,Indianapolis,Branch,67,Retired,291,1,2796.24,1,Older Moderate-Balance
+106.23,Credit,Detroit,Branch,51,Engineer,86,1,9095.14,3,Senior High-Balance
+815.96,Debit,Nashville,ATM,55,Doctor,120,1,1021.88,1,Older Moderate-Balance
+17.78,Credit,Albuquerque,Online,52,Engineer,59,1,7599.52,2,Mid-Career Growing
+190.02,Debit,Memphis,Online,21,Student,173,1,1528.8100000000004,0,Young Low-Balance
+494.52,Credit,Mesa,Branch,24,Student,111,1,1620.02,0,Young Low-Balance
+781.76,Debit,Memphis,ATM,26,Student,123,1,189.6899999999996,0,Young Low-Balance
+166.99,Debit,Louisville,Online,18,Student,134,1,299.9300000000003,0,Young Low-Balance
+465.45,Debit,Denver,ATM,36,Engineer,129,1,3465.54,0,Young Low-Balance
+555.8,Credit,Austin,Branch,19,Student,158,1,1131.2600000000002,0,Young Low-Balance
+492.93000000000006,Debit,Columbus,Online,39,Engineer,234,1,5109.97,2,Mid-Career Growing
+18.680000000000007,Credit,Albuquerque,Branch,59,Retired,106,1,7948.370000000001,1,Older Moderate-Balance
+71.47999999999999,Credit,Columbus,Online,18,Student,169,1,6568.59,2,Mid-Career Growing
+59.31999999999999,Debit,Los Angeles,Branch,71,Retired,38,1,5750.89,1,Older Moderate-Balance
+85.77000000000001,Debit,Las Vegas,Branch,38,Doctor,93,1,9146.19,2,Mid-Career Growing
+345.84,Debit,Fort Worth,Online,22,Student,142,3,1402.5,0,Young Low-Balance
+145.54,Debit,Raleigh,Online,21,Student,96,1,1930.96,0,Young Low-Balance
+7.490000000000009,Credit,Houston,Online,65,Retired,276,1,3634.67,1,Older Moderate-Balance
+246.93,Debit,Miami,ATM,23,Student,158,5,673.3499999999995,0,Young Low-Balance
+40.31999999999999,Debit,Milwaukee,Branch,37,Engineer,95,1,2686.52,0,Young Low-Balance
+127.45,Debit,Las Vegas,Online,44,Doctor,197,1,1772.06,0,Young Low-Balance
+56.16999999999999,Debit,Detroit,Branch,27,Student,283,1,1351.6900000000005,0,Young Low-Balance
+28.30999999999997,Credit,Miami,Online,59,Doctor,20,1,8334.47,3,Senior High-Balance
+59.120000000000005,Debit,Baltimore,ATM,29,Doctor,257,1,9823.64,2,Mid-Career Growing
+396.44999999999993,Debit,New York,ATM,49,Engineer,168,3,9690.15,3,Senior High-Balance
+877.8100000000001,Debit,Los Angeles,Online,22,Student,150,1,399.0,0,Young Low-Balance
+255.26,Credit,San Francisco,Branch,45,Doctor,50,1,14815.87,3,Senior High-Balance
+124.76,Debit,Seattle,Branch,49,Engineer,45,1,5764.72,1,Older Moderate-Balance
+78.13,Debit,Milwaukee,Branch,26,Student,145,1,900.6100000000001,0,Young Low-Balance
+795.31,Debit,Mesa,ATM,66,Doctor,90,2,7914.88,1,Older Moderate-Balance
+335.63,Debit,Oklahoma City,Online,55,Retired,216,1,1019.39,1,Older Moderate-Balance
+328.47,Debit,San Antonio,ATM,63,Retired,119,1,4323.66,1,Older Moderate-Balance
+34.01999999999998,Debit,Philadelphia,Online,38,Doctor,19,1,14214.48,3,Senior High-Balance
+241.42,Credit,Charlotte,Online,57,Doctor,116,1,13357.02,3,Senior High-Balance
+55.31999999999999,Debit,Tucson,ATM,19,Student,117,1,241.79,0,Young Low-Balance
+304.31,Debit,Louisville,Branch,27,Student,33,1,868.6100000000001,0,Young Low-Balance
+164.49,Debit,Baltimore,Branch,26,Student,75,1,1509.27,0,Young Low-Balance
+510.24,Debit,Oklahoma City,Online,19,Student,105,1,781.6999999999998,0,Young Low-Balance
+626.9,Debit,Denver,Online,26,Student,138,1,265.5100000000002,0,Young Low-Balance
+425.34,Credit,Kansas City,Online,69,Retired,121,1,3907.54,1,Older Moderate-Balance
+85.43,Debit,Virginia Beach,Branch,67,Doctor,145,1,14904.899999999998,3,Senior High-Balance
+169.5,Debit,San Diego,Branch,28,Student,142,1,918.88,0,Young Low-Balance
+104.63,Debit,Omaha,ATM,62,Retired,90,1,4477.78,1,Older Moderate-Balance
+316.95,Debit,Mesa,Branch,25,Student,83,1,1324.0299999999995,0,Young Low-Balance
+60.53999999999999,Credit,Columbus,Branch,57,Retired,52,1,3534.93,1,Older Moderate-Balance
+292.56,Credit,Dallas,Branch,68,Retired,60,1,4638.37,1,Older Moderate-Balance
+386.52,Debit,Indianapolis,Branch,48,Engineer,28,1,5630.61,2,Mid-Career Growing
+112.06999999999998,Debit,Kansas City,Branch,23,Student,51,1,930.2999999999996,0,Young Low-Balance
+263.99,Debit,Dallas,Branch,79,Retired,227,2,4175.02,1,Older Moderate-Balance
+349.64,Debit,Las Vegas,Online,48,Engineer,226,1,6651.62,2,Mid-Career Growing
+601.4,Credit,Philadelphia,Branch,56,Engineer,104,1,8458.29,3,Senior High-Balance
+5.770000000000039,Debit,Charlotte,Online,50,Doctor,124,1,13988.12,3,Senior High-Balance
+201.33,Credit,Nashville,Branch,42,Engineer,186,1,2585.07,0,Young Low-Balance
+298.42,Debit,Indianapolis,Branch,56,Retired,225,1,3014.75,1,Older Moderate-Balance
+521.06,Debit,Albuquerque,Branch,25,Student,128,1,1951.42,0,Young Low-Balance
+117.28000000000002,Credit,Austin,Online,60,Engineer,16,1,3665.77,1,Older Moderate-Balance
+133.55,Debit,Atlanta,ATM,44,Engineer,220,1,3846.28,2,Mid-Career Growing
+143.21,Debit,Dallas,Online,35,Engineer,135,1,6374.82,2,Mid-Career Growing
+24.77000000000001,Debit,Boston,ATM,62,Retired,55,1,5866.01,1,Older Moderate-Balance
+233.92,Credit,Jacksonville,Online,26,Student,280,1,6537.62,2,Mid-Career Growing
+1212.51,Debit,Indianapolis,Branch,20,Student,24,1,605.9499999999998,0,Young Low-Balance
+91.53000000000002,Debit,Milwaukee,Branch,44,Doctor,69,1,14676.05,3,Senior High-Balance
+120.29,Debit,Miami,Branch,19,Student,77,1,1362.39,0,Young Low-Balance
+174.25,Debit,Seattle,Online,50,Doctor,67,1,10528.34,3,Senior High-Balance
+183.71,Debit,Denver,ATM,38,Engineer,102,1,552.52,0,Young Low-Balance
+922.55,Debit,Detroit,ATM,63,Retired,87,1,4715.84,1,Older Moderate-Balance
+259.91,Debit,Denver,Online,49,Doctor,170,1,7176.86,2,Mid-Career Growing
+154.71,Debit,San Diego,Online,34,Doctor,157,1,1523.7200000000005,0,Young Low-Balance
+1340.19,Credit,Austin,Online,54,Engineer,30,1,8654.28,3,Senior High-Balance
+24.56,Debit,Mesa,Branch,64,Doctor,69,1,9869.93,3,Senior High-Balance
+9.610000000000014,Credit,San Diego,Online,58,Doctor,179,1,12883.91,3,Senior High-Balance
+392.96,Debit,Kansas City,Online,24,Student,100,1,791.6499999999996,0,Young Low-Balance
+716.93,Credit,Milwaukee,Online,60,Retired,34,1,4064.02,1,Older Moderate-Balance
+223.85,Debit,Kansas City,ATM,53,Engineer,55,4,2929.91,1,Older Moderate-Balance
+230.66,Debit,Houston,Branch,21,Student,135,1,618.0500000000002,0,Young Low-Balance
+644.17,Debit,San Antonio,ATM,29,Engineer,72,1,1143.52,0,Young Low-Balance
+508.68000000000006,Credit,Mesa,Branch,51,Engineer,127,1,7708.41,2,Mid-Career Growing
+858.63,Credit,San Francisco,Branch,27,Student,185,1,1872.96,0,Young Low-Balance
+25.360000000000014,Debit,Louisville,ATM,57,Engineer,78,1,201.04,1,Older Moderate-Balance
+147.62,Debit,Charlotte,Branch,71,Retired,133,1,2115.8,1,Older Moderate-Balance
+115.02,Debit,San Antonio,Branch,37,Doctor,175,1,7643.66,2,Mid-Career Growing
+383.37,Debit,Fort Worth,Branch,30,Engineer,24,1,8901.93,2,Mid-Career Growing
+196.16,Debit,Virginia Beach,Branch,27,Engineer,146,1,9418.86,2,Mid-Career Growing
+129.94,Debit,Las Vegas,ATM,32,Engineer,235,1,7954.92,2,Mid-Career Growing
+306.9,Debit,Colorado Springs,Online,46,Engineer,51,1,9418.08,3,Senior High-Balance
+114.98,Debit,Seattle,Online,59,Retired,80,1,6144.68,1,Older Moderate-Balance
+756.59,Debit,Sacramento,Branch,27,Student,17,1,420.6499999999997,0,Young Low-Balance
+503.76,Debit,Los Angeles,Online,22,Student,35,1,447.8199999999997,0,Young Low-Balance
+143.03,Debit,San Antonio,ATM,63,Retired,147,1,7981.45,1,Older Moderate-Balance
+254.37,Credit,Dallas,Online,51,Engineer,174,1,8849.26,3,Senior High-Balance
+213.76,Credit,Dallas,ATM,78,Retired,282,1,3528.72,1,Older Moderate-Balance
+327.86,Debit,Fresno,Online,40,Engineer,104,1,480.1599999999999,0,Young Low-Balance
+2.499999999999972,Debit,San Diego,Online,47,Doctor,107,1,12145.27,3,Senior High-Balance
+300.08,Credit,Austin,Online,68,Doctor,47,1,13546.75,3,Senior High-Balance
+56.97999999999999,Credit,Oklahoma City,ATM,43,Engineer,122,2,5688.37,2,Mid-Career Growing
+115.83,Debit,Fresno,Branch,39,Engineer,167,1,6481.04,2,Mid-Career Growing
+53.56999999999999,Debit,Houston,ATM,69,Retired,121,1,1651.33,1,Older Moderate-Balance
+63.34,Credit,Detroit,Online,46,Doctor,165,1,11174.94,3,Senior High-Balance
+331.65,Debit,Portland,Online,41,Engineer,60,1,4172.57,2,Mid-Career Growing
+5.039999999999992,Debit,Washington,ATM,56,Retired,41,1,5558.36,1,Older Moderate-Balance
+214.54,Credit,Detroit,Online,70,Doctor,247,1,11151.53,3,Senior High-Balance
+598.8099999999998,Debit,Philadelphia,Branch,57,Doctor,158,1,1415.52,1,Older Moderate-Balance
+841.28,Debit,Tucson,Online,26,Student,80,1,1103.6400000000003,0,Young Low-Balance
+38.150000000000006,Debit,Mesa,Online,26,Student,108,1,303.6800000000003,0,Young Low-Balance
+1036.66,Debit,San Antonio,Branch,58,Doctor,144,1,5541.57,1,Older Moderate-Balance
+124.72,Debit,Oklahoma City,Branch,33,Engineer,105,1,6309.8,2,Mid-Career Growing
+302.45,Credit,San Antonio,Branch,78,Retired,40,1,5133.61,1,Older Moderate-Balance
+208.04,Debit,Louisville,Online,47,Engineer,273,1,9344.98,3,Senior High-Balance
+5.770000000000039,Credit,Los Angeles,Branch,23,Student,254,1,1117.9700000000007,0,Young Low-Balance
+381.33,Debit,Albuquerque,ATM,56,Doctor,75,1,11835.35,3,Senior High-Balance
+16.159999999999997,Debit,Milwaukee,ATM,50,Doctor,124,1,14401.169999999998,3,Senior High-Balance
+486.08,Debit,Oklahoma City,Online,18,Student,68,1,1748.69,0,Young Low-Balance
+336.39,Debit,San Antonio,Branch,21,Student,18,1,1000.46,0,Young Low-Balance
+997.43,Debit,Seattle,Online,69,Doctor,118,1,6810.05,1,Older Moderate-Balance
+234.57,Debit,Chicago,Online,23,Student,120,1,263.9800000000005,0,Young Low-Balance
+6.0,Debit,Chicago,Online,30,Doctor,246,1,5442.76,2,Mid-Career Growing
+1049.9199999999998,Debit,Detroit,ATM,80,Retired,21,1,2037.85,1,Older Moderate-Balance
+227.14,Debit,Charlotte,ATM,18,Student,294,1,341.9399999999996,0,Young Low-Balance
+45.85,Debit,Los Angeles,ATM,20,Student,92,1,1659.15,0,Young Low-Balance
+973.39,Debit,Sacramento,Branch,77,Retired,296,1,2042.2200000000005,1,Older Moderate-Balance
+415.5,Debit,Memphis,ATM,66,Doctor,141,1,10113.66,3,Senior High-Balance
+265.76,Debit,Philadelphia,Online,54,Retired,92,1,4446.17,1,Older Moderate-Balance
+69.4,Debit,Virginia Beach,Online,80,Retired,113,1,6452.77,1,Older Moderate-Balance
+332.93,Credit,Albuquerque,Branch,35,Engineer,293,1,2788.2,0,Young Low-Balance
+267.9,Debit,San Antonio,Online,20,Student,160,1,596.1599999999999,0,Young Low-Balance
+496.03,Debit,San Francisco,Branch,61,Doctor,265,1,12904.66,3,Senior High-Balance
+376.26,Debit,Tucson,ATM,37,Engineer,245,1,9062.4,2,Mid-Career Growing
+83.02000000000001,Credit,Seattle,Online,36,Engineer,171,1,9009.56,2,Mid-Career Growing
+93.26,Credit,New York,Online,20,Student,72,1,1152.1999999999998,0,Young Low-Balance
+803.37,Credit,Memphis,Branch,68,Doctor,129,1,12168.370000000004,3,Senior High-Balance
+35.75999999999999,Debit,Charlotte,Branch,23,Student,122,1,611.8600000000001,0,Young Low-Balance
+28.53,Debit,Washington,Online,62,Doctor,99,1,8670.53,3,Senior High-Balance
+139.53,Credit,Louisville,Online,53,Doctor,177,1,10098.86,3,Senior High-Balance
+307.57,Debit,Detroit,Branch,33,Doctor,285,1,5307.74,2,Mid-Career Growing
+60.650000000000006,Credit,Tucson,Branch,56,Retired,53,1,1047.2799999999995,1,Older Moderate-Balance
+74.85999999999999,Debit,Nashville,Branch,70,Doctor,125,1,6921.48,1,Older Moderate-Balance
+231.91,Debit,Memphis,ATM,34,Engineer,165,1,112.76000000000022,0,Young Low-Balance
+126.21,Debit,Baltimore,Branch,75,Retired,268,1,5669.66,1,Older Moderate-Balance
+506.28,Credit,Chicago,Online,53,Retired,162,2,1309.9499999999998,1,Older Moderate-Balance
+304.35,Debit,Houston,Branch,31,Engineer,36,1,4057.1,0,Young Low-Balance
+281.85,Debit,Detroit,ATM,22,Student,109,1,1585.98,0,Young Low-Balance
+777.88,Debit,Houston,Branch,31,Engineer,17,1,6825.55,2,Mid-Career Growing
+119.18,Debit,Los Angeles,Branch,56,Retired,96,1,5516.5,1,Older Moderate-Balance
+177.19,Debit,Chicago,Online,76,Retired,43,1,5343.3,1,Older Moderate-Balance
+260.88,Debit,Denver,Branch,22,Student,36,1,903.0500000000002,0,Young Low-Balance
+169.47,Debit,Chicago,Online,24,Student,19,1,1806.16,0,Young Low-Balance
+73.22999999999999,Debit,Portland,Branch,26,Student,14,1,787.7399999999993,0,Young Low-Balance
+792.57,Debit,Baltimore,ATM,19,Student,164,1,770.3700000000003,0,Young Low-Balance
+237.06,Debit,Phoenix,Online,71,Retired,46,1,1182.7700000000004,1,Older Moderate-Balance
+34.16999999999999,Credit,Philadelphia,Online,54,Engineer,54,1,726.5500000000002,1,Older Moderate-Balance
+740.25,Debit,Philadelphia,Online,41,Doctor,123,1,14464.3,3,Senior High-Balance
+453.54,Debit,Albuquerque,ATM,58,Doctor,82,1,12046.3,3,Senior High-Balance
+300.47,Debit,Jacksonville,Branch,73,Retired,100,1,7885.639999999999,1,Older Moderate-Balance
+110.93,Credit,Virginia Beach,Branch,19,Student,201,1,1952.35,0,Young Low-Balance
+201.69,Debit,Las Vegas,ATM,59,Doctor,299,1,7328.52,1,Older Moderate-Balance
+399.2099999999999,Debit,Portland,ATM,59,Engineer,109,1,3210.39,1,Older Moderate-Balance
+1041.88,Debit,Jacksonville,Online,78,Retired,57,1,5726.2,1,Older Moderate-Balance
+630.36,Debit,Mesa,ATM,62,Retired,52,1,1363.65,1,Older Moderate-Balance
+10.939999999999998,Credit,Philadelphia,ATM,60,Engineer,245,1,1241.9899999999998,1,Older Moderate-Balance
+215.9,Debit,Los Angeles,ATM,38,Doctor,235,1,7873.28,2,Mid-Career Growing
+1422.55,Debit,Washington,Branch,79,Retired,165,1,5674.32,1,Older Moderate-Balance
+444.89,Credit,Las Vegas,Branch,43,Doctor,101,1,10328.23,3,Senior High-Balance
+280.57,Credit,Virginia Beach,Online,25,Student,24,1,293.2399999999998,0,Young Low-Balance
+3.300000000000012,Credit,Los Angeles,Branch,50,Doctor,131,1,11385.37,3,Senior High-Balance
+20.359999999999985,Debit,Tucson,Branch,62,Retired,75,1,2762.48,1,Older Moderate-Balance
+493.11,Debit,Colorado Springs,Branch,53,Retired,236,1,7432.99,1,Older Moderate-Balance
+307.41,Debit,Los Angeles,ATM,19,Student,14,1,1057.0,0,Young Low-Balance
+11.179999999999978,Debit,Atlanta,Online,43,Doctor,161,1,5956.89,2,Mid-Career Growing
+313.82,Debit,Tucson,Branch,59,Engineer,151,1,7261.59,1,Older Moderate-Balance
+288.04,Debit,Denver,ATM,68,Retired,63,1,1748.02,1,Older Moderate-Balance
+800.55,Debit,Oklahoma City,ATM,31,Engineer,108,1,9660.22,2,Mid-Career Growing
+485.5400000000001,Debit,Houston,ATM,46,Engineer,143,1,6371.51,2,Mid-Career Growing
+521.15,Debit,Kansas City,ATM,54,Doctor,214,1,9442.47,3,Senior High-Balance
+304.93,Debit,Portland,ATM,65,Doctor,158,1,13531.219999999998,3,Senior High-Balance
+694.1999999999999,Debit,Milwaukee,ATM,61,Retired,72,1,1389.37,1,Older Moderate-Balance
+116.86,Debit,Louisville,ATM,55,Engineer,171,1,6706.56,1,Older Moderate-Balance
+74.88,Debit,Atlanta,ATM,25,Student,202,1,420.6700000000001,0,Young Low-Balance
+890.24,Credit,Las Vegas,Online,33,Engineer,161,1,5140.93,2,Mid-Career Growing
+361.27,Debit,Omaha,ATM,63,Doctor,180,1,7945.57,1,Older Moderate-Balance
+131.56,Debit,Charlotte,Branch,44,Doctor,42,1,5873.54,2,Mid-Career Growing
+485.51,Credit,Milwaukee,Online,76,Retired,37,1,3074.45,1,Older Moderate-Balance
+547.87,Debit,Columbus,ATM,64,Retired,131,1,6155.76,1,Older Moderate-Balance
+457.3,Debit,Virginia Beach,Online,28,Engineer,15,1,8318.29,2,Mid-Career Growing
+506.24,Debit,Chicago,ATM,58,Engineer,64,1,230.0900000000001,1,Older Moderate-Balance
+486.59,Debit,Indianapolis,Branch,57,Retired,119,1,2513.56,1,Older Moderate-Balance
+163.68,Debit,San Diego,Branch,41,Doctor,292,1,10090.05,2,Mid-Career Growing
+581.65,Debit,Boston,ATM,22,Student,176,1,480.1899999999996,0,Young Low-Balance
+523.74,Debit,Oklahoma City,ATM,43,Doctor,159,1,13498.55,3,Senior High-Balance
+705.6,Debit,Phoenix,Branch,40,Doctor,124,3,14804.7,3,Senior High-Balance
+91.48,Debit,Fort Worth,ATM,51,Doctor,141,1,14942.78,3,Senior High-Balance
+5.25,Debit,San Jose,ATM,39,Doctor,49,1,14143.32,3,Senior High-Balance
+54.03,Credit,Milwaukee,ATM,56,Retired,161,1,6736.3,1,Older Moderate-Balance
+736.73,Debit,Memphis,Branch,48,Engineer,10,1,3313.07,1,Older Moderate-Balance
+33.06,Credit,Fort Worth,Online,53,Retired,170,1,1540.87,1,Older Moderate-Balance
+66.5,Credit,Louisville,Online,32,Engineer,144,1,6820.23,2,Mid-Career Growing
+588.54,Debit,Portland,Branch,32,Engineer,130,1,714.4500000000003,0,Young Low-Balance
+173.5,Debit,Nashville,ATM,21,Student,282,1,1306.9099999999994,0,Young Low-Balance
+78.33000000000001,Credit,Memphis,Online,56,Engineer,189,1,7255.33,1,Older Moderate-Balance
+40.66,Debit,Louisville,Branch,59,Retired,156,1,1153.8400000000006,1,Older Moderate-Balance
+97.22,Credit,Atlanta,Branch,77,Retired,55,1,6647.73,1,Older Moderate-Balance
+34.07000000000002,Debit,Philadelphia,Branch,22,Student,81,1,8709.77,2,Mid-Career Growing
+492.06000000000006,Debit,Fresno,Online,23,Student,74,1,857.9000000000005,0,Young Low-Balance
+842.01,Credit,Virginia Beach,Online,53,Doctor,185,1,509.4499999999998,1,Older Moderate-Balance
+73.54999999999998,Debit,Atlanta,ATM,51,Engineer,158,1,2812.06,1,Older Moderate-Balance
+760.53,Debit,Phoenix,Online,57,Engineer,118,1,6179.91,1,Older Moderate-Balance
+371.69,Debit,San Francisco,Branch,67,Retired,143,1,3484.32,1,Older Moderate-Balance
+218.96,Debit,Seattle,ATM,18,Student,13,1,754.2100000000005,0,Young Low-Balance
+227.39,Debit,Atlanta,Online,18,Student,65,1,751.0900000000006,0,Young Low-Balance
+237.99,Credit,Kansas City,Branch,39,Doctor,86,1,8510.09,2,Mid-Career Growing
+341.15,Debit,San Jose,Online,18,Student,148,1,511.3699999999999,0,Young Low-Balance
+434.58,Debit,Memphis,ATM,59,Doctor,215,1,12648.32,3,Senior High-Balance
+312.88,Credit,Portland,Branch,54,Engineer,44,1,233.21000000000004,1,Older Moderate-Balance
+75.15,Debit,Boston,ATM,23,Student,154,1,1092.9199999999996,0,Young Low-Balance
+23.30000000000001,Debit,Los Angeles,ATM,59,Engineer,161,1,6711.15,1,Older Moderate-Balance
+47.38,Credit,Seattle,Online,25,Student,60,1,459.3699999999999,0,Young Low-Balance
+488.15,Debit,Louisville,Branch,43,Engineer,168,1,7071.09,2,Mid-Career Growing
+12.819999999999991,Debit,Fort Worth,ATM,44,Engineer,156,1,9045.19,2,Mid-Career Growing
+535.91,Debit,Las Vegas,Online,43,Engineer,22,1,9642.12,2,Mid-Career Growing
+270.72,Credit,Washington,Online,26,Engineer,53,1,6263.96,2,Mid-Career Growing
+97.98000000000002,Debit,Denver,Branch,72,Retired,18,1,7460.33,1,Older Moderate-Balance
+196.08,Debit,San Francisco,Online,61,Retired,98,1,4233.82,1,Older Moderate-Balance
+251.18,Debit,San Jose,ATM,42,Engineer,246,1,8303.9,2,Mid-Career Growing
+44.52000000000001,Debit,El Paso,Online,28,Student,205,1,314.27999999999975,0,Young Low-Balance
+178.87,Debit,Baltimore,Online,35,Doctor,180,1,5241.23,2,Mid-Career Growing
+1176.28,Credit,Kansas City,ATM,54,Engineer,174,5,323.6899999999996,1,Older Moderate-Balance
+386.68,Debit,New York,Branch,46,Doctor,128,1,6863.06,2,Mid-Career Growing
+167.14,Debit,Denver,Online,76,Retired,20,1,3877.73,1,Older Moderate-Balance
+345.22,Debit,Fresno,Branch,69,Retired,253,1,4046.58,1,Older Moderate-Balance
+74.85,Debit,Raleigh,ATM,72,Retired,117,1,2409.73,1,Older Moderate-Balance
+671.73,Debit,Washington,Branch,58,Engineer,54,1,5211.88,1,Older Moderate-Balance
+255.04,Debit,Seattle,ATM,45,Engineer,152,1,6217.86,2,Mid-Career Growing
+45.77000000000001,Debit,Philadelphia,Online,25,Student,109,1,5978.12,2,Mid-Career Growing
+329.69,Credit,San Antonio,Online,26,Student,66,1,1671.66,0,Young Low-Balance
+362.04,Credit,Philadelphia,Branch,58,Doctor,198,2,8421.88,3,Senior High-Balance
+47.41999999999999,Debit,San Diego,ATM,64,Doctor,28,1,8253.52,1,Older Moderate-Balance
+35.99000000000001,Debit,Miami,Branch,63,Retired,129,1,4489.79,1,Older Moderate-Balance
+151.19,Credit,New York,Branch,37,Doctor,96,1,11903.82,3,Senior High-Balance
+242.62,Credit,San Francisco,Online,22,Student,234,1,483.0199999999995,0,Young Low-Balance
+48.72,Debit,Virginia Beach,Branch,21,Student,17,1,816.0799999999999,0,Young Low-Balance
+43.46000000000001,Debit,Boston,ATM,25,Student,80,1,578.06,0,Young Low-Balance
+1036.21,Debit,Omaha,Online,25,Student,126,1,477.3000000000002,0,Young Low-Balance
+443.79,Debit,Las Vegas,ATM,53,Retired,87,1,3133.85,1,Older Moderate-Balance
+365.14,Debit,Dallas,Online,68,Retired,57,1,5894.09,1,Older Moderate-Balance
+757.41,Debit,Los Angeles,ATM,22,Student,37,1,9532.42,2,Mid-Career Growing
+20.539999999999992,Debit,Fort Worth,Branch,51,Engineer,72,1,5327.03,1,Older Moderate-Balance
+475.36,Debit,Phoenix,ATM,34,Engineer,105,1,2000.6,0,Young Low-Balance
+34.74000000000001,Debit,San Francisco,ATM,56,Retired,24,1,6827.57,1,Older Moderate-Balance
+211.18,Debit,Washington,ATM,73,Retired,90,1,4069.17,1,Older Moderate-Balance
+211.36,Credit,Fort Worth,Branch,51,Engineer,286,1,7943.470000000001,2,Mid-Career Growing
+744.41,Credit,Houston,Online,39,Engineer,107,1,8842.47,2,Mid-Career Growing
+61.43000000000001,Debit,Phoenix,Online,24,Student,170,1,1882.77,0,Young Low-Balance
+167.44,Debit,Mesa,Branch,37,Doctor,82,1,12526.71,3,Senior High-Balance
+361.46,Debit,Nashville,Online,21,Student,83,1,4737.84,0,Young Low-Balance
+378.85,Debit,Virginia Beach,Branch,78,Retired,126,1,2300.53,1,Older Moderate-Balance
+241.11,Debit,Columbus,Branch,30,Doctor,55,1,12385.05,2,Mid-Career Growing
+131.93,Credit,Fort Worth,Branch,31,Engineer,13,1,4547.06,2,Mid-Career Growing
+1221.65,Debit,Denver,Online,27,Student,153,1,243.92000000000007,0,Young Low-Balance
+485.5400000000001,Debit,Louisville,Online,19,Student,148,1,1533.3199999999997,0,Young Low-Balance
+321.15,Debit,Los Angeles,Branch,46,Doctor,179,1,7005.05,2,Mid-Career Growing
+711.3,Debit,San Jose,Branch,21,Student,51,1,955.4000000000004,0,Young Low-Balance
+12.22999999999999,Debit,Houston,ATM,42,Engineer,139,1,7844.880000000001,2,Mid-Career Growing
+350.94,Debit,Colorado Springs,ATM,20,Student,64,1,221.5600000000004,0,Young Low-Balance
+301.85,Debit,Columbus,Online,54,Engineer,25,1,6586.19,1,Older Moderate-Balance
+29.340000000000003,Debit,Louisville,Online,65,Retired,30,1,3944.82,1,Older Moderate-Balance
+231.71,Debit,Raleigh,Branch,27,Student,148,1,1127.98,0,Young Low-Balance
+179.43,Debit,Oklahoma City,ATM,58,Retired,244,1,2626.63,1,Older Moderate-Balance
+36.71000000000001,Debit,Jacksonville,Branch,48,Doctor,55,1,6459.38,2,Mid-Career Growing
+138.12,Credit,Los Angeles,Branch,53,Doctor,281,1,1649.69,1,Older Moderate-Balance
+233.24,Debit,Louisville,ATM,33,Engineer,72,1,6939.23,2,Mid-Career Growing
+436.64,Debit,Los Angeles,Branch,31,Doctor,111,1,14365.18,3,Senior High-Balance
+870.43,Debit,Los Angeles,Branch,29,Doctor,55,1,10115.18,2,Mid-Career Growing
+354.4,Debit,Chicago,ATM,74,Retired,128,1,7358.65,1,Older Moderate-Balance
+22.630000000000024,Debit,Kansas City,Online,53,Engineer,112,1,4438.03,1,Older Moderate-Balance
+182.19,Debit,Mesa,Branch,26,Student,53,1,1176.1,0,Young Low-Balance
+126.81,Debit,Philadelphia,Branch,26,Engineer,290,1,5427.98,2,Mid-Career Growing
+288.17,Debit,Virginia Beach,Online,37,Engineer,50,1,3653.11,0,Young Low-Balance
+118.77,Debit,Atlanta,Branch,55,Engineer,123,1,2104.82,1,Older Moderate-Balance
+651.82,Debit,Indianapolis,ATM,21,Student,166,1,1802.77,0,Young Low-Balance
+66.65,Debit,Detroit,ATM,37,Engineer,33,1,3559.96,0,Young Low-Balance
+98.53,Debit,Denver,Branch,69,Retired,166,1,3564.8,1,Older Moderate-Balance
+138.95,Debit,Washington,Online,71,Retired,30,1,6752.92,1,Older Moderate-Balance
+33.890000000000015,Debit,Nashville,Branch,26,Student,177,1,1444.75,0,Young Low-Balance
+23.710000000000008,Debit,Atlanta,Branch,58,Doctor,164,1,10788.89,3,Senior High-Balance
+1830.0,Debit,San Antonio,Online,55,Engineer,238,1,2235.7,1,Older Moderate-Balance
+26.06,Debit,San Diego,ATM,65,Doctor,283,1,12893.629999999996,3,Senior High-Balance
+17.069999999999993,Debit,Los Angeles,Branch,27,Engineer,44,1,2798.15,0,Young Low-Balance
+703.89,Debit,San Antonio,Online,46,Engineer,62,1,3583.67,1,Older Moderate-Balance
+1271.9,Debit,Houston,ATM,47,Engineer,155,1,2120.8,1,Older Moderate-Balance
+26.55000000000001,Debit,Houston,ATM,77,Retired,228,1,3085.38,1,Older Moderate-Balance
+147.4,Debit,San Jose,Branch,42,Engineer,259,1,6797.71,2,Mid-Career Growing
+202.11,Debit,Memphis,ATM,27,Student,18,1,746.4699999999998,0,Young Low-Balance
+308.42,Debit,Nashville,Branch,75,Retired,39,1,5427.81,1,Older Moderate-Balance
+11.179999999999978,Debit,Miami,ATM,53,Engineer,144,1,7467.3,1,Older Moderate-Balance
+294.15,Debit,Fresno,Online,38,Engineer,136,1,6362.16,2,Mid-Career Growing
+139.45,Debit,Boston,Online,27,Student,31,1,1305.760000000001,0,Young Low-Balance
+432.63,Debit,Colorado Springs,ATM,29,Doctor,137,1,13648.36,3,Senior High-Balance
+131.43,Debit,Charlotte,Online,43,Doctor,65,1,1337.5,0,Young Low-Balance
+516.72,Debit,Mesa,ATM,42,Engineer,128,1,2015.69,0,Young Low-Balance
+374.5,Credit,San Francisco,Branch,26,Student,178,1,1671.5100000000002,0,Young Low-Balance
+166.13,Debit,Omaha,ATM,68,Doctor,227,1,11822.53,3,Senior High-Balance
+626.9,Debit,Chicago,ATM,23,Student,146,1,587.1099999999997,0,Young Low-Balance
+466.85,Debit,Austin,Branch,56,Retired,165,1,5422.53,1,Older Moderate-Balance
+788.84,Debit,Phoenix,Online,58,Retired,231,1,1913.73,1,Older Moderate-Balance
+525.28,Debit,Colorado Springs,ATM,69,Retired,134,1,4693.6,1,Older Moderate-Balance
+632.69,Debit,Denver,ATM,80,Retired,76,1,4363.74,1,Older Moderate-Balance
+124.35,Debit,Oklahoma City,ATM,72,Retired,90,1,3319.76,1,Older Moderate-Balance
+43.849999999999966,Debit,Fresno,ATM,62,Retired,122,1,4356.98,1,Older Moderate-Balance
+283.81,Debit,San Diego,Branch,28,Student,29,1,1519.35,0,Young Low-Balance
+168.53,Debit,San Francisco,ATM,71,Retired,112,1,5962.58,1,Older Moderate-Balance
+218.59,Credit,Denver,Branch,40,Engineer,123,1,6699.23,2,Mid-Career Growing
+132.84,Debit,Oklahoma City,ATM,21,Student,143,1,822.73,0,Young Low-Balance
+157.37,Credit,Dallas,Branch,42,Doctor,289,1,13964.309999999998,3,Senior High-Balance
+144.77,Debit,Albuquerque,Online,20,Student,159,1,867.3200000000006,0,Young Low-Balance
+643.22,Debit,Atlanta,ATM,64,Doctor,93,1,1035.8599999999997,1,Older Moderate-Balance
+1392.54,Debit,El Paso,Branch,41,Doctor,297,1,13347.69,3,Senior High-Balance
+208.07,Debit,Oklahoma City,Online,32,Doctor,36,1,8478.9,2,Mid-Career Growing
+295.5,Debit,Mesa,ATM,59,Retired,36,1,6280.66,1,Older Moderate-Balance
+30.22999999999999,Debit,Austin,ATM,44,Doctor,99,1,481.1300000000001,0,Young Low-Balance
+180.24,Debit,Phoenix,Branch,58,Engineer,144,1,8431.23,3,Senior High-Balance
+13.710000000000008,Credit,Denver,Online,38,Engineer,148,1,8342.79,2,Mid-Career Growing
+96.54,Debit,New York,Branch,58,Retired,95,1,7182.22,1,Older Moderate-Balance
+101.04,Debit,San Antonio,ATM,27,Student,160,1,1695.5699999999997,0,Young Low-Balance
+39.65999999999997,Debit,Virginia Beach,Branch,52,Engineer,169,1,8497.34,3,Senior High-Balance
+99.36,Debit,Seattle,ATM,40,Doctor,46,1,1272.12,0,Young Low-Balance
+123.85,Debit,Las Vegas,Online,56,Engineer,244,1,3959.62,1,Older Moderate-Balance
+426.93,Debit,Omaha,ATM,19,Student,248,1,476.1899999999996,0,Young Low-Balance
+133.73,Credit,San Jose,Online,25,Student,123,1,1872.2200000000005,0,Young Low-Balance
+222.39,Debit,Virginia Beach,Online,49,Engineer,73,1,3117.39,1,Older Moderate-Balance
+215.94,Credit,Virginia Beach,Online,22,Student,140,1,1841.69,0,Young Low-Balance
+6.300000000000011,Debit,Columbus,Branch,80,Retired,283,5,7697.68,1,Older Moderate-Balance
+131.46,Debit,Charlotte,Branch,67,Retired,258,1,6642.33,1,Older Moderate-Balance
+202.86,Credit,Memphis,Branch,61,Doctor,149,1,7642.25,1,Older Moderate-Balance
+268.39,Debit,Miami,ATM,26,Student,171,1,136.73999999999978,0,Young Low-Balance
+194.85,Debit,Jacksonville,Online,23,Student,130,4,319.84000000000015,0,Young Low-Balance
+353.82,Debit,Milwaukee,ATM,42,Doctor,143,1,705.75,0,Young Low-Balance
+364.42,Debit,Colorado Springs,ATM,51,Engineer,146,1,8119.73,2,Mid-Career Growing
+195.12,Debit,Louisville,ATM,46,Doctor,144,1,6101.15,2,Mid-Career Growing
+230.61,Debit,Raleigh,Branch,80,Retired,204,1,2561.42,1,Older Moderate-Balance
+739.28,Credit,Tucson,Branch,58,Doctor,47,1,11905.64,3,Senior High-Balance
+390.35,Credit,Omaha,ATM,64,Doctor,60,1,7095.88,1,Older Moderate-Balance
+242.03,Debit,Dallas,Online,58,Engineer,124,1,4382.73,1,Older Moderate-Balance
+242.39,Credit,San Antonio,ATM,18,Student,271,1,1328.7300000000005,0,Young Low-Balance
+135.03,Debit,San Francisco,ATM,23,Student,180,1,1277.9999999999995,0,Young Low-Balance
+193.54,Debit,Oklahoma City,Branch,80,Retired,267,1,2929.51,1,Older Moderate-Balance
+775.23,Credit,Albuquerque,Online,59,Doctor,38,1,5977.59,1,Older Moderate-Balance
+266.57,Debit,El Paso,ATM,72,Retired,100,1,7676.92,1,Older Moderate-Balance
+153.4,Debit,Mesa,ATM,45,Engineer,144,1,4657.7,2,Mid-Career Growing
+946.94,Debit,Charlotte,Branch,53,Retired,251,1,5579.11,1,Older Moderate-Balance
+5.1200000000000045,Debit,New York,Branch,34,Engineer,90,1,3293.01,0,Young Low-Balance
+119.11,Debit,Detroit,ATM,57,Engineer,131,1,7998.25,3,Senior High-Balance
+1096.7,Debit,Colorado Springs,Online,24,Student,147,1,1093.8900000000008,0,Young Low-Balance
+119.72,Debit,Tucson,Branch,30,Engineer,123,1,3435.34,0,Young Low-Balance
+107.4,Debit,Virginia Beach,Online,58,Doctor,32,1,344.0699999999997,1,Older Moderate-Balance
+115.92,Debit,Raleigh,ATM,53,Retired,57,1,3897.17,1,Older Moderate-Balance
+438.04,Debit,Philadelphia,ATM,67,Retired,247,1,5358.95,1,Older Moderate-Balance
+677.29,Debit,Houston,Online,27,Engineer,287,1,627.79,0,Young Low-Balance
+296.0,Debit,Las Vegas,Branch,35,Doctor,248,1,7418.82,2,Mid-Career Growing
+299.09,Credit,Boston,Branch,36,Engineer,84,1,5615.26,2,Mid-Career Growing
+461.52,Credit,Denver,Branch,24,Student,44,1,1995.1800000000003,0,Young Low-Balance
+100.52,Debit,Las Vegas,ATM,50,Engineer,110,1,453.3900000000003,1,Older Moderate-Balance
+85.35,Debit,Washington,ATM,66,Retired,166,1,2173.76,1,Older Moderate-Balance
+79.76000000000002,Debit,Raleigh,Branch,39,Engineer,170,1,6452.14,2,Mid-Career Growing
+778.49,Credit,Omaha,Online,75,Retired,107,1,7713.67,1,Older Moderate-Balance
+386.38,Debit,Phoenix,Online,42,Engineer,135,1,5528.36,2,Mid-Career Growing
+14.289999999999992,Debit,Los Angeles,ATM,34,Engineer,150,1,7016.99,2,Mid-Career Growing
+232.79,Credit,Indianapolis,Branch,55,Retired,145,1,2661.3,1,Older Moderate-Balance
+1237.56,Credit,Austin,Branch,60,Engineer,159,1,9410.17,3,Senior High-Balance
+293.97,Debit,Phoenix,Branch,68,Retired,153,1,7371.85,1,Older Moderate-Balance
+136.32,Debit,Miami,Online,19,Student,113,1,264.8299999999999,0,Young Low-Balance
+251.06,Debit,Colorado Springs,Online,36,Doctor,34,1,10001.66,2,Mid-Career Growing
+50.16999999999999,Credit,Sacramento,ATM,77,Retired,35,1,7752.14,1,Older Moderate-Balance
+21.40000000000004,Debit,Fresno,Branch,34,Engineer,258,1,9594.11,2,Mid-Career Growing
+73.28,Debit,Boston,Branch,21,Student,21,1,1329.41,0,Young Low-Balance
+70.22999999999999,Debit,Memphis,ATM,38,Doctor,260,1,11624.93,3,Senior High-Balance
+689.29,Debit,El Paso,ATM,22,Student,100,1,168.84000000000017,0,Young Low-Balance
+745.03,Debit,Fort Worth,Online,28,Student,231,1,160.5699999999997,0,Young Low-Balance
+54.60999999999999,Debit,Milwaukee,ATM,58,Engineer,160,1,7135.64,1,Older Moderate-Balance
+54.04999999999998,Debit,Louisville,Branch,27,Student,146,1,469.1400000000003,0,Young Low-Balance
+107.47,Debit,Austin,Online,67,Retired,144,1,7517.5,1,Older Moderate-Balance
+611.1099999999999,Debit,Detroit,ATM,20,Student,282,4,919.84,0,Young Low-Balance
+219.63,Debit,Charlotte,ATM,48,Doctor,44,1,8013.63,2,Mid-Career Growing
+93.51999999999998,Debit,Philadelphia,Online,51,Engineer,97,1,2791.2,1,Older Moderate-Balance
+275.92,Credit,Nashville,Branch,62,Retired,107,1,1777.38,1,Older Moderate-Balance
+376.79,Debit,Milwaukee,Branch,68,Retired,265,1,7749.14,1,Older Moderate-Balance
+697.3199999999999,Debit,Atlanta,Online,68,Retired,91,1,2016.02,1,Older Moderate-Balance
+302.16,Debit,Kansas City,Online,80,Retired,138,5,3876.61,1,Older Moderate-Balance
+442.74,Debit,San Diego,Branch,23,Student,136,1,1790.27,0,Young Low-Balance
+623.9,Debit,San Jose,ATM,27,Student,249,1,711.4700000000003,0,Young Low-Balance
+445.41,Debit,Fresno,ATM,35,Doctor,235,3,12154.66,3,Senior High-Balance
+63.41,Debit,Fort Worth,ATM,26,Student,36,1,1546.2200000000005,0,Young Low-Balance
+346.85,Debit,Kansas City,ATM,44,Doctor,88,1,7208.15,2,Mid-Career Growing
+7.5,Debit,Dallas,Online,63,Retired,36,1,6485.78,1,Older Moderate-Balance
+206.46,Debit,Virginia Beach,ATM,65,Retired,279,1,3984.38,1,Older Moderate-Balance
+423.11,Debit,Columbus,ATM,60,Engineer,47,1,412.77999999999975,1,Older Moderate-Balance
+35.84,Credit,Colorado Springs,Online,54,Retired,172,1,4795.65,1,Older Moderate-Balance
+88.60000000000001,Credit,Raleigh,Branch,28,Student,105,1,246.5699999999997,0,Young Low-Balance
+1431.3,Debit,Oklahoma City,ATM,18,Student,168,1,1058.13,0,Young Low-Balance
+22.460000000000008,Debit,New York,Online,54,Retired,78,1,6631.5,1,Older Moderate-Balance
+334.89,Debit,Fort Worth,Online,21,Student,260,1,1661.6800000000003,0,Young Low-Balance
+319.27,Credit,Omaha,Online,54,Retired,59,1,5504.01,1,Older Moderate-Balance
+144.3,Debit,Oklahoma City,ATM,18,Student,88,1,312.1899999999996,0,Young Low-Balance
+348.7,Credit,Fresno,Branch,69,Retired,149,1,2445.58,1,Older Moderate-Balance
+366.21,Debit,Oklahoma City,ATM,62,Doctor,181,1,10862.990000000002,3,Senior High-Balance
+99.11,Debit,Philadelphia,Online,55,Retired,12,1,5414.87,1,Older Moderate-Balance
+539.35,Debit,Milwaukee,ATM,55,Retired,127,1,3919.44,1,Older Moderate-Balance
+188.99,Debit,Oklahoma City,Branch,58,Engineer,92,1,7315.34,1,Older Moderate-Balance
+1416.69,Debit,Nashville,ATM,46,Engineer,58,1,3740.73,1,Older Moderate-Balance
+710.14,Debit,El Paso,ATM,26,Student,227,1,465.6300000000001,0,Young Low-Balance
+308.68,Debit,Milwaukee,Online,53,Doctor,170,1,9992.36,3,Senior High-Balance
+166.68,Debit,Mesa,ATM,57,Retired,139,1,5141.19,1,Older Moderate-Balance
+505.19000000000005,Debit,Kansas City,ATM,30,Doctor,128,5,5326.68,2,Mid-Career Growing
+66.58000000000001,Debit,Raleigh,Branch,23,Student,79,1,1636.3199999999997,0,Young Low-Balance
+223.43,Debit,Dallas,Branch,77,Retired,178,1,7932.41,1,Older Moderate-Balance
+659.9499999999999,Debit,Detroit,Online,60,Engineer,114,1,3927.69,1,Older Moderate-Balance
+634.86,Debit,Chicago,ATM,27,Student,45,1,588.4999999999995,0,Young Low-Balance
+286.5,Credit,Boston,Branch,30,Engineer,60,1,8517.95,2,Mid-Career Growing
+322.96,Credit,Philadelphia,Branch,76,Retired,168,1,2401.59,1,Older Moderate-Balance
+654.48,Debit,Columbus,Branch,19,Student,114,1,6776.41,2,Mid-Career Growing
+157.97,Debit,Philadelphia,Branch,48,Doctor,140,1,5529.92,2,Mid-Career Growing
+254.77,Debit,Denver,Branch,57,Engineer,57,1,5994.87,1,Older Moderate-Balance
+795.96,Debit,Raleigh,Online,65,Retired,119,1,5468.58,1,Older Moderate-Balance
+149.25,Debit,Omaha,ATM,39,Engineer,142,1,5677.52,2,Mid-Career Growing
+68.19,Credit,Fresno,Online,40,Doctor,189,1,9895.1,2,Mid-Career Growing
+37.56999999999999,Debit,El Paso,ATM,57,Retired,42,1,7739.54,1,Older Moderate-Balance
+127.0,Credit,Nashville,Branch,19,Student,68,5,431.1599999999999,0,Young Low-Balance
+448.33,Debit,Atlanta,ATM,25,Student,161,1,922.19,0,Young Low-Balance
+1116.48,Debit,San Diego,ATM,51,Engineer,55,1,447.52999999999975,1,Older Moderate-Balance
+8.650000000000006,Debit,Las Vegas,Online,48,Doctor,273,1,10778.35,3,Senior High-Balance
+539.81,Debit,San Francisco,Online,46,Engineer,177,1,2051.25,1,Older Moderate-Balance
+363.53,Debit,Kansas City,ATM,63,Retired,142,1,1038.9100000000003,1,Older Moderate-Balance
+64.9,Credit,Detroit,Branch,51,Retired,72,1,6854.61,2,Mid-Career Growing
+358.18,Debit,Boston,ATM,18,Student,157,1,619.8599999999997,0,Young Low-Balance
+167.2,Debit,San Antonio,Branch,30,Doctor,84,1,11320.829999999998,2,Mid-Career Growing
+121.91,Debit,Chicago,Branch,60,Doctor,133,1,14510.8,3,Senior High-Balance
+137.57,Debit,Louisville,Online,54,Engineer,70,1,5103.67,1,Older Moderate-Balance
+534.62,Debit,Oklahoma City,Online,55,Doctor,45,1,13793.53,3,Senior High-Balance
+463.9200000000001,Debit,Mesa,Online,50,Engineer,199,1,2403.39,1,Older Moderate-Balance
+320.14,Debit,Milwaukee,Online,60,Retired,96,1,3075.97,1,Older Moderate-Balance
+214.93,Debit,Albuquerque,Online,28,Student,52,1,7835.4,2,Mid-Career Growing
+660.02,Debit,Nashville,Branch,20,Student,84,1,414.4300000000003,0,Young Low-Balance
+345.81,Debit,Raleigh,Branch,40,Engineer,135,1,6116.8,2,Mid-Career Growing
+143.54,Debit,Philadelphia,ATM,71,Retired,80,1,6067.62,1,Older Moderate-Balance
+1063.25,Credit,Omaha,Online,21,Student,128,1,1240.71,0,Young Low-Balance
+541.79,Debit,Mesa,ATM,22,Student,125,1,1454.08,0,Young Low-Balance
+40.56999999999999,Debit,Columbus,Branch,26,Student,63,1,1476.91,0,Young Low-Balance
+120.24,Debit,Milwaukee,Branch,18,Student,131,2,1943.13,0,Young Low-Balance
+498.6700000000001,Debit,Miami,Online,28,Student,244,1,1719.9700000000005,0,Young Low-Balance
+227.22,Debit,El Paso,ATM,53,Doctor,220,1,832.8199999999997,1,Older Moderate-Balance
+1182.86,Debit,Tucson,Online,30,Engineer,34,1,7696.16,2,Mid-Career Growing
+59.44,Debit,Chicago,Online,35,Engineer,176,1,5472.03,2,Mid-Career Growing
+230.46,Debit,Mesa,Online,19,Student,179,1,162.52999999999977,0,Young Low-Balance
+65.09,Credit,Seattle,Online,44,Engineer,159,1,9370.9,2,Mid-Career Growing
+457.09,Credit,Nashville,Online,55,Engineer,63,1,8570.82,3,Senior High-Balance
+552.02,Credit,Chicago,ATM,44,Engineer,100,1,522.0799999999999,0,Young Low-Balance
+377.12,Debit,Houston,ATM,34,Engineer,60,1,836.6699999999996,0,Young Low-Balance
+204.56,Credit,San Diego,Branch,18,Student,179,1,364.72000000000025,0,Young Low-Balance
+420.28,Debit,Washington,Branch,35,Doctor,144,1,8557.32,2,Mid-Career Growing
+97.09,Debit,Fort Worth,ATM,24,Student,202,4,1579.5699999999997,0,Young Low-Balance
+124.59,Debit,Charlotte,Branch,27,Student,171,1,129.28999999999996,0,Young Low-Balance
+73.88,Debit,Charlotte,Online,39,Doctor,34,1,6474.41,2,Mid-Career Growing
+106.16,Debit,Phoenix,ATM,56,Doctor,277,4,7487.79,1,Older Moderate-Balance
+245.93,Debit,Fresno,Branch,54,Engineer,172,1,7986.629999999999,3,Senior High-Balance
+622.41,Debit,Indianapolis,ATM,64,Doctor,125,1,7322.01,1,Older Moderate-Balance
+43.72999999999999,Debit,Omaha,ATM,34,Doctor,145,1,9929.43,2,Mid-Career Growing
+1282.86,Debit,Austin,Branch,19,Student,68,1,1830.98,0,Young Low-Balance
+2.030000000000001,Credit,Detroit,ATM,33,Engineer,28,1,3012.31,0,Young Low-Balance
+770.65,Debit,Jacksonville,Online,31,Doctor,137,1,7198.8,2,Mid-Career Growing
+260.31,Debit,Austin,Branch,63,Doctor,113,1,10980.379999999996,3,Senior High-Balance
+356.1,Credit,Fort Worth,Branch,26,Student,187,1,868.3500000000004,0,Young Low-Balance
+27.07,Credit,Virginia Beach,Branch,80,Retired,39,1,3773.29,1,Older Moderate-Balance
+119.89,Debit,Tucson,ATM,67,Doctor,60,1,6697.77,1,Older Moderate-Balance
+106.39,Debit,Virginia Beach,Online,37,Doctor,281,1,9410.99,2,Mid-Career Growing
+12.039999999999992,Debit,Fort Worth,Online,37,Engineer,58,1,6213.32,2,Mid-Career Growing
+365.7,Debit,Houston,Branch,21,Student,115,2,368.77999999999975,0,Young Low-Balance
+29.379999999999995,Credit,Baltimore,Branch,28,Student,63,1,1663.31,0,Young Low-Balance
+319.85,Debit,Denver,ATM,60,Doctor,148,1,711.6599999999999,1,Older Moderate-Balance
+350.14,Credit,Los Angeles,Online,75,Retired,38,1,2403.25,1,Older Moderate-Balance
+163.94,Credit,Virginia Beach,Branch,52,Retired,73,1,5957.37,1,Older Moderate-Balance
+170.53,Debit,Oklahoma City,Branch,24,Student,58,1,801.0100000000002,0,Young Low-Balance
+41.49000000000001,Debit,Albuquerque,Online,24,Student,13,1,928.33,0,Young Low-Balance
+121.43,Credit,Sacramento,Branch,52,Engineer,243,1,7365.28,2,Mid-Career Growing
+350.46,Debit,Nashville,Branch,51,Retired,165,1,5839.38,1,Older Moderate-Balance
+220.41,Credit,El Paso,Online,26,Engineer,155,1,5116.98,2,Mid-Career Growing
+33.46000000000001,Debit,Seattle,ATM,72,Retired,111,1,3641.07,1,Older Moderate-Balance
+104.79,Debit,Denver,ATM,70,Doctor,223,1,1352.19,1,Older Moderate-Balance
+246.27,Debit,Fresno,Online,29,Doctor,141,1,7299.86,2,Mid-Career Growing
+48.85,Debit,Dallas,ATM,19,Student,176,1,1503.56,0,Young Low-Balance
+332.0,Debit,Charlotte,ATM,69,Retired,17,1,5943.13,1,Older Moderate-Balance
+118.1,Debit,Memphis,Online,54,Engineer,167,1,895.6599999999999,1,Older Moderate-Balance
+84.59,Credit,Las Vegas,Branch,67,Doctor,10,1,5669.1,1,Older Moderate-Balance
+295.64,Debit,Jacksonville,Online,21,Student,82,1,1061.96,0,Young Low-Balance
+514.33,Debit,Philadelphia,Branch,25,Student,160,1,1592.94,0,Young Low-Balance
+94.59,Debit,Washington,Online,39,Doctor,34,1,6171.89,2,Mid-Career Growing
+80.43,Debit,Columbus,Branch,59,Retired,157,1,5987.67,1,Older Moderate-Balance
+54.25,Debit,Virginia Beach,Online,68,Doctor,37,1,14783.329999999998,3,Senior High-Balance
+178.88,Credit,Dallas,Branch,76,Retired,93,4,4708.29,1,Older Moderate-Balance
+518.85,Debit,Kansas City,Online,22,Student,82,1,1806.0,0,Young Low-Balance
+10.650000000000006,Debit,Louisville,Online,54,Doctor,161,1,13240.719999999998,3,Senior High-Balance
+107.03,Debit,Miami,Branch,27,Student,73,1,1408.0699999999997,0,Young Low-Balance
+139.57,Debit,Fort Worth,ATM,19,Student,263,3,271.77999999999975,0,Young Low-Balance
+346.11,Debit,Dallas,Branch,41,Engineer,213,1,9551.64,2,Mid-Career Growing
+138.06,Debit,Charlotte,Branch,44,Engineer,159,1,1070.4700000000007,0,Young Low-Balance
+158.02,Debit,New York,ATM,49,Engineer,120,1,9374.24,3,Senior High-Balance
+830.01,Credit,Chicago,Online,66,Retired,96,1,4253.18,1,Older Moderate-Balance
+110.49,Debit,Raleigh,Online,57,Doctor,48,1,10483.93,3,Senior High-Balance
+329.4,Debit,Denver,Online,34,Doctor,68,1,9588.07,2,Mid-Career Growing
+635.4,Debit,Denver,ATM,47,Doctor,106,1,1238.1099999999992,1,Older Moderate-Balance
+769.97,Debit,San Diego,Branch,22,Student,23,1,1244.9300000000003,0,Young Low-Balance
+175.07,Debit,Colorado Springs,Branch,26,Student,169,1,1040.2500000000005,0,Young Low-Balance
+7.310000000000002,Debit,Las Vegas,Branch,78,Retired,282,1,5757.67,1,Older Moderate-Balance
+32.54000000000002,Debit,Oklahoma City,Online,25,Student,183,4,1544.88,0,Young Low-Balance
+56.120000000000005,Debit,El Paso,ATM,30,Doctor,102,1,8839.67,2,Mid-Career Growing
+424.7,Credit,Miami,Online,56,Retired,178,1,6239.89,1,Older Moderate-Balance
+35.72999999999999,Debit,Miami,Branch,65,Doctor,87,1,9073.17,3,Senior High-Balance
+3.4399999999999977,Debit,Fort Worth,ATM,78,Retired,108,1,7561.33,1,Older Moderate-Balance
+1342.25,Credit,Fort Worth,Branch,21,Student,235,1,694.0299999999997,0,Young Low-Balance
+139.03,Credit,Los Angeles,Online,50,Engineer,81,1,2276.57,1,Older Moderate-Balance
+254.92,Credit,San Antonio,ATM,28,Engineer,169,1,2791.12,0,Young Low-Balance
+115.11,Debit,Albuquerque,Online,28,Engineer,139,1,9808.97,2,Mid-Career Growing
+171.11,Debit,San Francisco,ATM,57,Retired,171,1,6324.09,1,Older Moderate-Balance
+168.54,Debit,Oklahoma City,ATM,70,Doctor,142,2,13406.0,3,Senior High-Balance
+408.46,Debit,Raleigh,Branch,64,Retired,28,1,3140.79,1,Older Moderate-Balance
+1162.42,Credit,Detroit,Online,30,Doctor,45,1,10357.26,2,Mid-Career Growing
+342.17,Credit,New York,Branch,21,Student,247,1,461.8299999999999,0,Young Low-Balance
+580.71,Debit,Philadelphia,ATM,53,Engineer,95,1,5670.0,1,Older Moderate-Balance
+821.54,Credit,Atlanta,Branch,79,Retired,36,1,4040.32,1,Older Moderate-Balance
+253.47,Debit,Atlanta,Branch,20,Student,238,1,220.51000000000025,0,Young Low-Balance
+22.81000000000003,Debit,New York,Online,62,Retired,75,1,3634.76,1,Older Moderate-Balance
+266.57,Credit,Boston,Online,39,Engineer,96,1,7180.48,2,Mid-Career Growing
+374.61,Credit,Mesa,Online,75,Retired,37,1,1389.71,1,Older Moderate-Balance
+339.35,Credit,Boston,ATM,78,Retired,70,1,5002.7,1,Older Moderate-Balance
+810.36,Debit,Columbus,ATM,20,Student,67,1,9239.12,2,Mid-Career Growing
+9.829999999999984,Debit,Memphis,ATM,24,Student,86,1,666.4200000000001,0,Young Low-Balance
+135.57,Credit,Boston,Branch,51,Doctor,116,1,11351.64,3,Senior High-Balance
+340.05,Debit,Detroit,ATM,43,Engineer,37,1,7234.15,2,Mid-Career Growing
+283.45,Debit,Colorado Springs,Branch,27,Engineer,127,1,2049.51,0,Young Low-Balance
+100.99,Debit,New York,ATM,68,Doctor,114,1,8865.27,3,Senior High-Balance
+90.88,Debit,Albuquerque,Branch,18,Student,176,1,3908.47,0,Young Low-Balance
+655.15,Debit,Seattle,ATM,26,Engineer,264,1,5587.44,2,Mid-Career Growing
+320.55,Debit,Milwaukee,Online,50,Engineer,118,1,438.75,1,Older Moderate-Balance
+41.50999999999999,Debit,Phoenix,Online,28,Student,48,1,609.5999999999995,0,Young Low-Balance
+71.53,Credit,Jacksonville,Branch,68,Retired,39,1,2393.73,1,Older Moderate-Balance
+467.13,Credit,Kansas City,Branch,54,Retired,45,1,3914.84,1,Older Moderate-Balance
+235.4,Debit,Detroit,Branch,28,Student,70,1,818.3600000000001,0,Young Low-Balance
+159.32,Debit,Seattle,Branch,18,Student,100,1,304.4399999999996,0,Young Low-Balance
+50.83000000000001,Credit,Philadelphia,Online,30,Doctor,48,1,9553.42,2,Mid-Career Growing
+56.890000000000015,Credit,Houston,Branch,59,Engineer,55,1,3034.67,1,Older Moderate-Balance
+20.22,Debit,Jacksonville,ATM,43,Engineer,138,1,5515.32,2,Mid-Career Growing
+50.400000000000006,Debit,San Antonio,Branch,36,Doctor,84,1,1677.0100000000002,0,Young Low-Balance
+73.88,Debit,Los Angeles,Branch,53,Retired,131,1,4055.55,1,Older Moderate-Balance
+119.61,Debit,San Diego,ATM,33,Doctor,53,1,9899.94,2,Mid-Career Growing
+1241.05,Debit,Miami,Branch,18,Student,129,1,756.7400000000002,0,Young Low-Balance
+116.58,Debit,Raleigh,Branch,43,Engineer,247,1,2620.74,0,Young Low-Balance
+156.26,Credit,Virginia Beach,Branch,46,Engineer,160,1,7854.1,2,Mid-Career Growing
+427.0,Credit,Oklahoma City,Branch,49,Engineer,163,1,8253.65,2,Mid-Career Growing
+67.57,Debit,Charlotte,Branch,37,Engineer,107,1,2766.12,0,Young Low-Balance
+326.29,Debit,Denver,Online,56,Engineer,179,1,8171.26,3,Senior High-Balance
+158.56,Debit,Sacramento,ATM,33,Doctor,100,1,5401.21,2,Mid-Career Growing
+56.02000000000001,Debit,Memphis,Online,27,Student,142,1,3548.02,0,Young Low-Balance
+245.67,Credit,Portland,Branch,24,Student,107,1,752.2500000000005,0,Young Low-Balance
+152.18,Credit,Los Angeles,Online,39,Engineer,176,4,2459.84,0,Young Low-Balance
+114.35,Credit,El Paso,Branch,41,Engineer,21,1,469.1199999999999,0,Young Low-Balance
+504.63,Debit,Portland,Online,60,Engineer,168,1,3806.16,1,Older Moderate-Balance
+126.22,Debit,Atlanta,ATM,46,Engineer,77,4,6133.41,2,Mid-Career Growing
+820.15,Debit,Kansas City,Branch,47,Doctor,181,1,8802.97,2,Mid-Career Growing
+8.369999999999976,Debit,Colorado Springs,ATM,63,Retired,135,1,1106.34,1,Older Moderate-Balance
+197.49,Credit,Fresno,Online,53,Retired,30,1,5005.33,1,Older Moderate-Balance
+637.97,Debit,New York,Branch,58,Retired,90,1,7949.03,1,Older Moderate-Balance
+13.52000000000001,Debit,Seattle,ATM,26,Student,65,1,259.7699999999995,0,Young Low-Balance
+432.1,Debit,San Francisco,ATM,49,Engineer,240,1,2114.3,1,Older Moderate-Balance
+375.17,Debit,Fort Worth,ATM,51,Engineer,66,2,5495.3,1,Older Moderate-Balance
+642.68,Debit,Fresno,Branch,50,Doctor,94,1,8461.46,3,Senior High-Balance
+78.44,Credit,San Jose,Online,52,Retired,292,1,6870.84,1,Older Moderate-Balance
+139.72,Debit,Memphis,Branch,49,Engineer,201,1,5058.83,1,Older Moderate-Balance
+499.99,Debit,San Jose,Branch,31,Engineer,296,1,8885.0,2,Mid-Career Growing
+10.069999999999991,Debit,Albuquerque,Online,24,Student,49,1,530.8100000000004,0,Young Low-Balance
+120.62,Debit,Raleigh,ATM,23,Student,85,1,9379.53,2,Mid-Career Growing
+578.49,Debit,Nashville,Branch,59,Retired,180,1,6475.13,1,Older Moderate-Balance
+119.3,Debit,Mesa,Branch,34,Engineer,22,5,319.04,0,Young Low-Balance
+280.92,Debit,Phoenix,Online,41,Doctor,168,1,5298.85,2,Mid-Career Growing
+42.41999999999996,Debit,Sacramento,Online,21,Student,102,1,490.5699999999997,0,Young Low-Balance
+77.03,Debit,Fresno,ATM,67,Doctor,259,1,11310.27,3,Senior High-Balance
+22.58999999999997,Debit,Seattle,ATM,62,Retired,45,1,3988.75,1,Older Moderate-Balance
+568.76,Debit,Baltimore,ATM,51,Retired,155,1,7484.32,2,Mid-Career Growing
+105.94,Debit,Oklahoma City,Branch,51,Engineer,207,1,5963.1,1,Older Moderate-Balance
+733.29,Debit,Virginia Beach,ATM,52,Doctor,94,5,10427.0,3,Senior High-Balance
+350.15,Credit,Fresno,ATM,21,Student,195,1,296.47000000000025,0,Young Low-Balance
+1151.18,Debit,Kansas City,ATM,65,Doctor,105,1,1100.06,1,Older Moderate-Balance
+183.67,Debit,San Diego,Online,19,Student,238,1,910.2600000000002,0,Young Low-Balance
+278.27,Debit,Tucson,Branch,29,Doctor,123,1,6684.34,2,Mid-Career Growing
+470.30000000000007,Debit,Austin,ATM,40,Doctor,88,1,8524.09,2,Mid-Career Growing
+261.69,Debit,Philadelphia,ATM,53,Retired,84,1,5126.65,1,Older Moderate-Balance
+365.04,Debit,Virginia Beach,Branch,22,Student,94,1,873.8899999999999,0,Young Low-Balance
+211.1,Debit,Miami,Branch,57,Retired,136,1,7059.77,1,Older Moderate-Balance
+21.49000000000001,Debit,Denver,ATM,58,Doctor,240,1,11991.24,3,Senior High-Balance
+63.58000000000001,Debit,Columbus,ATM,18,Student,199,1,8086.040000000001,2,Mid-Career Growing
+321.86,Debit,San Antonio,ATM,63,Doctor,167,1,12626.49,3,Senior High-Balance
+642.54,Debit,Milwaukee,Branch,44,Engineer,28,1,3143.17,1,Older Moderate-Balance
+313.65,Credit,Chicago,Branch,55,Retired,173,1,1886.36,1,Older Moderate-Balance
+99.76,Debit,Sacramento,Branch,26,Student,131,1,416.8900000000003,0,Young Low-Balance
+115.32,Debit,Denver,Branch,53,Retired,113,1,5929.08,1,Older Moderate-Balance
+33.609999999999985,Debit,Milwaukee,Online,23,Student,72,1,479.0799999999999,0,Young Low-Balance
+498.59,Credit,Oklahoma City,Online,33,Doctor,32,1,5862.99,2,Mid-Career Growing
+98.81,Debit,San Francisco,Branch,27,Student,91,1,797.0999999999999,0,Young Low-Balance
+1.8700000000000043,Debit,Washington,ATM,65,Retired,147,1,7287.94,1,Older Moderate-Balance
+78.91999999999999,Credit,Jacksonville,Online,59,Engineer,95,1,5624.86,1,Older Moderate-Balance
+194.29,Credit,Seattle,Branch,39,Engineer,10,1,2988.41,0,Young Low-Balance
+105.53,Debit,Colorado Springs,Online,24,Student,88,1,1433.66,0,Young Low-Balance
+737.34,Debit,Miami,Online,30,Doctor,34,1,7336.56,2,Mid-Career Growing
+237.86,Debit,Philadelphia,ATM,18,Student,210,1,475.6300000000001,0,Young Low-Balance
+409.61,Debit,Kansas City,Branch,65,Doctor,89,1,11698.15,3,Senior High-Balance
+75.53,Credit,Fresno,Online,21,Student,157,1,1034.35,0,Young Low-Balance
+72.75,Debit,Phoenix,ATM,64,Doctor,15,1,12042.79,3,Senior High-Balance
+39.10999999999999,Debit,Columbus,Online,26,Student,143,1,518.54,0,Young Low-Balance
+1309.79,Debit,San Francisco,ATM,23,Student,139,1,1258.9300000000003,0,Young Low-Balance
+729.38,Debit,Los Angeles,ATM,68,Doctor,90,1,9127.65,3,Senior High-Balance
+137.49,Debit,Fort Worth,ATM,34,Engineer,50,1,4471.05,2,Mid-Career Growing
+504.71,Debit,Detroit,Online,29,Engineer,60,1,6214.54,2,Mid-Career Growing
+371.47,Credit,Milwaukee,Branch,24,Student,58,1,1187.04,0,Young Low-Balance
+430.35,Debit,Charlotte,Online,36,Doctor,205,1,354.89999999999964,0,Young Low-Balance
+230.32,Debit,Las Vegas,Branch,35,Engineer,55,1,791.46,0,Young Low-Balance
+121.71,Debit,Chicago,ATM,52,Retired,140,1,5878.89,1,Older Moderate-Balance
+98.87,Debit,Detroit,Online,20,Student,179,1,533.1999999999998,0,Young Low-Balance
+117.55,Debit,Fresno,ATM,24,Student,35,1,897.9399999999996,0,Young Low-Balance
+244.64,Debit,Tucson,Branch,30,Doctor,103,1,9159.56,2,Mid-Career Growing
+321.93,Debit,Nashville,ATM,45,Engineer,12,1,4392.73,2,Mid-Career Growing
+346.65,Debit,Washington,Online,30,Engineer,60,1,6356.96,2,Mid-Career Growing
+388.65,Debit,Oklahoma City,ATM,76,Retired,43,1,7896.85,1,Older Moderate-Balance
+29.22,Debit,San Antonio,ATM,24,Student,151,1,1649.4300000000003,0,Young Low-Balance
+46.74999999999997,Debit,Colorado Springs,Branch,67,Retired,150,1,2840.4299999999994,1,Older Moderate-Balance
+348.64,Debit,San Jose,Online,57,Retired,128,1,3274.96,1,Older Moderate-Balance
+319.17,Debit,Tucson,Online,73,Retired,81,1,6501.56,1,Older Moderate-Balance
+73.95000000000002,Debit,Kansas City,ATM,26,Student,76,1,363.9200000000001,0,Young Low-Balance
+389.63,Debit,Mesa,Online,27,Engineer,99,1,9748.48,2,Mid-Career Growing
+217.61,Debit,Chicago,ATM,19,Student,45,1,1404.5299999999995,0,Young Low-Balance
+199.84,Debit,Dallas,ATM,21,Student,150,1,706.4399999999996,0,Young Low-Balance
+56.35,Debit,Charlotte,ATM,44,Doctor,75,1,5095.73,2,Mid-Career Growing
+248.95,Credit,San Francisco,Branch,65,Retired,29,1,3059.79,1,Older Moderate-Balance
+142.58,Debit,San Antonio,ATM,33,Engineer,145,1,7844.23,2,Mid-Career Growing
+1607.55,Debit,Phoenix,ATM,31,Engineer,156,1,6227.99,2,Mid-Career Growing
+333.78,Debit,San Diego,ATM,60,Retired,98,1,6810.94,1,Older Moderate-Balance
+332.59,Debit,San Antonio,Online,55,Retired,143,1,1457.0699999999997,1,Older Moderate-Balance
+236.81,Debit,Oklahoma City,Branch,22,Student,15,1,813.6799999999998,0,Young Low-Balance
+417.8,Credit,Philadelphia,Branch,27,Student,130,1,1518.8200000000002,0,Young Low-Balance
+319.27,Debit,San Antonio,ATM,50,Doctor,150,1,10269.78,3,Senior High-Balance
+820.62,Credit,Fresno,Branch,61,Doctor,158,1,6024.8,1,Older Moderate-Balance
+474.77,Credit,Indianapolis,Online,56,Engineer,50,1,2158.59,1,Older Moderate-Balance
+542.72,Credit,Indianapolis,Branch,43,Doctor,92,1,6011.8,2,Mid-Career Growing
+79.79999999999998,Debit,Fort Worth,ATM,73,Retired,76,1,6372.58,1,Older Moderate-Balance
+46.24000000000001,Debit,San Diego,Branch,57,Engineer,52,1,2569.56,1,Older Moderate-Balance
+327.8,Debit,San Francisco,ATM,61,Doctor,54,1,10585.48,3,Senior High-Balance
+445.79,Debit,Las Vegas,ATM,52,Doctor,161,1,717.9899999999998,1,Older Moderate-Balance
+55.890000000000015,Debit,Fresno,Online,72,Retired,150,1,3689.65,1,Older Moderate-Balance
+158.41,Debit,Sacramento,Branch,28,Student,16,1,1512.16,0,Young Low-Balance
+101.19,Credit,Denver,Online,64,Doctor,75,1,14389.45,3,Senior High-Balance
+827.14,Debit,El Paso,Branch,36,Engineer,265,4,9800.21,2,Mid-Career Growing
+61.97,Debit,Phoenix,ATM,74,Retired,95,1,7014.69,1,Older Moderate-Balance
+27.210000000000008,Debit,San Jose,ATM,79,Retired,102,1,3520.61,1,Older Moderate-Balance
+173.74,Debit,Houston,Online,80,Retired,64,1,4913.42,1,Older Moderate-Balance
+176.11,Debit,San Jose,Branch,38,Engineer,105,1,9155.35,2,Mid-Career Growing
+88.4,Debit,Fort Worth,Online,46,Engineer,174,1,2567.53,1,Older Moderate-Balance
+567.92,Debit,Columbus,Online,53,Retired,14,1,3779.47,1,Older Moderate-Balance
+138.11,Credit,Phoenix,Online,68,Retired,104,1,4177.65,1,Older Moderate-Balance
+456.93,Credit,Virginia Beach,Branch,28,Engineer,193,1,7284.76,2,Mid-Career Growing
+101.42,Debit,Atlanta,Online,66,Retired,146,1,6530.59,1,Older Moderate-Balance
+300.61,Debit,El Paso,Online,44,Doctor,51,1,7895.54,2,Mid-Career Growing
+265.94,Debit,Boston,Online,54,Engineer,132,1,6781.3,1,Older Moderate-Balance
+345.54,Debit,San Diego,Online,29,Engineer,50,1,2091.78,0,Young Low-Balance
+411.52,Debit,Los Angeles,ATM,41,Doctor,88,1,11108.39,3,Senior High-Balance
+111.21,Debit,Portland,Branch,35,Doctor,111,1,9088.36,2,Mid-Career Growing
+316.37,Debit,Colorado Springs,ATM,53,Engineer,86,1,4671.69,1,Older Moderate-Balance
+260.63,Debit,Fort Worth,Branch,37,Engineer,142,1,7534.73,2,Mid-Career Growing
+92.36,Debit,Dallas,ATM,29,Engineer,144,1,6353.14,2,Mid-Career Growing
+262.06,Debit,Oklahoma City,Branch,63,Doctor,118,1,13587.52,3,Senior High-Balance
+64.5,Debit,Denver,ATM,74,Retired,230,1,1351.2400000000002,1,Older Moderate-Balance
+253.55,Debit,Jacksonville,ATM,28,Engineer,85,5,2797.26,0,Young Low-Balance
+175.94,Debit,Indianapolis,ATM,57,Retired,89,1,3728.04,1,Older Moderate-Balance
+199.47,Debit,Detroit,Online,57,Doctor,142,1,6067.44,1,Older Moderate-Balance
+51.06999999999999,Debit,Dallas,Branch,63,Retired,133,1,4292.16,1,Older Moderate-Balance
+435.86,Debit,Jacksonville,ATM,56,Retired,134,1,3801.82,1,Older Moderate-Balance
+74.72999999999999,Credit,Jacksonville,Branch,64,Retired,162,1,6353.22,1,Older Moderate-Balance
+182.79,Credit,Louisville,Online,23,Student,14,1,1251.8500000000004,0,Young Low-Balance
+628.3599999999999,Debit,Austin,Online,44,Doctor,108,1,11869.71,3,Senior High-Balance
+268.39,Debit,San Antonio,Online,29,Doctor,177,1,9409.43,2,Mid-Career Growing
+560.15,Credit,Memphis,Online,50,Engineer,92,1,817.8299999999999,1,Older Moderate-Balance
+351.99,Debit,Chicago,ATM,80,Retired,45,2,3663.64,1,Older Moderate-Balance
+132.36,Debit,Colorado Springs,Branch,28,Student,160,1,319.64999999999964,0,Young Low-Balance
+24.77000000000001,Credit,Nashville,Online,40,Engineer,17,1,478.2300000000005,0,Young Low-Balance
+668.67,Debit,Detroit,Online,44,Doctor,143,4,13446.809999999998,3,Senior High-Balance
+80.23999999999998,Credit,New York,Branch,53,Doctor,58,1,8012.81,3,Senior High-Balance
+8.650000000000006,Debit,Mesa,ATM,68,Retired,198,1,4201.22,1,Older Moderate-Balance
+178.91,Debit,Omaha,ATM,18,Student,19,1,8870.89,2,Mid-Career Growing
+115.22,Debit,San Francisco,Branch,27,Engineer,108,1,906.2000000000004,0,Young Low-Balance
+161.63,Debit,San Jose,Online,46,Doctor,276,1,9286.37,3,Senior High-Balance
+542.75,Credit,Nashville,Branch,70,Retired,63,1,2224.08,1,Older Moderate-Balance
+317.47,Credit,Sacramento,Online,67,Doctor,16,1,14639.28,3,Senior High-Balance
+280.99,Debit,Houston,Branch,45,Engineer,29,1,9733.59,3,Senior High-Balance
+24.19,Debit,San Diego,ATM,29,Engineer,28,1,2756.2,0,Young Low-Balance
+372.41,Debit,San Diego,ATM,55,Retired,143,1,3233.87,1,Older Moderate-Balance
+247.17,Credit,Chicago,Branch,65,Retired,149,1,2611.64,1,Older Moderate-Balance
+48.78,Credit,Kansas City,Branch,18,Student,136,1,552.0600000000004,0,Young Low-Balance
+4.150000000000034,Credit,Omaha,Branch,60,Retired,119,1,6017.36,1,Older Moderate-Balance
+60.99000000000001,Debit,Oklahoma City,Branch,34,Engineer,58,1,7281.46,2,Mid-Career Growing
+408.19,Debit,Mesa,Branch,26,Engineer,241,1,6847.47,2,Mid-Career Growing
+524.6,Debit,El Paso,Branch,58,Doctor,76,1,13017.7,3,Senior High-Balance
+108.96,Debit,Milwaukee,ATM,26,Student,247,1,7597.66,2,Mid-Career Growing
+70.03,Debit,Nashville,Branch,63,Retired,49,1,7330.31,1,Older Moderate-Balance
+324.04,Debit,Virginia Beach,ATM,54,Retired,30,1,2248.06,1,Older Moderate-Balance
+39.68999999999997,Debit,Austin,Online,70,Retired,163,1,3524.68,1,Older Moderate-Balance
+81.27000000000001,Credit,Seattle,Online,22,Student,68,1,1814.48,0,Young Low-Balance
+193.82,Debit,Kansas City,Branch,37,Engineer,176,1,3886.77,2,Mid-Career Growing
+474.05000000000007,Debit,San Jose,ATM,57,Retired,214,1,1484.31,1,Older Moderate-Balance
+39.21000000000001,Debit,Miami,ATM,66,Doctor,245,4,9385.57,3,Senior High-Balance
+637.75,Debit,Dallas,Branch,79,Retired,152,1,4202.92,1,Older Moderate-Balance
+153.59,Credit,Portland,Branch,66,Retired,174,1,4813.12,1,Older Moderate-Balance
+186.6,Debit,Tucson,Branch,18,Student,139,1,9716.68,2,Mid-Career Growing
+644.08,Debit,Atlanta,Online,24,Student,55,1,1980.62,0,Young Low-Balance
+305.0,Debit,Phoenix,ATM,22,Student,222,1,944.83,0,Young Low-Balance
+233.1,Credit,Nashville,Branch,42,Doctor,37,1,7469.2,2,Mid-Career Growing
+793.13,Debit,Memphis,Online,68,Doctor,76,1,13389.16,3,Senior High-Balance
+224.19,Debit,Houston,ATM,52,Doctor,93,1,8475.47,3,Senior High-Balance
+214.83,Credit,Tucson,ATM,23,Student,63,1,991.69,0,Young Low-Balance
+163.46,Credit,Baltimore,Branch,63,Retired,111,1,6953.8,1,Older Moderate-Balance
+194.99,Debit,Jacksonville,Branch,34,Engineer,91,1,1370.0299999999995,0,Young Low-Balance
+23.40000000000001,Debit,El Paso,ATM,46,Doctor,175,4,14851.28,3,Senior High-Balance
+227.5,Debit,Sacramento,Online,34,Doctor,277,1,11505.350000000002,2,Mid-Career Growing
+259.9,Debit,Oklahoma City,Online,26,Student,100,1,914.2800000000002,0,Young Low-Balance
+59.50999999999999,Credit,Dallas,Online,36,Doctor,55,1,9955.88,2,Mid-Career Growing
+1074.95,Debit,Jacksonville,Branch,20,Student,91,1,530.8599999999997,0,Young Low-Balance
+112.94,Credit,San Antonio,Online,73,Retired,31,1,3807.84,1,Older Moderate-Balance
+11.810000000000002,Debit,Phoenix,ATM,21,Student,131,1,320.25,0,Young Low-Balance
+329.14,Debit,Sacramento,Branch,55,Doctor,14,1,12033.92,3,Senior High-Balance
+154.24,Debit,Mesa,ATM,61,Retired,82,1,6109.55,1,Older Moderate-Balance
+233.44,Debit,Chicago,Online,20,Student,297,1,1691.88,0,Young Low-Balance
+1137.63,Debit,Baltimore,ATM,26,Student,144,1,1629.12,0,Young Low-Balance
+98.71,Debit,Fort Worth,ATM,32,Doctor,117,1,10095.23,2,Mid-Career Growing
+87.38,Debit,Atlanta,Branch,21,Student,252,1,1504.9899999999998,0,Young Low-Balance
+83.39000000000001,Debit,Omaha,Branch,32,Doctor,158,1,13182.11,3,Senior High-Balance
+267.55,Debit,Charlotte,Online,46,Engineer,40,1,4330.04,1,Older Moderate-Balance
+870.05,Debit,El Paso,ATM,29,Doctor,39,1,905.25,0,Young Low-Balance
+164.51,Debit,Louisville,Branch,78,Retired,110,1,3553.69,1,Older Moderate-Balance
+758.12,Debit,San Francisco,ATM,69,Retired,90,1,6164.65,1,Older Moderate-Balance
+103.76000000000002,Debit,Kansas City,Online,28,Engineer,188,1,9626.14,2,Mid-Career Growing
+583.92,Debit,Kansas City,Online,55,Engineer,139,1,6364.14,1,Older Moderate-Balance
+204.06,Debit,Washington,Online,77,Retired,159,1,4351.83,1,Older Moderate-Balance
+53.50999999999999,Debit,New York,Online,56,Retired,165,1,5773.5,1,Older Moderate-Balance
+1108.46,Debit,Los Angeles,Branch,30,Engineer,262,1,9257.04,2,Mid-Career Growing
+120.17,Debit,Portland,ATM,49,Doctor,105,1,5403.79,1,Older Moderate-Balance
+220.8,Debit,Indianapolis,Online,31,Engineer,28,1,8135.310000000001,2,Mid-Career Growing
+119.01,Debit,Philadelphia,ATM,45,Doctor,87,1,9798.26,3,Senior High-Balance
+183.32,Debit,Raleigh,ATM,21,Student,74,1,137.42000000000007,0,Young Low-Balance
+858.88,Debit,Jacksonville,Online,60,Engineer,227,1,7015.46,1,Older Moderate-Balance
+11.460000000000008,Credit,San Francisco,Online,41,Engineer,128,1,2356.71,0,Young Low-Balance
+61.370000000000005,Debit,Columbus,Branch,75,Retired,164,1,4294.44,1,Older Moderate-Balance
+103.08,Credit,Milwaukee,Branch,49,Engineer,150,1,9251.38,3,Senior High-Balance
+425.18,Credit,Colorado Springs,Online,26,Engineer,172,1,9880.71,2,Mid-Career Growing
+60.96000000000001,Debit,Colorado Springs,ATM,52,Retired,238,1,6189.24,1,Older Moderate-Balance
+64.21000000000001,Debit,Omaha,ATM,51,Doctor,37,1,12540.18,3,Senior High-Balance
+523.02,Debit,Jacksonville,Online,53,Retired,83,1,4586.11,1,Older Moderate-Balance
+50.25999999999999,Debit,Las Vegas,Branch,65,Retired,164,1,1519.38,1,Older Moderate-Balance
+110.08,Debit,Detroit,Branch,19,Student,95,1,1447.2599999999998,0,Young Low-Balance
+54.47,Credit,Philadelphia,Branch,23,Student,34,1,1131.42,0,Young Low-Balance
+79.76000000000002,Debit,Kansas City,Online,68,Doctor,115,1,10278.75,3,Senior High-Balance
+16.789999999999964,Credit,Detroit,Online,30,Doctor,146,1,535.1499999999996,0,Young Low-Balance
+1531.31,Debit,San Diego,Online,18,Student,62,4,859.8599999999997,0,Young Low-Balance
+68.62,Debit,Omaha,Branch,29,Doctor,157,1,13891.469999999998,3,Senior High-Balance
+643.38,Credit,Detroit,Online,18,Student,105,1,1046.7400000000002,0,Young Low-Balance
+328.34,Credit,San Diego,Online,42,Engineer,31,1,2840.45,0,Young Low-Balance
+72.68,Debit,Seattle,Online,69,Retired,44,1,6216.77,1,Older Moderate-Balance
+354.76,Debit,Detroit,Branch,51,Doctor,279,1,10141.92,3,Senior High-Balance
+793.88,Credit,Los Angeles,ATM,22,Student,252,1,1404.06,0,Young Low-Balance
+29.22,Debit,Detroit,ATM,27,Engineer,69,1,7795.790000000001,2,Mid-Career Growing
+366.43,Credit,Portland,Online,21,Student,92,1,1560.4499999999998,0,Young Low-Balance
+120.86,Debit,Colorado Springs,Online,33,Doctor,162,4,13566.579999999998,3,Senior High-Balance
+233.74,Debit,Boston,Online,72,Retired,142,1,4749.54,1,Older Moderate-Balance
+471.84,Debit,Raleigh,ATM,18,Student,138,1,1044.3299999999997,0,Young Low-Balance
+213.4,Credit,Fort Worth,Branch,73,Retired,100,1,2012.24,1,Older Moderate-Balance
+254.21,Debit,Phoenix,ATM,48,Engineer,46,1,2487.2,1,Older Moderate-Balance
+577.73,Debit,San Jose,ATM,37,Doctor,63,1,14977.989999999998,3,Senior High-Balance
+170.26,Debit,Chicago,ATM,27,Student,265,1,1969.48,0,Young Low-Balance
+337.73,Debit,San Antonio,Online,78,Retired,107,4,7001.2,1,Older Moderate-Balance
+330.61,Credit,Nashville,Branch,64,Retired,113,1,2525.25,1,Older Moderate-Balance
+132.33,Credit,Phoenix,ATM,35,Engineer,47,1,7457.94,2,Mid-Career Growing
+74.03999999999999,Debit,Memphis,Online,18,Student,66,1,1690.23,0,Young Low-Balance
+197.18,Debit,Tucson,Online,28,Engineer,135,1,3114.92,0,Young Low-Balance
+590.01,Debit,San Jose,Online,29,Doctor,140,3,9791.74,2,Mid-Career Growing
+697.82,Debit,New York,Online,44,Engineer,153,1,6824.0,2,Mid-Career Growing
+302.76,Debit,Sacramento,ATM,38,Engineer,88,3,8583.39,2,Mid-Career Growing
+148.0,Debit,Tucson,Branch,20,Student,35,1,1488.65,0,Young Low-Balance
+22.25999999999999,Debit,San Antonio,Branch,19,Student,55,1,5583.88,2,Mid-Career Growing
+0.8600000000000136,Debit,Colorado Springs,ATM,25,Student,139,1,1357.2200000000007,0,Young Low-Balance
+757.1,Debit,Atlanta,Branch,65,Doctor,203,1,10553.23,3,Senior High-Balance
+38.81,Credit,Virginia Beach,Online,25,Student,145,1,1619.6,0,Young Low-Balance
+76.51000000000002,Credit,Mesa,Online,49,Engineer,120,4,9475.4,3,Senior High-Balance
+32.46000000000001,Debit,Charlotte,Online,31,Doctor,10,1,8656.18,2,Mid-Career Growing
+1022.75,Credit,San Jose,Branch,62,Doctor,158,1,207.73999999999972,1,Older Moderate-Balance
+20.64000000000001,Debit,Charlotte,Branch,22,Student,59,1,949.38,0,Young Low-Balance
+662.11,Debit,Atlanta,Branch,23,Student,219,1,1996.38,0,Young Low-Balance
+35.04999999999998,Debit,Boston,Branch,30,Doctor,105,1,14330.469999999998,3,Senior High-Balance
+214.73,Credit,Los Angeles,ATM,46,Doctor,26,1,5368.42,2,Mid-Career Growing
+25.379999999999967,Debit,Louisville,Branch,57,Engineer,66,1,8616.05,3,Senior High-Balance
+617.66,Debit,Memphis,ATM,41,Engineer,40,1,5906.58,2,Mid-Career Growing
+446.39,Debit,Houston,ATM,63,Retired,77,1,7863.6,1,Older Moderate-Balance
+377.92,Debit,Raleigh,Branch,33,Engineer,204,1,2254.71,0,Young Low-Balance
+11.039999999999964,Debit,Phoenix,Online,30,Engineer,43,1,6983.04,2,Mid-Career Growing
+275.46,Debit,Fort Worth,ATM,36,Doctor,67,1,9697.75,2,Mid-Career Growing
+179.76,Debit,Philadelphia,Online,78,Retired,81,1,5909.52,1,Older Moderate-Balance
+32.34,Debit,Kansas City,Branch,44,Doctor,45,1,7847.62,2,Mid-Career Growing
+273.92,Debit,Portland,Branch,79,Retired,109,1,4543.56,1,Older Moderate-Balance
+388.98,Debit,Fresno,ATM,23,Student,155,1,1819.91,0,Young Low-Balance
+492.84,Debit,Indianapolis,ATM,25,Student,38,1,577.6700000000001,0,Young Low-Balance
+148.85,Debit,Mesa,ATM,57,Doctor,25,1,7802.36,1,Older Moderate-Balance
+185.99,Credit,Fresno,Branch,41,Engineer,53,1,402.4499999999998,0,Young Low-Balance
+322.48,Debit,Jacksonville,ATM,27,Student,57,1,1238.4300000000003,0,Young Low-Balance
+20.27000000000001,Debit,Miami,Branch,18,Student,22,1,796.3499999999999,0,Young Low-Balance
+280.61,Debit,Mesa,ATM,47,Engineer,129,3,7888.76,2,Mid-Career Growing
+104.23,Credit,Louisville,Online,63,Retired,108,1,5009.29,1,Older Moderate-Balance
+353.59,Credit,New York,Branch,52,Retired,109,5,1822.34,1,Older Moderate-Balance
+55.85999999999999,Debit,Seattle,Online,39,Engineer,68,1,5346.46,2,Mid-Career Growing
+95.55,Debit,Louisville,Branch,33,Engineer,51,1,2434.74,0,Young Low-Balance
+477.0700000000001,Debit,Columbus,Online,27,Engineer,278,1,6568.07,2,Mid-Career Growing
+21.41,Debit,Louisville,Online,57,Doctor,99,1,658.9099999999999,1,Older Moderate-Balance
+278.28,Debit,Jacksonville,Branch,28,Student,26,1,1346.88,0,Young Low-Balance
+215.39,Debit,Detroit,ATM,27,Student,216,1,1582.5500000000002,0,Young Low-Balance
+194.37,Debit,Milwaukee,ATM,66,Doctor,161,1,14395.879999999996,3,Senior High-Balance
+19.590000000000003,Debit,Charlotte,Branch,64,Retired,122,1,1061.6900000000005,1,Older Moderate-Balance
+81.35,Debit,Houston,Online,41,Engineer,103,1,7192.45,2,Mid-Career Growing
+314.54,Credit,Virginia Beach,Branch,58,Engineer,228,1,9923.45,3,Senior High-Balance
+466.64,Debit,Las Vegas,ATM,58,Doctor,11,1,10915.11,3,Senior High-Balance
+472.48,Debit,New York,Branch,55,Engineer,87,1,7128.82,1,Older Moderate-Balance
+67.15,Debit,Indianapolis,Online,59,Doctor,14,1,9028.49,3,Senior High-Balance
+102.67,Debit,Albuquerque,Branch,79,Retired,119,1,4656.94,1,Older Moderate-Balance
+460.09,Credit,Fresno,Online,35,Doctor,146,3,6990.64,2,Mid-Career Growing
+453.49,Debit,Seattle,Branch,66,Doctor,147,1,6366.43,1,Older Moderate-Balance
+267.17,Debit,Seattle,ATM,26,Student,170,1,1382.62,0,Young Low-Balance
+111.26,Debit,Boston,ATM,66,Doctor,43,1,14350.11,3,Senior High-Balance
+121.17,Debit,Phoenix,ATM,68,Doctor,158,1,12990.77,3,Senior High-Balance
+213.28,Debit,Mesa,Branch,51,Retired,94,1,4835.91,1,Older Moderate-Balance
+187.88,Debit,Nashville,ATM,60,Engineer,180,1,2154.58,1,Older Moderate-Balance
+471.88,Credit,San Jose,Online,34,Doctor,141,1,14833.34,3,Senior High-Balance
+83.78999999999999,Debit,Nashville,ATM,57,Engineer,47,1,5061.3,1,Older Moderate-Balance
+99.16,Debit,San Francisco,Online,79,Retired,202,1,2607.58,1,Older Moderate-Balance
+839.33,Credit,Louisville,Branch,60,Doctor,86,1,11538.969999999998,3,Senior High-Balance
+29.91,Credit,Philadelphia,Online,76,Retired,43,3,2834.84,1,Older Moderate-Balance
+4.2400000000000375,Debit,San Diego,Online,38,Engineer,38,1,7822.73,2,Mid-Career Growing
+50.28999999999999,Credit,Raleigh,Online,58,Doctor,64,1,7604.9,1,Older Moderate-Balance
+135.85,Debit,Fresno,Online,57,Retired,269,1,1480.3900000000003,1,Older Moderate-Balance
+368.53,Debit,Raleigh,Branch,68,Doctor,34,1,13696.309999999998,3,Senior High-Balance
+17.94999999999999,Credit,Sacramento,Branch,64,Doctor,135,1,12344.899999999998,3,Senior High-Balance
+127.79999999999998,Credit,Virginia Beach,Branch,31,Engineer,47,1,8630.99,2,Mid-Career Growing
+16.72999999999996,Debit,Houston,Online,45,Engineer,48,1,2202.62,1,Older Moderate-Balance
+317.12,Debit,Fort Worth,Branch,44,Doctor,80,1,14409.739999999998,3,Senior High-Balance
+476.63,Debit,Charlotte,ATM,79,Retired,115,1,4894.25,1,Older Moderate-Balance
+156.58,Debit,Portland,Branch,24,Student,160,1,8981.61,2,Mid-Career Growing
+55.120000000000005,Credit,Houston,Online,34,Engineer,261,1,3791.99,0,Young Low-Balance
+15.740000000000038,Debit,Denver,Branch,27,Student,38,1,690.1599999999999,0,Young Low-Balance
+297.15,Debit,Phoenix,Online,76,Retired,178,1,5449.37,1,Older Moderate-Balance
+647.85,Debit,Omaha,Branch,36,Doctor,121,1,13779.969999999998,3,Senior High-Balance
+75.03999999999999,Debit,El Paso,ATM,49,Engineer,178,1,9648.6,3,Senior High-Balance
+273.92,Debit,Virginia Beach,Online,28,Student,35,1,1029.15,0,Young Low-Balance
+215.8,Credit,Jacksonville,Branch,51,Retired,66,1,3656.62,1,Older Moderate-Balance
+963.77,Debit,Louisville,ATM,41,Engineer,248,1,6710.51,2,Mid-Career Growing
+420.6,Debit,Louisville,Branch,26,Student,55,1,1778.75,0,Young Low-Balance
+688.36,Credit,Memphis,Branch,23,Student,22,1,5191.13,2,Mid-Career Growing
+285.18,Credit,Sacramento,Branch,55,Doctor,150,1,14847.969999999998,3,Senior High-Balance
+213.55,Debit,Boston,ATM,63,Doctor,15,1,5238.37,1,Older Moderate-Balance
+463.11,Credit,Las Vegas,Branch,51,Doctor,159,1,10238.82,3,Senior High-Balance
+309.56,Debit,Charlotte,Online,58,Doctor,147,1,972.0400000000004,1,Older Moderate-Balance
+377.08,Credit,Mesa,Branch,26,Student,71,1,6430.86,2,Mid-Career Growing
+77.25,Debit,Virginia Beach,Branch,68,Doctor,157,1,14077.969999999998,3,Senior High-Balance
+146.92,Debit,Portland,ATM,64,Retired,272,1,3990.6,1,Older Moderate-Balance
+126.6,Debit,San Antonio,Branch,22,Student,146,1,961.65,0,Young Low-Balance
+101.34,Debit,Boston,ATM,24,Student,46,1,703.2600000000002,0,Young Low-Balance
+184.97,Debit,Denver,Branch,58,Doctor,268,1,1156.6699999999996,1,Older Moderate-Balance
+451.15,Debit,Colorado Springs,ATM,46,Engineer,175,1,1356.4699999999998,0,Young Low-Balance
+516.47,Credit,Charlotte,ATM,25,Student,94,1,1305.0600000000004,0,Young Low-Balance
+880.04,Debit,Sacramento,ATM,25,Student,29,1,261.97000000000025,0,Young Low-Balance
+66.69,Credit,San Antonio,Branch,25,Student,140,1,1210.33,0,Young Low-Balance
+95.75,Debit,Los Angeles,Branch,31,Engineer,169,1,337.6199999999999,0,Young Low-Balance
+98.03,Debit,El Paso,Branch,54,Engineer,165,1,6323.45,1,Older Moderate-Balance
+617.66,Debit,Boston,ATM,42,Engineer,128,1,7155.95,2,Mid-Career Growing
+888.57,Debit,San Antonio,Online,62,Retired,102,1,7896.14,1,Older Moderate-Balance
+107.48,Debit,Omaha,Branch,22,Student,129,1,591.2299999999996,0,Young Low-Balance
+36.56999999999999,Debit,Omaha,ATM,62,Retired,69,1,2583.07,1,Older Moderate-Balance
+575.62,Debit,Oklahoma City,Online,43,Doctor,129,1,234.40999999999983,0,Young Low-Balance
+84.89000000000001,Debit,San Jose,ATM,37,Engineer,70,1,4735.61,2,Mid-Career Growing
+7.759999999999991,Credit,Las Vegas,Online,52,Retired,84,1,7393.11,2,Mid-Career Growing
+109.29999999999998,Debit,Fort Worth,Branch,56,Doctor,27,1,13510.11,3,Senior High-Balance
+230.08,Debit,Austin,Online,79,Retired,124,1,4466.1,1,Older Moderate-Balance
+361.92,Debit,Detroit,ATM,54,Retired,111,1,7474.31,1,Older Moderate-Balance
+71.28999999999999,Debit,Chicago,ATM,68,Retired,55,2,7225.63,1,Older Moderate-Balance
+122.45,Debit,New York,Branch,46,Doctor,98,1,7255.49,2,Mid-Career Growing
+642.53,Debit,Mesa,ATM,65,Doctor,128,1,11417.91,3,Senior High-Balance
+175.21,Credit,Mesa,ATM,69,Doctor,69,1,6039.04,1,Older Moderate-Balance
+168.0,Credit,Tucson,Branch,32,Engineer,11,1,3498.58,0,Young Low-Balance
+11.460000000000008,Debit,Chicago,Online,67,Retired,73,1,6628.75,1,Older Moderate-Balance
+382.07,Credit,Omaha,Branch,62,Doctor,147,1,10156.09,3,Senior High-Balance
+13.47999999999999,Debit,Las Vegas,Online,18,Student,20,3,521.8800000000001,0,Young Low-Balance
+65.32,Debit,Mesa,ATM,28,Student,54,1,9165.02,2,Mid-Career Growing
+83.07,Debit,Miami,Branch,27,Engineer,291,4,6704.76,2,Mid-Career Growing
+730.1,Credit,Chicago,Branch,77,Retired,93,1,6384.05,1,Older Moderate-Balance
+85.31,Debit,Kansas City,ATM,62,Retired,27,1,6095.65,1,Older Moderate-Balance
+726.61,Debit,Phoenix,ATM,18,Student,277,1,1008.7600000000002,0,Young Low-Balance
+130.4,Debit,Raleigh,Branch,45,Engineer,63,1,4381.24,2,Mid-Career Growing
+68.1,Debit,Milwaukee,ATM,20,Student,47,1,1382.8000000000002,0,Young Low-Balance
+65.26000000000002,Debit,Sacramento,Branch,26,Student,72,1,7380.63,2,Mid-Career Growing
+191.62,Debit,Jacksonville,Branch,63,Doctor,51,1,1981.67,1,Older Moderate-Balance
+212.88,Debit,Fresno,Online,39,Doctor,122,1,7036.72,2,Mid-Career Growing
+88.38,Debit,Virginia Beach,ATM,30,Engineer,138,1,3707.82,0,Young Low-Balance
+390.09,Debit,El Paso,Online,26,Engineer,49,1,2617.23,0,Young Low-Balance
+48.28999999999999,Debit,San Diego,Online,37,Engineer,242,1,8883.4,2,Mid-Career Growing
+333.83,Debit,Fresno,ATM,63,Retired,135,1,1660.66,1,Older Moderate-Balance
+1074.29,Debit,Portland,Branch,67,Retired,79,1,2011.6,1,Older Moderate-Balance
+100.27,Debit,Miami,Online,79,Retired,51,1,4309.9,1,Older Moderate-Balance
+44.53999999999999,Debit,San Antonio,ATM,31,Engineer,164,1,362.3999999999997,0,Young Low-Balance
+82.16999999999999,Debit,Fort Worth,Branch,28,Student,21,1,1913.06,0,Young Low-Balance
+1045.45,Debit,Baltimore,Online,19,Student,150,1,563.4600000000005,0,Young Low-Balance
+447.42,Debit,Charlotte,Online,32,Engineer,65,1,6133.22,2,Mid-Career Growing
+590.26,Credit,Austin,Branch,25,Student,48,1,1068.2799999999995,0,Young Low-Balance
+192.73,Debit,Milwaukee,Branch,71,Retired,157,1,2037.75,1,Older Moderate-Balance
+136.05,Debit,Atlanta,Online,24,Student,63,3,1127.5399999999995,0,Young Low-Balance
+11.569999999999991,Credit,New York,Branch,56,Retired,64,1,2061.61,1,Older Moderate-Balance
+7.819999999999993,Debit,Boston,ATM,36,Engineer,273,1,2240.49,0,Young Low-Balance
+79.43,Debit,Dallas,ATM,74,Retired,72,1,6579.37,1,Older Moderate-Balance
+386.97,Debit,Raleigh,Branch,58,Retired,137,1,1876.35,1,Older Moderate-Balance
+51.22,Debit,Fresno,Branch,23,Student,82,1,1664.59,0,Young Low-Balance
+256.05,Debit,Nashville,ATM,54,Retired,35,1,6910.18,1,Older Moderate-Balance
+7.789999999999992,Debit,Los Angeles,Branch,34,Doctor,298,1,1319.85,0,Young Low-Balance
+233.71,Debit,Louisville,Branch,63,Doctor,11,1,6095.5,1,Older Moderate-Balance
+176.37,Debit,Boston,Branch,55,Retired,126,1,2420.86,1,Older Moderate-Balance
+86.40999999999998,Debit,Fresno,ATM,75,Retired,125,1,3128.71,1,Older Moderate-Balance
+21.57,Debit,San Francisco,ATM,54,Retired,71,1,7587.48,1,Older Moderate-Balance
+82.66999999999999,Debit,Milwaukee,Branch,26,Student,46,1,290.59000000000015,0,Young Low-Balance
+543.47,Debit,Los Angeles,ATM,18,Student,122,1,6165.03,2,Mid-Career Growing
+346.76,Credit,San Jose,Branch,21,Student,116,1,1637.75,0,Young Low-Balance
+47.47999999999999,Debit,El Paso,Branch,24,Student,66,1,585.5199999999995,0,Young Low-Balance
+64.91999999999999,Debit,Atlanta,Branch,58,Engineer,236,1,5481.76,1,Older Moderate-Balance
+350.72,Credit,Fresno,ATM,28,Student,48,1,1982.9,0,Young Low-Balance
+3.8000000000000114,Debit,Charlotte,Online,65,Doctor,174,1,5766.96,1,Older Moderate-Balance
+22.54000000000002,Debit,El Paso,Online,26,Engineer,42,1,7139.11,2,Mid-Career Growing
+167.47,Debit,Sacramento,ATM,35,Engineer,103,1,2293.13,0,Young Low-Balance
+43.650000000000006,Credit,Charlotte,Branch,30,Engineer,212,1,2870.67,0,Young Low-Balance
+390.77,Debit,Portland,Online,44,Doctor,34,1,5500.56,2,Mid-Career Growing
+508.1600000000001,Debit,Mesa,ATM,39,Engineer,131,1,5609.44,2,Mid-Career Growing
+332.33,Debit,Kansas City,ATM,27,Student,101,1,192.6300000000001,0,Young Low-Balance
+362.09,Debit,New York,Branch,32,Engineer,31,1,6590.28,2,Mid-Career Growing
+42.58000000000001,Debit,San Jose,Online,30,Doctor,80,1,13485.0,3,Senior High-Balance
+248.66,Debit,Chicago,Online,28,Engineer,113,1,2571.39,0,Young Low-Balance
+461.25,Credit,Sacramento,Online,54,Doctor,171,1,676.1000000000004,1,Older Moderate-Balance
+61.77000000000001,Debit,Charlotte,Branch,56,Doctor,49,1,12352.2,3,Senior High-Balance
+268.92,Debit,Chicago,Branch,29,Engineer,148,1,8765.38,2,Mid-Career Growing
+219.02,Credit,San Diego,Online,54,Engineer,68,1,7375.73,1,Older Moderate-Balance
+125.14,Debit,Baltimore,Branch,20,Student,31,1,1845.1800000000003,0,Young Low-Balance
+47.6,Debit,Austin,Online,53,Engineer,115,1,1382.5099999999998,1,Older Moderate-Balance
+592.82,Debit,Memphis,Online,74,Retired,248,1,7508.98,1,Older Moderate-Balance
+372.5,Debit,Nashville,ATM,22,Student,211,1,3901.82,0,Young Low-Balance
+4.719999999999999,Debit,Fort Worth,Branch,32,Engineer,20,1,4792.01,2,Mid-Career Growing
+144.93,Debit,Fresno,Branch,42,Engineer,74,1,6887.52,2,Mid-Career Growing
+316.56,Debit,Denver,Online,28,Engineer,261,1,8643.51,2,Mid-Career Growing
+421.25,Debit,Fort Worth,Online,25,Student,66,1,7174.69,2,Mid-Career Growing
+185.71,Debit,Virginia Beach,Branch,48,Engineer,194,1,2679.91,1,Older Moderate-Balance
+1432.02,Debit,Louisville,Branch,60,Retired,138,1,4315.07,1,Older Moderate-Balance
+26.27000000000001,Credit,Portland,Online,45,Engineer,177,1,8853.93,2,Mid-Career Growing
+297.03,Debit,Austin,Online,61,Retired,151,1,1088.6199999999994,1,Older Moderate-Balance
+341.67,Debit,Omaha,Branch,53,Retired,96,5,1442.29,1,Older Moderate-Balance
+99.52,Debit,San Diego,ATM,52,Engineer,127,1,3798.09,1,Older Moderate-Balance
+139.69,Debit,Indianapolis,Online,52,Engineer,180,1,9567.94,3,Senior High-Balance
+112.72,Debit,Washington,Branch,31,Doctor,17,1,9630.0,2,Mid-Career Growing
+568.88,Debit,Nashville,Branch,19,Student,105,1,1307.8599999999997,0,Young Low-Balance
+189.03,Debit,Oklahoma City,ATM,28,Student,50,1,1916.46,0,Young Low-Balance
+189.08,Debit,Miami,Branch,68,Doctor,238,1,10790.8,3,Senior High-Balance
+958.9,Debit,Memphis,Branch,31,Engineer,135,1,9977.49,2,Mid-Career Growing
+283.15,Debit,Baltimore,Online,24,Student,180,1,603.7900000000004,0,Young Low-Balance
+151.82,Debit,Chicago,ATM,51,Retired,105,1,2197.12,1,Older Moderate-Balance
+438.59,Debit,San Jose,Online,37,Engineer,103,1,8994.39,2,Mid-Career Growing
+501.15,Debit,Phoenix,Branch,47,Engineer,208,1,8821.84,2,Mid-Career Growing
+917.81,Debit,Kansas City,ATM,64,Retired,75,2,3173.17,1,Older Moderate-Balance
+8.949999999999989,Debit,Oklahoma City,Online,76,Retired,102,1,3299.84,1,Older Moderate-Balance
+173.6,Debit,Austin,Online,21,Student,160,1,421.4399999999996,0,Young Low-Balance
+149.4,Debit,Chicago,ATM,53,Retired,123,1,1035.2199999999998,1,Older Moderate-Balance
+388.21,Credit,Columbus,Branch,53,Doctor,237,1,9724.49,3,Senior High-Balance
+484.30000000000007,Credit,Boston,Online,61,Retired,230,3,7910.3,1,Older Moderate-Balance
+126.04,Credit,Charlotte,Branch,65,Retired,167,1,6041.69,1,Older Moderate-Balance
+52.03999999999999,Credit,Colorado Springs,Branch,50,Doctor,31,1,8436.12,3,Senior High-Balance
+389.7,Credit,Austin,Branch,62,Doctor,216,1,7125.15,1,Older Moderate-Balance
+309.77,Credit,San Antonio,Online,67,Retired,137,1,4378.14,1,Older Moderate-Balance
+202.55,Debit,Dallas,ATM,21,Student,34,2,701.7299999999996,0,Young Low-Balance
+724.18,Debit,Fort Worth,Branch,41,Doctor,134,1,10922.78,3,Senior High-Balance
+124.98,Debit,Washington,ATM,24,Student,78,1,642.0,0,Young Low-Balance
+487.3200000000001,Debit,Kansas City,Branch,52,Doctor,164,1,7707.96,2,Mid-Career Growing
+635.91,Credit,Jacksonville,Branch,46,Doctor,78,1,13267.09,3,Senior High-Balance
+205.65,Debit,Houston,Branch,62,Retired,144,1,3582.16,1,Older Moderate-Balance
+39.41,Debit,Louisville,Branch,25,Student,132,1,921.91,0,Young Low-Balance
+254.0,Debit,Nashville,Branch,35,Doctor,63,1,5788.53,2,Mid-Career Growing
+436.80000000000007,Debit,Houston,Branch,36,Engineer,213,1,4515.43,2,Mid-Career Growing
+224.73,Debit,Miami,Branch,76,Retired,63,1,7551.89,1,Older Moderate-Balance
+752.69,Credit,Dallas,ATM,65,Doctor,115,1,14489.69,3,Senior High-Balance
+78.5,Credit,San Jose,Branch,31,Doctor,41,1,13991.5,3,Senior High-Balance
+50.0,Credit,Jacksonville,ATM,53,Doctor,87,1,185.8699999999999,1,Older Moderate-Balance
+132.42,Debit,Denver,ATM,18,Student,164,1,726.3899999999999,0,Young Low-Balance
+83.16,Debit,Los Angeles,ATM,61,Retired,177,1,3065.87,1,Older Moderate-Balance
+149.02,Credit,Fort Worth,Branch,46,Engineer,176,1,9379.72,3,Senior High-Balance
+74.27000000000001,Credit,Memphis,Online,59,Doctor,148,1,13696.61,3,Senior High-Balance
+876.57,Credit,Portland,ATM,62,Retired,118,1,3743.63,1,Older Moderate-Balance
+615.58,Debit,Jacksonville,ATM,42,Doctor,133,1,14343.0,3,Senior High-Balance
+643.03,Credit,Jacksonville,Online,36,Engineer,52,1,2882.16,0,Young Low-Balance
+7.949999999999989,Debit,Phoenix,ATM,79,Retired,65,1,5631.2,1,Older Moderate-Balance
+270.92,Credit,Louisville,Branch,77,Retired,143,1,4574.43,1,Older Moderate-Balance
+499.48,Debit,Charlotte,ATM,24,Student,133,1,1242.62,0,Young Low-Balance
+841.5,Credit,Atlanta,Branch,25,Student,287,1,352.3100000000004,0,Young Low-Balance
+138.82,Debit,Fort Worth,Online,77,Retired,53,1,3100.22,1,Older Moderate-Balance
+231.46,Credit,Miami,Branch,60,Engineer,83,1,4707.24,1,Older Moderate-Balance
+292.08,Debit,Columbus,ATM,72,Retired,32,1,7950.48,1,Older Moderate-Balance
+63.97999999999999,Debit,Baltimore,Online,54,Doctor,258,1,7954.12,3,Senior High-Balance
+235.21,Debit,Boston,Branch,67,Doctor,74,1,5946.61,1,Older Moderate-Balance
+201.73,Debit,Baltimore,Online,57,Engineer,78,1,6650.71,1,Older Moderate-Balance
+161.31,Debit,Nashville,ATM,28,Student,13,1,1268.6699999999996,0,Young Low-Balance
+18.410000000000025,Debit,Atlanta,Branch,53,Doctor,168,1,8287.54,3,Senior High-Balance
+471.75,Credit,San Jose,Branch,34,Doctor,41,1,12948.5,3,Senior High-Balance
+290.02,Debit,Milwaukee,Branch,55,Engineer,246,1,4746.71,1,Older Moderate-Balance
+48.04999999999998,Debit,New York,Branch,27,Engineer,38,1,5334.97,2,Mid-Career Growing
+359.42,Debit,Baltimore,Branch,55,Doctor,30,1,1765.4499999999998,1,Older Moderate-Balance
+32.91,Debit,Fort Worth,Online,19,Student,255,1,427.3000000000002,0,Young Low-Balance
+31.81,Debit,Fort Worth,Online,51,Retired,149,1,1406.6,1,Older Moderate-Balance
+220.2,Debit,Boston,Online,28,Student,102,1,1075.15,0,Young Low-Balance
+476.03,Credit,Houston,Branch,77,Retired,99,1,5958.34,1,Older Moderate-Balance
+141.91,Debit,Miami,Branch,23,Student,49,1,791.9700000000003,0,Young Low-Balance
+95.83,Debit,Washington,Online,27,Student,91,1,1726.4,0,Young Low-Balance
+51.150000000000006,Credit,Los Angeles,Branch,46,Engineer,199,1,8992.25,2,Mid-Career Growing
+50.75,Debit,Boston,ATM,62,Doctor,185,1,8271.47,3,Senior High-Balance
+185.07,Debit,Colorado Springs,Branch,22,Student,159,1,636.4200000000001,0,Young Low-Balance
+293.54,Debit,Sacramento,Online,40,Engineer,45,1,2290.1,0,Young Low-Balance
+285.26,Debit,Atlanta,ATM,28,Student,93,1,167.72000000000023,0,Young Low-Balance
+743.03,Debit,New York,ATM,50,Engineer,174,1,4111.38,1,Older Moderate-Balance
+297.86,Credit,Milwaukee,ATM,28,Student,96,1,1680.1400000000003,0,Young Low-Balance
+231.92,Debit,Indianapolis,ATM,66,Doctor,12,1,5715.08,1,Older Moderate-Balance
+295.82,Credit,Chicago,Branch,47,Engineer,46,1,5897.73,2,Mid-Career Growing
+81.08000000000001,Debit,Omaha,ATM,58,Engineer,55,1,7788.91,1,Older Moderate-Balance
+775.6,Credit,Mesa,Branch,79,Retired,158,1,3898.64,1,Older Moderate-Balance
+211.91,Debit,Indianapolis,Online,20,Student,181,1,927.4700000000004,0,Young Low-Balance
+17.210000000000008,Debit,Omaha,Online,23,Student,219,1,914.16,0,Young Low-Balance
+38.369999999999976,Debit,San Antonio,ATM,63,Doctor,135,1,8647.04,3,Senior High-Balance
+269.79,Debit,San Jose,ATM,52,Engineer,17,1,1292.1,1,Older Moderate-Balance
+605.42,Debit,Mesa,ATM,21,Student,33,1,392.34000000000015,0,Young Low-Balance
+29.19,Credit,Nashville,Branch,58,Doctor,41,1,12059.85,3,Senior High-Balance
+701.7,Credit,Seattle,Online,61,Retired,64,1,6643.24,1,Older Moderate-Balance
+862.34,Debit,Kansas City,Branch,57,Doctor,72,1,9903.48,3,Senior High-Balance
+36.97000000000003,Debit,Virginia Beach,Branch,41,Engineer,79,1,2850.92,0,Young Low-Balance
+137.59,Debit,Nashville,ATM,30,Doctor,95,1,10679.67,2,Mid-Career Growing
+168.11,Credit,New York,Online,51,Doctor,12,1,10652.13,3,Senior High-Balance
+430.98,Debit,Baltimore,Branch,24,Student,93,1,569.25,0,Young Low-Balance
+13.870000000000005,Debit,Phoenix,Branch,24,Student,20,1,954.83,0,Young Low-Balance
+175.07,Debit,Las Vegas,Online,28,Engineer,169,2,9274.64,2,Mid-Career Growing
+302.82,Debit,Jacksonville,ATM,36,Engineer,175,1,9384.54,2,Mid-Career Growing
+406.81,Debit,New York,Online,66,Retired,84,1,1968.36,1,Older Moderate-Balance
+256.3,Debit,New York,Online,53,Retired,172,1,4203.05,1,Older Moderate-Balance
+80.96000000000001,Credit,Jacksonville,Online,19,Student,97,1,959.94,0,Young Low-Balance
+95.78,Debit,Atlanta,Online,22,Student,27,1,271.6400000000003,0,Young Low-Balance
+379.54,Credit,Indianapolis,Branch,41,Doctor,118,1,12571.759999999998,3,Senior High-Balance
+903.19,Debit,El Paso,Online,22,Student,65,1,8627.08,2,Mid-Career Growing
+142.19,Debit,Houston,Branch,18,Student,27,4,524.46,0,Young Low-Balance
+847.45,Debit,Jacksonville,Branch,28,Student,175,1,422.3199999999997,0,Young Low-Balance
+295.18,Credit,Dallas,Branch,66,Doctor,31,1,12961.53,3,Senior High-Balance
+18.46000000000004,Debit,Charlotte,Branch,68,Retired,213,1,6381.6,1,Older Moderate-Balance
+603.23,Debit,Detroit,Branch,28,Student,48,1,117.97999999999956,0,Young Low-Balance
+54.5,Credit,Philadelphia,Branch,57,Retired,147,1,1715.2200000000005,1,Older Moderate-Balance
+414.77,Debit,San Francisco,Online,29,Doctor,274,1,5599.81,2,Mid-Career Growing
+886.19,Debit,Colorado Springs,Branch,61,Retired,69,1,7904.24,1,Older Moderate-Balance
+440.03,Debit,San Jose,Online,49,Engineer,88,1,1490.4399999999996,1,Older Moderate-Balance
+76.39000000000001,Debit,Denver,Branch,18,Student,219,1,5976.0,2,Mid-Career Growing
+595.91,Credit,San Antonio,ATM,19,Student,162,1,1673.7600000000002,0,Young Low-Balance
+6.030000000000001,Debit,Chicago,Branch,76,Retired,70,1,3290.72,1,Older Moderate-Balance
+249.34,Debit,Charlotte,ATM,26,Engineer,197,1,3030.97,0,Young Low-Balance
+421.52,Debit,San Jose,Branch,20,Student,67,1,369.8599999999997,0,Young Low-Balance
+189.77,Debit,Raleigh,Branch,58,Engineer,24,1,6570.36,1,Older Moderate-Balance
+73.19,Debit,Atlanta,Branch,76,Retired,213,1,2264.98,1,Older Moderate-Balance
+188.13,Credit,Jacksonville,Online,75,Retired,198,1,5029.87,1,Older Moderate-Balance
+30.52000000000001,Debit,Jacksonville,Branch,62,Doctor,122,1,12327.739999999998,3,Senior High-Balance
+1235.69,Credit,San Jose,Branch,20,Student,118,1,420.25,0,Young Low-Balance
+1159.39,Debit,Oklahoma City,Online,41,Doctor,150,1,6499.53,2,Mid-Career Growing
+170.24,Debit,San Francisco,Branch,62,Retired,133,1,5172.99,1,Older Moderate-Balance
+56.620000000000005,Debit,Austin,Branch,54,Doctor,121,1,8981.1,3,Senior High-Balance
+53.140000000000015,Debit,Las Vegas,ATM,34,Doctor,70,1,7915.0,2,Mid-Career Growing
+587.23,Debit,Omaha,Online,27,Student,144,1,500.84000000000015,0,Young Low-Balance
+21.269999999999985,Credit,Indianapolis,Online,62,Retired,114,1,7392.79,1,Older Moderate-Balance
+1397.59,Credit,Austin,ATM,26,Student,144,1,1134.79,0,Young Low-Balance
+76.02000000000001,Credit,Albuquerque,Online,34,Doctor,189,1,14765.41,3,Senior High-Balance
+135.15,Debit,Colorado Springs,Online,72,Retired,50,1,5878.14,1,Older Moderate-Balance
+39.47999999999996,Debit,Omaha,ATM,56,Retired,38,1,5889.51,1,Older Moderate-Balance
+451.68,Debit,Houston,Online,33,Engineer,15,1,4381.54,2,Mid-Career Growing
+355.0,Credit,Fort Worth,Online,26,Student,33,1,185.47000000000023,0,Young Low-Balance
+427.69,Debit,Raleigh,ATM,43,Engineer,236,1,2443.54,0,Young Low-Balance
+254.86,Debit,Boston,Branch,23,Student,102,1,699.9000000000001,0,Young Low-Balance
+190.17,Debit,Baltimore,ATM,49,Doctor,265,1,12893.85,3,Senior High-Balance
+206.63,Credit,Oklahoma City,Online,59,Retired,128,1,7626.53,1,Older Moderate-Balance
+93.22,Debit,Charlotte,Online,52,Retired,52,1,1014.63,1,Older Moderate-Balance
+641.06,Debit,Colorado Springs,ATM,23,Student,25,1,1602.13,0,Young Low-Balance
+314.55,Credit,Dallas,Branch,27,Student,19,2,1105.8900000000003,0,Young Low-Balance
+836.45,Debit,Virginia Beach,Online,61,Retired,63,1,1731.8900000000003,1,Older Moderate-Balance
+1095.09,Debit,San Francisco,ATM,29,Engineer,52,1,8692.47,2,Mid-Career Growing
+189.45,Credit,Boston,Branch,53,Doctor,62,1,12578.75,3,Senior High-Balance
+91.84,Credit,Mesa,Branch,67,Retired,80,1,1712.41,1,Older Moderate-Balance
+609.52,Debit,Washington,ATM,78,Retired,169,1,3485.03,1,Older Moderate-Balance
+859.3,Credit,Colorado Springs,Branch,78,Retired,68,1,1146.7799999999995,1,Older Moderate-Balance
+100.01,Debit,Philadelphia,ATM,50,Doctor,63,1,6393.12,2,Mid-Career Growing
+28.78,Credit,Tucson,Online,40,Doctor,51,1,680.5500000000002,0,Young Low-Balance
+111.08,Debit,Chicago,Online,70,Doctor,83,1,7037.34,1,Older Moderate-Balance
+470.96,Credit,Indianapolis,Online,69,Doctor,124,2,12991.03,3,Senior High-Balance
+52.22999999999999,Credit,San Francisco,Branch,28,Student,96,1,105.01000000000022,0,Young Low-Balance
+78.62,Debit,Oklahoma City,Branch,32,Doctor,52,1,1360.85,0,Young Low-Balance
+333.97,Debit,Fresno,Branch,52,Doctor,45,1,5237.36,1,Older Moderate-Balance
+30.870000000000005,Debit,Fresno,ATM,33,Doctor,295,1,14348.649999999998,3,Senior High-Balance
+710.4299999999998,Debit,San Diego,Online,67,Retired,115,1,5625.55,1,Older Moderate-Balance
+220.23,Debit,Milwaukee,ATM,41,Engineer,48,1,3438.02,0,Young Low-Balance
+27.28,Debit,Atlanta,ATM,29,Doctor,96,1,10668.24,2,Mid-Career Growing
+101.52,Debit,Tucson,ATM,49,Engineer,98,1,2018.9,1,Older Moderate-Balance
+162.65,Debit,New York,ATM,59,Engineer,147,1,9500.95,3,Senior High-Balance
+10.52000000000001,Debit,Kansas City,ATM,55,Retired,30,1,2472.99,1,Older Moderate-Balance
+270.72,Debit,Los Angeles,Branch,38,Doctor,37,1,6522.47,2,Mid-Career Growing
+247.58,Debit,San Antonio,ATM,39,Engineer,152,1,778.7399999999998,0,Young Low-Balance
+359.65,Credit,Jacksonville,Online,25,Student,289,1,219.5299999999997,0,Young Low-Balance
+109.91,Debit,Seattle,Branch,38,Doctor,90,1,12896.059999999998,3,Senior High-Balance
+215.72,Credit,Columbus,Branch,30,Engineer,137,1,8697.11,2,Mid-Career Growing
+224.28,Debit,Chicago,Online,64,Retired,68,1,5767.51,1,Older Moderate-Balance
+608.79,Debit,Fort Worth,Online,55,Engineer,157,1,2991.17,1,Older Moderate-Balance
+840.16,Credit,Colorado Springs,Branch,20,Student,68,1,1236.7600000000002,0,Young Low-Balance
+203.34,Debit,Phoenix,ATM,60,Doctor,66,1,13586.989999999998,3,Senior High-Balance
+90.88,Debit,Colorado Springs,ATM,26,Engineer,284,1,7117.35,2,Mid-Career Growing
+60.10999999999999,Credit,Albuquerque,Branch,61,Retired,122,1,7235.87,1,Older Moderate-Balance
+393.92,Debit,Memphis,Branch,72,Retired,47,1,7318.64,1,Older Moderate-Balance
+19.39000000000001,Debit,Colorado Springs,ATM,43,Doctor,45,1,9847.6,3,Senior High-Balance
+557.41,Credit,Washington,Online,80,Retired,49,1,2968.75,1,Older Moderate-Balance
+57.06999999999999,Credit,Boston,Online,31,Doctor,99,1,9323.71,2,Mid-Career Growing
+395.27,Credit,Miami,Online,18,Student,167,1,1764.08,0,Young Low-Balance
+289.05,Debit,New York,ATM,75,Retired,116,1,5683.49,1,Older Moderate-Balance
+46.10999999999999,Debit,San Francisco,Online,33,Doctor,233,1,5225.73,2,Mid-Career Growing
+335.5,Debit,Sacramento,ATM,63,Retired,47,1,6445.4,1,Older Moderate-Balance
+388.0700000000001,Debit,Seattle,Online,24,Student,68,1,289.71000000000004,0,Young Low-Balance
+520.86,Credit,Sacramento,Online,51,Engineer,66,1,9200.74,3,Senior High-Balance
+787.41,Debit,Memphis,Online,25,Student,39,1,300.8699999999999,0,Young Low-Balance
+31.69999999999999,Credit,Raleigh,ATM,48,Doctor,121,1,743.8999999999996,1,Older Moderate-Balance
+22.30000000000001,Debit,Philadelphia,ATM,21,Student,90,1,1200.35,0,Young Low-Balance
+203.12,Debit,San Jose,ATM,56,Retired,181,1,1562.3900000000003,1,Older Moderate-Balance
+315.94,Credit,Raleigh,Branch,49,Doctor,172,1,7719.71,2,Mid-Career Growing
+192.23,Debit,Albuquerque,Online,54,Engineer,39,3,2610.67,1,Older Moderate-Balance
+1510.71,Debit,Oklahoma City,Online,66,Retired,51,1,2060.02,1,Older Moderate-Balance
+0.2599999999999909,Debit,Oklahoma City,Online,20,Student,173,1,1833.67,0,Young Low-Balance
+210.77,Debit,Mesa,ATM,71,Retired,161,1,5396.65,1,Older Moderate-Balance
+406.65,Debit,Mesa,ATM,57,Doctor,107,1,12995.7,3,Senior High-Balance
+422.9,Debit,Tucson,ATM,40,Engineer,111,1,7616.43,2,Mid-Career Growing
+20.620000000000005,Credit,Philadelphia,ATM,35,Doctor,225,1,12500.8,3,Senior High-Balance
+174.39,Debit,San Francisco,ATM,19,Student,36,1,1127.0800000000004,0,Young Low-Balance
+54.85,Credit,San Francisco,Branch,58,Retired,40,1,2727.45,1,Older Moderate-Balance
+204.7,Debit,Oklahoma City,Branch,49,Doctor,95,5,5117.03,1,Older Moderate-Balance
+16.55000000000001,Debit,Tucson,Branch,26,Engineer,159,1,6089.79,2,Mid-Career Growing
+91.32,Debit,Milwaukee,Branch,58,Engineer,77,1,2618.1000000000004,1,Older Moderate-Balance
+49.620000000000005,Debit,Portland,ATM,55,Engineer,111,1,3841.42,1,Older Moderate-Balance
+487.1600000000001,Credit,Los Angeles,Branch,28,Student,84,1,321.21000000000004,0,Young Low-Balance
+405.6,Debit,Tucson,Online,37,Engineer,44,1,9754.73,2,Mid-Career Growing
+512.95,Debit,Columbus,Branch,57,Engineer,143,1,9584.52,3,Senior High-Balance
+345.94,Debit,Portland,ATM,31,Doctor,163,1,7624.56,2,Mid-Career Growing
+356.56,Debit,New York,Online,47,Engineer,52,1,2485.73,1,Older Moderate-Balance
+10.310000000000002,Debit,Louisville,Online,36,Engineer,280,1,2137.9,0,Young Low-Balance
+211.69,Debit,Atlanta,Branch,30,Doctor,111,1,6412.85,2,Mid-Career Growing
+221.49,Credit,Oklahoma City,Branch,23,Student,196,1,707.25,0,Young Low-Balance
+116.88,Debit,Memphis,ATM,45,Doctor,263,1,7717.34,2,Mid-Career Growing
+328.77,Credit,San Diego,Online,39,Doctor,247,1,6967.03,2,Mid-Career Growing
+77.53,Debit,Louisville,Branch,54,Retired,55,1,5158.6,1,Older Moderate-Balance
+421.74,Debit,San Jose,Online,67,Doctor,103,1,12031.14,3,Senior High-Balance
+313.69,Debit,Oklahoma City,Branch,73,Retired,152,1,7093.68,1,Older Moderate-Balance
+411.72,Debit,Washington,Branch,29,Doctor,153,1,8539.86,2,Mid-Career Growing
+508.73,Debit,Chicago,Branch,59,Retired,89,1,7640.57,1,Older Moderate-Balance
+153.08,Debit,Omaha,ATM,24,Student,201,1,1292.21,0,Young Low-Balance
+23.00999999999999,Debit,Las Vegas,Branch,63,Retired,166,1,5958.75,1,Older Moderate-Balance
+69.28,Debit,Los Angeles,Online,25,Student,129,1,708.7400000000002,0,Young Low-Balance
+51.25,Credit,Austin,Branch,28,Student,66,1,1744.4,0,Young Low-Balance
+407.65,Debit,Denver,ATM,25,Student,263,1,273.77999999999975,0,Young Low-Balance
+459.25,Debit,Tucson,Branch,25,Student,59,1,130.76000000000022,0,Young Low-Balance
+301.56,Debit,Seattle,Branch,49,Doctor,118,1,10389.6,3,Senior High-Balance
+17.669999999999987,Debit,San Diego,Online,63,Doctor,91,1,1048.1800000000003,1,Older Moderate-Balance
+5.289999999999964,Credit,San Francisco,Online,32,Doctor,132,1,12896.68,3,Senior High-Balance
+401.37,Debit,Los Angeles,Branch,43,Engineer,251,1,8208.54,2,Mid-Career Growing
+145.4,Debit,Tucson,Online,38,Engineer,24,1,5244.49,2,Mid-Career Growing
+34.31,Debit,Philadelphia,ATM,24,Student,251,1,1484.7600000000002,0,Young Low-Balance
+780.59,Credit,Tucson,Online,23,Student,145,1,6513.34,2,Mid-Career Growing
+282.65,Debit,Fort Worth,ATM,35,Doctor,161,1,13801.149999999998,3,Senior High-Balance
+305.27,Debit,Las Vegas,Online,68,Doctor,147,1,12958.649999999998,3,Senior High-Balance
+185.81,Debit,Austin,Online,32,Doctor,116,1,9588.71,2,Mid-Career Growing
+447.9500000000001,Debit,Tucson,Branch,29,Engineer,75,1,7544.4,2,Mid-Career Growing
+279.3,Debit,Oklahoma City,ATM,19,Student,48,1,1193.61,0,Young Low-Balance
+611.15,Debit,Detroit,ATM,27,Student,121,1,892.8299999999999,0,Young Low-Balance
+275.2,Debit,New York,Online,54,Engineer,81,1,1230.12,1,Older Moderate-Balance
+427.79,Debit,San Jose,Branch,18,Student,189,1,1479.6700000000003,0,Young Low-Balance
+102.81,Debit,Seattle,Branch,76,Retired,47,1,3228.87,1,Older Moderate-Balance
+22.610000000000014,Debit,Seattle,Online,19,Student,145,1,1111.6700000000003,0,Young Low-Balance
+68.28,Debit,Boston,Online,56,Engineer,293,1,3213.16,1,Older Moderate-Balance
+33.650000000000006,Credit,New York,Online,63,Doctor,146,1,12719.93,3,Senior High-Balance
+362.68,Credit,Miami,ATM,63,Retired,137,1,2040.77,1,Older Moderate-Balance
+73.22999999999999,Debit,San Francisco,Branch,20,Student,172,1,1309.85,0,Young Low-Balance
+654.49,Credit,Austin,Online,25,Student,104,1,164.60999999999967,0,Young Low-Balance
+18.56,Credit,Memphis,Branch,49,Engineer,161,1,4230.37,1,Older Moderate-Balance
+389.05,Debit,Dallas,ATM,27,Student,41,1,761.0,0,Young Low-Balance
+66.91,Debit,Seattle,ATM,39,Doctor,85,1,871.0999999999999,0,Young Low-Balance
+335.48,Debit,Oklahoma City,Branch,45,Engineer,155,1,3023.16,1,Older Moderate-Balance
+38.140000000000015,Debit,Albuquerque,Online,19,Student,174,1,1119.21,0,Young Low-Balance
+1076.98,Debit,Detroit,Branch,60,Doctor,173,1,11833.73,3,Senior High-Balance
+360.02,Debit,Dallas,Online,68,Retired,68,1,6400.59,1,Older Moderate-Balance
+567.71,Debit,Memphis,Online,63,Doctor,80,1,13884.239999999998,3,Senior High-Balance
+218.19,Debit,Austin,ATM,19,Student,185,1,620.8299999999999,0,Young Low-Balance
+209.99,Debit,Denver,ATM,19,Student,40,1,1938.01,0,Young Low-Balance
+11.02000000000001,Debit,Tucson,Branch,19,Student,280,1,964.79,0,Young Low-Balance
+83.43,Debit,New York,Online,56,Retired,109,1,1870.16,1,Older Moderate-Balance
+344.97,Debit,Austin,Online,34,Doctor,106,1,5577.94,2,Mid-Career Growing
+172.29,Debit,El Paso,ATM,36,Engineer,283,1,8700.8,2,Mid-Career Growing
+195.54,Debit,Omaha,Online,60,Retired,255,1,2794.66,1,Older Moderate-Balance
+180.46,Debit,Fresno,ATM,25,Student,34,1,831.7500000000005,0,Young Low-Balance
+692.55,Debit,Charlotte,Branch,53,Retired,109,1,2451.56,1,Older Moderate-Balance
+147.31,Credit,Mesa,Online,34,Doctor,92,1,13625.52,3,Senior High-Balance
+107.48,Debit,Los Angeles,Branch,20,Student,103,1,1379.39,0,Young Low-Balance
+1831.02,Credit,Columbus,Online,62,Doctor,83,1,11498.01,3,Senior High-Balance
+81.51000000000002,Debit,Washington,Branch,25,Student,97,1,865.4899999999993,0,Young Low-Balance
+365.48,Credit,Seattle,Online,76,Retired,216,1,7147.4,1,Older Moderate-Balance
+491.1,Credit,Houston,Online,35,Engineer,125,1,7833.85,2,Mid-Career Growing
+452.8,Debit,Los Angeles,Branch,80,Retired,151,1,4840.67,1,Older Moderate-Balance
+88.42,Debit,El Paso,ATM,62,Doctor,91,1,12381.45,3,Senior High-Balance
+155.53,Debit,Baltimore,ATM,29,Engineer,66,1,4008.05,0,Young Low-Balance
+991.82,Debit,Milwaukee,Online,43,Engineer,300,1,3493.13,2,Mid-Career Growing
+39.24000000000001,Debit,Dallas,ATM,77,Retired,106,1,6462.41,1,Older Moderate-Balance
+152.01,Debit,Fort Worth,ATM,42,Engineer,111,3,4625.12,2,Mid-Career Growing
+78.77000000000001,Credit,Las Vegas,ATM,48,Engineer,50,1,6470.57,2,Mid-Career Growing
+26.5,Debit,Indianapolis,Online,48,Engineer,179,1,4854.83,1,Older Moderate-Balance
+83.62,Debit,Raleigh,ATM,48,Doctor,146,1,12652.22,3,Senior High-Balance
+142.78,Debit,San Diego,Branch,68,Doctor,150,1,11705.88,3,Senior High-Balance
+55.99000000000001,Debit,El Paso,ATM,35,Doctor,95,1,932.61,0,Young Low-Balance
+774.48,Debit,Louisville,Branch,61,Doctor,31,1,11613.580000000002,3,Senior High-Balance
+105.37,Debit,Sacramento,ATM,25,Student,160,1,1068.5500000000002,0,Young Low-Balance
+118.83,Debit,Virginia Beach,Online,28,Student,295,1,1616.3000000000002,0,Young Low-Balance
+46.22,Debit,San Jose,Branch,23,Student,217,1,471.27999999999975,0,Young Low-Balance
+659.71,Credit,San Jose,Branch,21,Student,148,1,106.85999999999969,0,Young Low-Balance
+377.97,Debit,Miami,Online,72,Retired,160,1,2457.1,1,Older Moderate-Balance
+114.1,Debit,Boston,Branch,69,Retired,148,1,5882.12,1,Older Moderate-Balance
+11.299999999999985,Credit,Louisville,Online,55,Retired,41,1,1938.99,1,Older Moderate-Balance
+95.5,Debit,Omaha,Online,57,Retired,17,1,4079.09,1,Older Moderate-Balance
+130.93,Credit,Houston,Branch,28,Engineer,149,1,860.1199999999999,0,Young Low-Balance
+272.97,Debit,Boston,Online,68,Retired,174,1,7811.31,1,Older Moderate-Balance
+73.35,Debit,San Francisco,Branch,24,Student,47,1,1181.8399999999997,0,Young Low-Balance
+29.94,Debit,San Francisco,ATM,58,Doctor,243,1,10915.54,3,Senior High-Balance
+307.24,Debit,San Jose,ATM,19,Student,136,2,1670.7200000000005,0,Young Low-Balance
+820.46,Credit,Fort Worth,Online,53,Engineer,243,1,5621.86,1,Older Moderate-Balance
+153.07,Debit,Detroit,ATM,56,Engineer,116,1,8873.43,3,Senior High-Balance
+52.94,Debit,Tucson,Branch,41,Doctor,146,1,6990.92,2,Mid-Career Growing
+384.41,Debit,Jacksonville,ATM,60,Engineer,65,1,7831.560000000001,1,Older Moderate-Balance
+235.42,Debit,Phoenix,Branch,51,Retired,175,1,6173.23,1,Older Moderate-Balance
+114.23,Debit,Dallas,ATM,56,Doctor,64,1,9523.72,3,Senior High-Balance
+12.619999999999976,Debit,El Paso,Branch,33,Doctor,60,1,6420.47,2,Mid-Career Growing
+997.37,Debit,Fort Worth,ATM,23,Student,145,1,1146.09,0,Young Low-Balance
+373.52,Debit,Colorado Springs,ATM,35,Engineer,235,1,6430.41,2,Mid-Career Growing
+336.05,Debit,San Antonio,Branch,28,Student,164,1,1635.0500000000002,0,Young Low-Balance
+112.27,Debit,Seattle,Branch,58,Doctor,102,1,7369.89,1,Older Moderate-Balance
+494.96,Debit,Sacramento,ATM,40,Engineer,132,1,6903.68,2,Mid-Career Growing
+561.58,Debit,Sacramento,Online,65,Doctor,23,1,11748.86,3,Senior High-Balance
+440.94000000000005,Debit,San Antonio,Online,42,Doctor,148,1,7303.23,2,Mid-Career Growing
+71.9,Debit,Los Angeles,Branch,29,Doctor,51,1,10619.35,2,Mid-Career Growing
+256.66,Credit,Raleigh,Online,54,Retired,137,1,1794.5,1,Older Moderate-Balance
+166.55,Credit,Houston,Branch,59,Doctor,99,1,12970.21,3,Senior High-Balance
+276.26,Debit,Louisville,Branch,56,Doctor,143,1,120.89000000000031,1,Older Moderate-Balance
+35.45999999999998,Debit,Indianapolis,ATM,67,Doctor,164,1,5692.31,1,Older Moderate-Balance
+38.140000000000015,Debit,Portland,Branch,50,Engineer,165,1,9879.87,3,Senior High-Balance
+506.26,Credit,Baltimore,ATM,64,Retired,86,1,6266.65,1,Older Moderate-Balance
+736.32,Debit,Indianapolis,Online,31,Doctor,28,1,14268.95,3,Senior High-Balance
+389.43,Credit,Austin,ATM,52,Engineer,151,1,6449.83,1,Older Moderate-Balance
+25.579999999999984,Debit,Omaha,ATM,60,Engineer,166,1,6741.41,1,Older Moderate-Balance
+446.1,Debit,Seattle,ATM,25,Student,243,1,1008.44,0,Young Low-Balance
+147.74,Debit,Raleigh,Branch,23,Student,15,1,1711.7799999999995,0,Young Low-Balance
+1228.81,Debit,San Francisco,ATM,26,Student,254,1,1821.0,0,Young Low-Balance
+46.22999999999999,Debit,Fresno,Online,77,Retired,282,1,5107.75,1,Older Moderate-Balance
+265.37,Debit,Washington,Branch,33,Engineer,77,1,5229.95,2,Mid-Career Growing
+342.57,Debit,Boston,Online,20,Student,91,1,339.15999999999985,0,Young Low-Balance
+417.26,Credit,New York,Online,32,Doctor,45,1,10442.48,2,Mid-Career Growing
+33.629999999999995,Debit,Columbus,Online,63,Retired,76,1,4324.4,1,Older Moderate-Balance
+64.58000000000001,Debit,El Paso,Branch,55,Retired,173,1,6292.29,1,Older Moderate-Balance
+23.22999999999999,Credit,Miami,Branch,21,Student,122,1,269.0100000000002,0,Young Low-Balance
+285.49,Credit,Charlotte,Branch,53,Doctor,109,1,6366.84,1,Older Moderate-Balance
+71.87,Debit,Nashville,ATM,22,Student,258,1,1839.1,0,Young Low-Balance
+308.8,Debit,Baltimore,ATM,53,Retired,41,1,3966.54,1,Older Moderate-Balance
+288.43,Debit,Phoenix,Branch,66,Retired,72,1,4577.09,1,Older Moderate-Balance
+147.46,Credit,Albuquerque,Online,65,Doctor,205,1,7458.03,1,Older Moderate-Balance
+71.34,Debit,Miami,Online,49,Engineer,144,3,6345.03,2,Mid-Career Growing
+170.36,Debit,Indianapolis,ATM,30,Doctor,118,1,6034.73,2,Mid-Career Growing
+965.66,Debit,Raleigh,ATM,53,Engineer,32,1,765.81,1,Older Moderate-Balance
+736.53,Debit,Philadelphia,ATM,55,Engineer,120,1,9826.26,3,Senior High-Balance
+213.42,Debit,Columbus,ATM,45,Engineer,17,1,3736.38,1,Older Moderate-Balance
+94.09,Debit,Miami,Branch,27,Student,203,1,646.8499999999999,0,Young Low-Balance
+263.92,Credit,San Diego,Branch,57,Retired,233,1,4161.71,1,Older Moderate-Balance
+77.5,Credit,Fort Worth,Online,51,Doctor,201,1,11079.77,3,Senior High-Balance
+3.6500000000000057,Debit,Miami,Online,69,Doctor,146,1,10017.11,3,Senior High-Balance
+224.79,Debit,Boston,Online,18,Student,129,1,528.3800000000001,0,Young Low-Balance
+64.29999999999998,Debit,Louisville,ATM,55,Retired,67,1,7530.3,1,Older Moderate-Balance
+111.79,Debit,Jacksonville,Online,62,Doctor,49,1,10887.59,3,Senior High-Balance
+927.16,Debit,San Francisco,ATM,59,Retired,153,1,7104.61,1,Older Moderate-Balance
+613.7,Credit,Fort Worth,Branch,61,Retired,37,1,7307.11,1,Older Moderate-Balance
+26.07,Debit,Baltimore,Branch,20,Student,19,3,349.9800000000005,0,Young Low-Balance
+170.45,Debit,San Francisco,Branch,60,Engineer,199,1,2284.41,1,Older Moderate-Balance
+344.27,Debit,San Antonio,Branch,22,Student,123,1,1918.36,0,Young Low-Balance
+872.72,Debit,Washington,Online,22,Student,288,1,503.0100000000002,0,Young Low-Balance
+292.95,Debit,Memphis,Branch,37,Engineer,55,1,1216.91,0,Young Low-Balance
+28.440000000000023,Debit,Fresno,ATM,18,Student,243,1,1071.04,0,Young Low-Balance
+209.02,Debit,El Paso,ATM,21,Student,74,1,187.89999999999964,0,Young Low-Balance
+20.05000000000004,Debit,Chicago,ATM,72,Retired,171,1,7145.67,1,Older Moderate-Balance
+175.02,Debit,Phoenix,Online,28,Student,71,1,1493.88,0,Young Low-Balance
+89.5,Credit,Louisville,Branch,41,Engineer,134,1,8658.95,2,Mid-Career Growing
+69.96000000000001,Debit,Baltimore,Branch,28,Student,31,1,164.1199999999999,0,Young Low-Balance
+376.78,Credit,Nashville,Online,21,Student,88,1,841.6500000000005,0,Young Low-Balance
+148.54,Credit,Columbus,Branch,71,Retired,107,1,5677.05,1,Older Moderate-Balance
+388.77,Credit,Jacksonville,Online,26,Student,30,1,1658.4899999999998,0,Young Low-Balance
+100.38,Debit,Seattle,Branch,63,Doctor,49,1,10171.68,3,Senior High-Balance
+137.23,Debit,Fresno,Branch,64,Doctor,63,1,13847.989999999998,3,Senior High-Balance
+870.3,Debit,San Jose,ATM,51,Retired,229,1,3688.98,1,Older Moderate-Balance
+458.94,Debit,Detroit,Branch,52,Engineer,180,1,5619.95,1,Older Moderate-Balance
+327.35,Credit,Memphis,Branch,20,Student,175,1,342.0799999999999,0,Young Low-Balance
+757.15,Debit,Raleigh,Online,53,Engineer,38,1,4702.86,1,Older Moderate-Balance
+47.22999999999999,Credit,Memphis,Online,73,Retired,160,1,6659.81,1,Older Moderate-Balance
+170.97,Debit,Nashville,Branch,26,Student,292,1,1265.27,0,Young Low-Balance
+262.43,Credit,San Diego,Online,37,Doctor,274,5,12841.009999999998,3,Senior High-Balance
+659.1499999999999,Debit,Boston,ATM,22,Student,204,1,1241.59,0,Young Low-Balance
+31.53,Debit,Kansas City,Online,25,Student,283,1,874.9300000000003,0,Young Low-Balance
+250.01,Debit,Kansas City,ATM,62,Retired,88,1,1541.48,1,Older Moderate-Balance
+554.15,Debit,Raleigh,ATM,49,Doctor,108,1,14817.219999999998,3,Senior High-Balance
+28.380000000000024,Debit,Sacramento,Branch,55,Doctor,98,1,173.69999999999982,1,Older Moderate-Balance
+16.80000000000001,Debit,San Diego,ATM,49,Doctor,94,1,11847.07,3,Senior High-Balance
+896.79,Debit,Dallas,Online,33,Doctor,168,1,11146.740000000002,2,Mid-Career Growing
+159.0,Debit,Las Vegas,ATM,49,Engineer,38,1,369.79,1,Older Moderate-Balance
+56.31,Credit,Houston,Online,75,Retired,195,1,6396.08,1,Older Moderate-Balance
+203.99,Debit,Philadelphia,Online,52,Retired,215,1,4840.31,1,Older Moderate-Balance
+50.99000000000001,Debit,Detroit,Branch,29,Doctor,76,1,1334.6,0,Young Low-Balance
+101.28,Credit,Chicago,Online,32,Engineer,75,1,2774.35,0,Young Low-Balance
+299.92,Debit,Denver,ATM,27,Student,122,1,1368.0,0,Young Low-Balance
+18.350000000000023,Debit,Nashville,Branch,21,Student,78,1,1293.3900000000003,0,Young Low-Balance
+732.53,Credit,San Jose,ATM,26,Student,116,1,441.54,0,Young Low-Balance
+65.10999999999999,Debit,Nashville,ATM,34,Engineer,150,1,8485.14,2,Mid-Career Growing
+67.07,Credit,Los Angeles,ATM,24,Student,55,1,999.62,0,Young Low-Balance
+137.48,Debit,Seattle,Branch,55,Doctor,47,1,14273.419999999998,3,Senior High-Balance
+398.36,Debit,Columbus,ATM,22,Student,55,1,1863.7,0,Young Low-Balance
+469.46,Debit,New York,ATM,20,Student,149,1,8640.56,2,Mid-Career Growing
+37.58000000000001,Debit,Indianapolis,ATM,57,Doctor,182,1,259.4399999999996,1,Older Moderate-Balance
+160.24,Debit,Washington,ATM,31,Engineer,15,1,5526.97,2,Mid-Career Growing
+315.39,Credit,New York,Branch,23,Student,93,1,929.5999999999996,0,Young Low-Balance
+434.17,Debit,Atlanta,ATM,21,Student,148,5,5335.44,2,Mid-Career Growing
+165.91,Debit,Jacksonville,ATM,26,Student,84,1,587.1199999999999,0,Young Low-Balance
+211.36,Debit,San Francisco,Branch,47,Engineer,194,1,4760.34,1,Older Moderate-Balance
+241.45,Debit,Portland,Online,26,Student,158,1,1594.04,0,Young Low-Balance
+23.24000000000001,Debit,Indianapolis,Branch,68,Doctor,129,1,13777.79,3,Senior High-Balance
+70.88,Credit,Omaha,Branch,74,Retired,176,1,1794.65,1,Older Moderate-Balance
+314.52,Debit,Memphis,ATM,80,Retired,229,1,7071.32,1,Older Moderate-Balance
+181.81,Credit,Austin,Online,78,Retired,122,1,7525.73,1,Older Moderate-Balance
+854.64,Debit,Fort Worth,Branch,56,Retired,118,1,2989.25,1,Older Moderate-Balance
+261.19,Debit,Oklahoma City,ATM,64,Retired,52,1,7620.6,1,Older Moderate-Balance
+220.68,Credit,Raleigh,Online,71,Retired,217,1,5549.2,1,Older Moderate-Balance
+11.859999999999983,Debit,Sacramento,Branch,31,Engineer,129,1,6782.61,2,Mid-Career Growing
+122.65,Debit,Columbus,Online,28,Student,41,1,1968.51,0,Young Low-Balance
+395.16,Debit,Milwaukee,Online,56,Retired,17,1,5340.73,1,Older Moderate-Balance
+704.69,Debit,Las Vegas,Online,51,Retired,150,1,3267.84,1,Older Moderate-Balance
+369.89,Debit,San Antonio,ATM,69,Retired,69,1,6941.47,1,Older Moderate-Balance
+10.91999999999996,Debit,Jacksonville,ATM,67,Retired,268,1,7567.2,1,Older Moderate-Balance
+199.14,Debit,Seattle,Branch,31,Engineer,36,1,7001.25,2,Mid-Career Growing
+620.54,Credit,Omaha,Branch,28,Student,98,1,213.35999999999967,0,Young Low-Balance
+757.79,Debit,Charlotte,Online,22,Student,117,1,1443.02,0,Young Low-Balance
+122.81,Debit,San Jose,Branch,52,Doctor,12,1,8450.84,3,Senior High-Balance
+96.25,Debit,Houston,Online,61,Retired,171,1,7996.7,1,Older Moderate-Balance
+1431.33,Debit,Charlotte,ATM,30,Doctor,49,1,5567.98,2,Mid-Career Growing
+142.55,Debit,Kansas City,Online,67,Doctor,97,1,1262.6799999999998,1,Older Moderate-Balance
+35.94,Credit,Fresno,Branch,23,Student,141,1,1697.2799999999995,0,Young Low-Balance
+24.859999999999985,Debit,Jacksonville,Branch,58,Engineer,292,1,2591.6500000000005,1,Older Moderate-Balance
+103.08,Debit,San Francisco,Online,60,Doctor,109,1,12002.16,3,Senior High-Balance
+116.27,Debit,Portland,Online,57,Engineer,94,1,8726.92,3,Senior High-Balance
+363.84,Debit,Columbus,Online,73,Retired,118,3,5415.64,1,Older Moderate-Balance
+50.900000000000006,Credit,Jacksonville,Online,28,Student,150,1,1277.6999999999998,0,Young Low-Balance
+206.84,Debit,Philadelphia,Branch,20,Student,154,1,454.6599999999999,0,Young Low-Balance
+199.37,Debit,Chicago,Online,24,Student,79,1,1331.2999999999995,0,Young Low-Balance
+1360.01,Credit,Phoenix,Branch,67,Retired,218,1,6601.5,1,Older Moderate-Balance
+18.23000000000001,Debit,Nashville,ATM,56,Engineer,28,1,8422.2,3,Senior High-Balance
+398.7,Debit,Albuquerque,ATM,47,Doctor,276,1,7987.74,2,Mid-Career Growing
+378.2,Debit,Mesa,Branch,40,Engineer,167,1,7372.81,2,Mid-Career Growing
+124.74,Debit,Los Angeles,ATM,49,Engineer,33,1,2987.97,1,Older Moderate-Balance
+17.099999999999994,Debit,Albuquerque,ATM,53,Retired,101,1,1619.54,1,Older Moderate-Balance
+287.05,Debit,Milwaukee,ATM,22,Student,212,1,1204.65,0,Young Low-Balance
+874.72,Debit,San Francisco,Online,28,Engineer,173,1,4630.58,2,Mid-Career Growing
+1762.2800000000002,Debit,Memphis,ATM,24,Student,150,1,1380.34,0,Young Low-Balance
+40.120000000000005,Credit,Dallas,ATM,36,Doctor,269,1,14304.379999999996,3,Senior High-Balance
+125.0,Credit,Indianapolis,Online,49,Engineer,177,1,3215.76,1,Older Moderate-Balance
+348.44,Debit,Baltimore,Online,24,Student,147,1,1022.94,0,Young Low-Balance
+128.4,Debit,Tucson,ATM,69,Retired,31,1,2610.64,1,Older Moderate-Balance
+320.93,Debit,Atlanta,Online,55,Engineer,178,1,9451.66,3,Senior High-Balance
+1.4099999999999966,Debit,Sacramento,ATM,53,Retired,278,1,1244.17,1,Older Moderate-Balance
+50.52000000000001,Debit,Los Angeles,Branch,54,Doctor,293,1,12815.240000000002,3,Senior High-Balance
+383.95,Credit,San Diego,Online,31,Engineer,143,1,9933.56,2,Mid-Career Growing
+12.939999999999998,Debit,Fresno,Branch,23,Student,158,1,921.23,0,Young Low-Balance
+329.75,Debit,Sacramento,Online,56,Retired,211,1,6009.43,1,Older Moderate-Balance
+981.76,Debit,Milwaukee,Online,45,Doctor,234,1,602.3599999999997,0,Young Low-Balance
+99.25,Credit,Phoenix,Online,63,Retired,93,1,2570.34,1,Older Moderate-Balance
+150.6,Debit,Miami,ATM,69,Retired,59,1,3240.14,1,Older Moderate-Balance
+29.5,Debit,San Antonio,Online,73,Retired,129,1,1229.3200000000002,1,Older Moderate-Balance
+54.34,Debit,Albuquerque,ATM,65,Doctor,46,1,8019.89,1,Older Moderate-Balance
+18.24999999999997,Debit,Kansas City,ATM,53,Doctor,18,1,14328.29,3,Senior High-Balance
+633.8699999999999,Debit,Kansas City,Online,27,Student,175,1,330.15999999999985,0,Young Low-Balance
+81.15,Debit,Miami,ATM,19,Student,114,1,1595.2600000000002,0,Young Low-Balance
+83.95000000000002,Debit,New York,Online,75,Retired,170,1,7413.18,1,Older Moderate-Balance
+410.4,Credit,Virginia Beach,ATM,61,Retired,78,1,2563.91,1,Older Moderate-Balance
+172.68,Debit,Baltimore,ATM,33,Doctor,17,1,10724.95,2,Mid-Career Growing
+139.88,Debit,Colorado Springs,ATM,34,Engineer,162,1,2969.71,0,Young Low-Balance
+165.55,Debit,Dallas,Branch,28,Student,115,1,761.7799999999997,0,Young Low-Balance
+53.78999999999999,Credit,Philadelphia,ATM,54,Engineer,137,3,6229.36,1,Older Moderate-Balance
+285.69,Debit,Miami,ATM,63,Retired,35,1,2552.54,1,Older Moderate-Balance
+532.4,Debit,Jacksonville,ATM,22,Student,149,1,1033.73,0,Young Low-Balance
+293.85,Debit,Charlotte,Online,25,Student,144,1,1919.9700000000005,0,Young Low-Balance
+27.94,Debit,Atlanta,Branch,79,Retired,120,1,1893.44,1,Older Moderate-Balance
+270.36,Debit,Oklahoma City,ATM,25,Student,37,1,1783.04,0,Young Low-Balance
+112.66,Debit,Philadelphia,Online,29,Engineer,176,3,852.98,0,Young Low-Balance
+506.03,Debit,Detroit,Branch,21,Student,21,1,1123.89,0,Young Low-Balance
+206.95,Debit,Seattle,Branch,22,Student,31,1,1817.65,0,Young Low-Balance
+350.96,Debit,Tucson,ATM,63,Retired,167,1,5463.94,1,Older Moderate-Balance
+261.63,Debit,Chicago,Branch,20,Student,150,1,477.02999999999975,0,Young Low-Balance
+46.120000000000005,Debit,Fresno,Branch,59,Doctor,30,1,8874.01,3,Senior High-Balance
+27.25,Credit,Kansas City,Branch,63,Retired,92,1,5365.2,1,Older Moderate-Balance
+1353.93,Debit,El Paso,Branch,26,Engineer,171,1,7858.41,2,Mid-Career Growing
+331.66,Debit,Las Vegas,ATM,76,Retired,145,1,7216.3,1,Older Moderate-Balance
+667.95,Credit,Oklahoma City,ATM,62,Doctor,253,1,13558.559999999998,3,Senior High-Balance
+556.04,Debit,Denver,ATM,72,Retired,27,1,5200.04,1,Older Moderate-Balance
+88.06,Credit,Raleigh,Online,18,Student,288,1,1779.85,0,Young Low-Balance
+67.25,Debit,Miami,Online,19,Student,157,1,467.3999999999997,0,Young Low-Balance
+93.63,Debit,New York,ATM,29,Engineer,141,1,9873.62,2,Mid-Career Growing
+41.13000000000002,Credit,Philadelphia,Branch,77,Retired,58,1,6067.54,1,Older Moderate-Balance
+192.02,Credit,Indianapolis,Online,79,Retired,154,1,5169.07,1,Older Moderate-Balance
+291.27,Debit,Detroit,Branch,77,Retired,121,1,6878.86,1,Older Moderate-Balance
+341.84,Credit,El Paso,Branch,27,Student,89,1,1400.0399999999995,0,Young Low-Balance
+98.41,Debit,Sacramento,Online,27,Student,48,1,912.7099999999996,0,Young Low-Balance
+109.28,Debit,San Diego,Online,36,Engineer,112,4,6338.35,2,Mid-Career Growing
+27.50999999999999,Credit,Columbus,Online,40,Doctor,103,1,13645.629999999996,3,Senior High-Balance
+25.77000000000001,Credit,San Diego,Online,45,Doctor,277,1,11749.77,3,Senior High-Balance
+127.57,Debit,Nashville,ATM,52,Retired,75,1,6118.2,1,Older Moderate-Balance
+392.05,Debit,Denver,ATM,60,Engineer,172,1,4383.69,1,Older Moderate-Balance
+521.01,Credit,Seattle,Branch,41,Engineer,73,1,4004.55,2,Mid-Career Growing
+849.76,Debit,Seattle,ATM,25,Student,269,1,373.8800000000001,0,Young Low-Balance
+172.5,Debit,Columbus,Online,68,Doctor,31,1,6851.16,1,Older Moderate-Balance
+152.34,Debit,Omaha,Branch,55,Doctor,115,1,6853.51,1,Older Moderate-Balance
+21.129999999999967,Debit,Dallas,Branch,28,Student,153,1,948.6999999999998,0,Young Low-Balance
+111.55,Debit,Denver,ATM,46,Doctor,101,1,12221.17,3,Senior High-Balance
+321.82,Credit,Raleigh,Branch,32,Engineer,43,1,6500.5,2,Mid-Career Growing
+1294.81,Credit,Washington,Branch,45,Engineer,279,1,9927.75,3,Senior High-Balance
+148.77,Debit,San Jose,Branch,67,Retired,175,1,2138.42,1,Older Moderate-Balance
+566.33,Credit,Charlotte,ATM,24,Student,66,1,379.8199999999997,0,Young Low-Balance
+180.94,Debit,Raleigh,Branch,75,Retired,57,1,7659.99,1,Older Moderate-Balance
+77.9,Debit,Washington,Branch,21,Student,128,1,664.7200000000003,0,Young Low-Balance
+318.92,Credit,Washington,Branch,21,Student,60,1,1167.2500000000005,0,Young Low-Balance
+100.68,Debit,Memphis,Online,63,Retired,139,1,1123.75,1,Older Moderate-Balance
+589.64,Debit,Charlotte,Online,62,Retired,210,1,2039.4,1,Older Moderate-Balance
+225.93,Credit,Omaha,Branch,25,Student,199,1,1864.27,0,Young Low-Balance
+651.55,Debit,Phoenix,Online,72,Retired,82,1,2325.78,1,Older Moderate-Balance
+80.97,Debit,Seattle,Online,38,Doctor,157,1,5926.31,2,Mid-Career Growing
+191.89,Debit,San Antonio,Branch,25,Student,14,1,399.5699999999997,0,Young Low-Balance
+304.75,Credit,Austin,Branch,78,Retired,125,1,1916.34,1,Older Moderate-Balance
+201.53,Debit,Tucson,Online,68,Retired,287,1,2732.86,1,Older Moderate-Balance
+8.449999999999989,Debit,Philadelphia,ATM,22,Student,141,1,1115.3000000000002,0,Young Low-Balance
+743.24,Credit,Indianapolis,Online,19,Student,109,1,1024.19,0,Young Low-Balance
+16.27000000000001,Debit,Atlanta,ATM,57,Doctor,44,1,10971.32,3,Senior High-Balance
+290.86,Debit,Louisville,Online,45,Doctor,36,1,14631.879999999996,3,Senior High-Balance
+555.71,Credit,Boston,Branch,22,Student,73,1,830.3699999999994,0,Young Low-Balance
+73.01000000000002,Credit,Milwaukee,Online,25,Student,62,1,1997.33,0,Young Low-Balance
+346.12,Debit,San Francisco,Branch,44,Doctor,12,1,13084.27,3,Senior High-Balance
+1.9300000000000068,Debit,Chicago,Branch,47,Doctor,175,5,5684.09,2,Mid-Career Growing
+238.54,Debit,Indianapolis,ATM,19,Student,12,4,868.9099999999999,0,Young Low-Balance
+7.560000000000002,Debit,Milwaukee,ATM,40,Doctor,145,1,8528.72,2,Mid-Career Growing
+540.4,Debit,Houston,Branch,45,Doctor,272,1,425.7699999999995,0,Young Low-Balance
+264.14,Debit,Baltimore,ATM,64,Doctor,125,1,8459.26,3,Senior High-Balance
+248.15,Debit,Milwaukee,ATM,75,Retired,202,1,2649.23,1,Older Moderate-Balance
+24.340000000000003,Debit,Raleigh,Branch,54,Engineer,110,1,6659.12,1,Older Moderate-Balance
+428.61,Debit,Fort Worth,ATM,66,Doctor,62,1,11937.04,3,Senior High-Balance
+117.66,Credit,Memphis,Branch,39,Doctor,126,1,6794.17,2,Mid-Career Growing
+165.8,Debit,Nashville,Online,60,Engineer,287,1,2064.76,1,Older Moderate-Balance
+289.18,Debit,Baltimore,ATM,65,Retired,64,1,3139.75,1,Older Moderate-Balance
+125.39,Debit,Los Angeles,ATM,21,Student,140,1,202.6899999999996,0,Young Low-Balance
+506.9,Credit,Houston,Branch,64,Doctor,55,1,11471.87,3,Senior High-Balance
+504.12,Credit,Baltimore,Branch,25,Student,101,1,1107.2799999999995,0,Young Low-Balance
+42.09,Debit,Denver,Branch,29,Engineer,118,1,5526.28,2,Mid-Career Growing
+607.28,Debit,Baltimore,ATM,32,Doctor,84,1,9679.68,2,Mid-Career Growing
+91.9,Debit,Chicago,Online,77,Retired,125,1,1033.94,1,Older Moderate-Balance
+303.43,Debit,Virginia Beach,Branch,22,Student,30,1,1833.24,0,Young Low-Balance
+668.78,Debit,Mesa,ATM,20,Student,141,1,983.6799999999998,0,Young Low-Balance
+270.54,Credit,Sacramento,ATM,20,Student,139,1,269.77999999999975,0,Young Low-Balance
+247.93,Debit,Indianapolis,Branch,37,Engineer,79,1,9801.48,2,Mid-Career Growing
+34.66999999999999,Debit,Chicago,Online,19,Student,71,1,888.5999999999999,0,Young Low-Balance
+326.03,Credit,New York,Online,18,Student,137,1,290.2399999999998,0,Young Low-Balance
+1086.6,Debit,San Diego,Online,19,Student,38,1,1605.67,0,Young Low-Balance
+373.99,Debit,Sacramento,ATM,60,Doctor,140,1,8590.5,3,Senior High-Balance
+819.48,Debit,Virginia Beach,ATM,25,Student,26,1,1804.5,0,Young Low-Balance
+13.999999999999972,Debit,San Antonio,ATM,49,Engineer,173,1,7975.18,2,Mid-Career Growing
+57.16,Debit,Columbus,ATM,40,Engineer,74,1,222.22000000000023,0,Young Low-Balance
+282.26,Debit,Memphis,Online,37,Engineer,278,1,6857.2,2,Mid-Career Growing
+473.2000000000001,Debit,Houston,Online,34,Doctor,173,1,248.52000000000044,0,Young Low-Balance
+192.97,Debit,Sacramento,ATM,59,Retired,140,1,3019.04,1,Older Moderate-Balance
+168.99,Debit,Baltimore,ATM,18,Student,203,1,1523.5699999999997,0,Young Low-Balance
+1.8199999999999927,Debit,San Francisco,Online,80,Retired,60,1,5571.39,1,Older Moderate-Balance
+40.900000000000006,Debit,Charlotte,ATM,55,Doctor,37,1,1514.34,1,Older Moderate-Balance
+78.91,Debit,Sacramento,Online,61,Doctor,157,1,1817.4300000000003,1,Older Moderate-Balance
+169.97,Credit,San Diego,ATM,22,Student,12,1,6269.12,2,Mid-Career Growing
+17.789999999999992,Debit,Jacksonville,Branch,61,Retired,162,5,2281.9,1,Older Moderate-Balance
+486.61,Credit,Sacramento,ATM,48,Engineer,130,1,2006.69,1,Older Moderate-Balance
+148.13,Debit,Phoenix,Branch,58,Retired,55,1,2189.38,1,Older Moderate-Balance
+164.52,Debit,Dallas,ATM,61,Doctor,162,1,11036.74,3,Senior High-Balance
+268.7,Debit,Milwaukee,ATM,53,Retired,63,1,2104.74,1,Older Moderate-Balance
+637.34,Debit,Indianapolis,ATM,51,Retired,278,1,5183.5,1,Older Moderate-Balance
+216.76,Credit,Omaha,Online,47,Engineer,138,1,643.6399999999999,0,Young Low-Balance
+418.02,Debit,Los Angeles,ATM,46,Doctor,110,1,11011.86,3,Senior High-Balance
+292.03,Credit,Memphis,ATM,46,Engineer,154,1,951.3300000000004,0,Young Low-Balance
+251.4,Debit,Tucson,ATM,57,Retired,178,1,2561.67,1,Older Moderate-Balance
+184.56,Debit,Virginia Beach,Online,21,Student,93,1,1549.27,0,Young Low-Balance
+33.75999999999999,Debit,Seattle,Online,26,Engineer,227,1,3253.51,0,Young Low-Balance
+1612.37,Debit,Los Angeles,ATM,65,Retired,173,1,3910.59,1,Older Moderate-Balance
+138.68,Credit,Colorado Springs,Branch,22,Student,44,1,206.19999999999985,0,Young Low-Balance
+42.55999999999997,Debit,Fresno,Online,18,Student,146,1,4361.44,0,Young Low-Balance
+53.83000000000001,Debit,Baltimore,Branch,70,Retired,131,1,4580.59,1,Older Moderate-Balance
+11.089999999999977,Debit,Charlotte,Branch,51,Engineer,95,1,2990.05,1,Older Moderate-Balance
+449.18,Debit,Denver,Online,67,Retired,50,1,1025.989999999999,1,Older Moderate-Balance
+1135.8,Debit,San Diego,ATM,30,Doctor,250,1,13534.3,3,Senior High-Balance
+297.6,Debit,Milwaukee,Online,39,Doctor,162,1,1461.1699999999996,0,Young Low-Balance
+683.75,Debit,Las Vegas,Branch,32,Doctor,106,1,6333.72,2,Mid-Career Growing
+315.94,Debit,Omaha,ATM,78,Retired,93,1,4273.99,1,Older Moderate-Balance
+331.32,Debit,Sacramento,Branch,61,Doctor,137,5,13054.54,3,Senior High-Balance
+223.76,Credit,Boston,Branch,74,Retired,110,1,4102.23,1,Older Moderate-Balance
+216.03,Debit,Boston,ATM,42,Doctor,300,1,10462.77,3,Senior High-Balance
+17.419999999999987,Debit,Dallas,ATM,74,Retired,150,1,6851.31,1,Older Moderate-Balance
+491.9100000000001,Debit,Milwaukee,Online,78,Retired,155,1,2421.94,1,Older Moderate-Balance
+218.07,Debit,Austin,Branch,23,Student,243,1,443.6199999999999,0,Young Low-Balance
+422.14,Credit,Albuquerque,Branch,26,Student,109,1,1436.3199999999993,0,Young Low-Balance
+613.21,Debit,Tucson,ATM,61,Retired,157,1,3279.12,1,Older Moderate-Balance
+73.83000000000001,Debit,Las Vegas,Online,69,Doctor,69,1,6020.29,1,Older Moderate-Balance
+67.33000000000001,Debit,Detroit,Online,59,Engineer,36,1,5925.98,1,Older Moderate-Balance
+26.920000000000016,Debit,Indianapolis,ATM,62,Retired,43,1,1674.94,1,Older Moderate-Balance
+18.30000000000001,Debit,Mesa,Online,48,Engineer,155,1,3733.52,1,Older Moderate-Balance
+317.94,Debit,Los Angeles,ATM,54,Engineer,124,1,2996.51,1,Older Moderate-Balance
+179.38,Debit,Mesa,Online,40,Doctor,173,1,11666.18,3,Senior High-Balance
+13.920000000000016,Debit,Los Angeles,ATM,37,Engineer,209,1,2735.84,0,Young Low-Balance
+365.43,Debit,Portland,ATM,25,Student,176,1,1073.5100000000002,0,Young Low-Balance
+263.59,Debit,Dallas,Branch,71,Retired,16,1,6996.35,1,Older Moderate-Balance
+54.79999999999998,Debit,Albuquerque,Branch,34,Engineer,140,1,4943.49,2,Mid-Career Growing
+31.390000000000043,Debit,Tucson,ATM,20,Student,15,1,998.4900000000002,0,Young Low-Balance
+5.710000000000036,Debit,Tucson,Branch,21,Student,106,1,1285.4199999999996,0,Young Low-Balance
+178.39,Debit,Tucson,Online,34,Engineer,98,1,8469.43,2,Mid-Career Growing
+36.09,Debit,Columbus,Branch,53,Doctor,167,1,12319.259999999998,3,Senior High-Balance
+91.77,Debit,Omaha,Branch,51,Doctor,174,1,9240.73,3,Senior High-Balance
+137.81,Debit,Detroit,Branch,58,Engineer,44,1,2631.47,1,Older Moderate-Balance
+256.34,Debit,Kansas City,Branch,69,Retired,99,1,7471.63,1,Older Moderate-Balance
+56.10999999999999,Debit,Boston,Branch,36,Doctor,109,1,11123.65,2,Mid-Career Growing
+118.1,Debit,Fort Worth,ATM,50,Engineer,50,1,7976.6,2,Mid-Career Growing
+137.86,Credit,Sacramento,Online,66,Doctor,120,1,8046.94,1,Older Moderate-Balance
+813.78,Credit,Atlanta,ATM,54,Doctor,55,1,14935.5,3,Senior High-Balance
+237.97,Debit,Columbus,ATM,69,Doctor,69,1,13486.149999999998,3,Senior High-Balance
+684.96,Debit,Mesa,ATM,21,Student,31,1,526.6700000000001,0,Young Low-Balance
+878.6300000000001,Debit,Columbus,ATM,60,Engineer,139,1,4954.37,1,Older Moderate-Balance
+276.56,Debit,Austin,Branch,68,Doctor,15,1,8942.58,3,Senior High-Balance
+8.75,Debit,Louisville,ATM,79,Retired,199,1,4044.62,1,Older Moderate-Balance
+637.48,Debit,Colorado Springs,Online,65,Retired,207,1,4148.85,1,Older Moderate-Balance
+103.15,Debit,San Diego,Branch,51,Doctor,179,1,11388.15,3,Senior High-Balance
+505.6,Debit,Denver,Branch,52,Retired,183,1,5347.57,1,Older Moderate-Balance
+371.86,Debit,Miami,ATM,46,Doctor,91,1,1329.4499999999998,0,Young Low-Balance
+14.259999999999993,Debit,Virginia Beach,Branch,50,Engineer,37,1,2475.65,1,Older Moderate-Balance
+13.159999999999997,Debit,Mesa,Branch,43,Engineer,98,1,1019.46,0,Young Low-Balance
+167.92,Debit,Memphis,ATM,40,Doctor,136,2,14321.73,3,Senior High-Balance
+73.01000000000002,Debit,Houston,ATM,56,Retired,101,1,2833.12,1,Older Moderate-Balance
+201.5,Credit,Dallas,Online,61,Doctor,196,1,12148.32,3,Senior High-Balance
+150.3,Debit,Las Vegas,Online,41,Doctor,204,1,14371.079999999998,3,Senior High-Balance
+23.69999999999999,Debit,San Francisco,ATM,46,Doctor,32,1,7947.44,2,Mid-Career Growing
+49.59,Debit,Boston,Branch,48,Engineer,147,1,6037.03,2,Mid-Career Growing
+720.13,Credit,Omaha,ATM,22,Student,96,1,387.0199999999995,0,Young Low-Balance
+134.92,Debit,Los Angeles,Online,19,Student,101,1,1081.9699999999998,0,Young Low-Balance
+116.97,Debit,Oklahoma City,ATM,18,Student,299,1,729.7000000000003,0,Young Low-Balance
+11.060000000000002,Debit,Colorado Springs,ATM,34,Engineer,13,3,2782.21,0,Young Low-Balance
+88.29,Credit,Houston,Online,50,Engineer,287,1,5245.93,1,Older Moderate-Balance
+5.810000000000002,Debit,Houston,ATM,25,Student,222,1,1290.9500000000005,0,Young Low-Balance
+103.48,Debit,Baltimore,ATM,32,Engineer,33,1,6494.25,2,Mid-Career Growing
+156.74,Debit,Oklahoma City,ATM,70,Retired,136,1,4004.35,1,Older Moderate-Balance
+505.14,Debit,Portland,ATM,68,Retired,179,1,2525.47,1,Older Moderate-Balance
+31.05999999999997,Debit,Kansas City,ATM,46,Doctor,60,1,11014.25,3,Senior High-Balance
+7.610000000000014,Debit,Atlanta,ATM,50,Doctor,163,1,6275.0,1,Older Moderate-Balance
+276.16,Credit,Portland,ATM,53,Retired,71,1,1733.34,1,Older Moderate-Balance
+145.77,Debit,Memphis,ATM,68,Retired,237,1,5294.98,1,Older Moderate-Balance
+369.44,Debit,Detroit,Online,34,Engineer,19,1,5018.67,2,Mid-Career Growing
+558.86,Debit,Austin,ATM,60,Doctor,95,1,9844.32,3,Senior High-Balance
+429.15,Debit,Las Vegas,Branch,26,Student,218,1,712.1299999999997,0,Young Low-Balance
+36.74000000000001,Debit,Tucson,Branch,33,Doctor,133,1,6217.58,2,Mid-Career Growing
+79.14000000000001,Credit,Portland,Online,57,Retired,22,1,2229.56,1,Older Moderate-Balance
+132.48,Debit,Charlotte,Branch,36,Engineer,101,1,9313.05,2,Mid-Career Growing
+136.48,Debit,Charlotte,Online,52,Engineer,138,4,4618.53,1,Older Moderate-Balance
+203.76,Debit,Colorado Springs,Branch,55,Retired,37,1,6747.16,1,Older Moderate-Balance
+750.95,Debit,Chicago,Branch,78,Retired,27,1,5134.37,1,Older Moderate-Balance
+0.8400000000000034,Debit,Austin,ATM,52,Engineer,31,1,2207.54,1,Older Moderate-Balance
+257.18,Debit,Los Angeles,Online,67,Doctor,28,1,13336.149999999998,3,Senior High-Balance
+767.66,Debit,San Jose,ATM,63,Doctor,155,1,1801.69,1,Older Moderate-Balance
+182.29,Debit,San Diego,Online,54,Doctor,123,1,522.3900000000003,1,Older Moderate-Balance
+184.51,Credit,Portland,Online,54,Doctor,118,1,9381.64,3,Senior High-Balance
+451.31,Debit,Fort Worth,ATM,62,Retired,166,5,2963.29,1,Older Moderate-Balance
+144.1,Debit,Chicago,Branch,57,Doctor,30,1,11523.64,3,Senior High-Balance
+72.5,Debit,Fort Worth,ATM,40,Doctor,30,1,12723.62,3,Senior High-Balance
+74.10999999999999,Credit,Virginia Beach,Online,69,Retired,71,4,3920.11,1,Older Moderate-Balance
+22.15000000000001,Debit,Denver,Branch,44,Doctor,73,1,7451.83,2,Mid-Career Growing
+777.92,Debit,Austin,Branch,62,Doctor,97,1,7061.58,1,Older Moderate-Balance
+790.07,Debit,Miami,Online,28,Student,197,1,985.7699999999996,0,Young Low-Balance
+767.41,Debit,Fort Worth,ATM,56,Doctor,27,1,12799.34,3,Senior High-Balance
+4.5800000000000125,Credit,Atlanta,Online,21,Student,135,1,811.2399999999998,0,Young Low-Balance
+49.66999999999999,Debit,Atlanta,Online,21,Student,146,1,842.94,0,Young Low-Balance
+77.83000000000001,Credit,Kansas City,Branch,49,Engineer,146,1,2471.53,1,Older Moderate-Balance
+702.87,Debit,Washington,ATM,19,Student,184,1,1237.5,0,Young Low-Balance
+868.05,Credit,San Diego,Online,49,Engineer,119,1,3931.03,1,Older Moderate-Balance
+52.870000000000005,Debit,Indianapolis,Branch,24,Student,70,1,960.9599999999996,0,Young Low-Balance
+179.0,Debit,Houston,ATM,78,Retired,121,1,7310.88,1,Older Moderate-Balance
+1168.26,Credit,Philadelphia,Online,73,Retired,37,1,1385.7399999999998,1,Older Moderate-Balance
+384.11,Debit,Fort Worth,ATM,58,Retired,12,1,7902.52,1,Older Moderate-Balance
+227.61,Debit,Houston,Online,71,Retired,60,1,4405.28,1,Older Moderate-Balance
+40.83000000000001,Debit,Indianapolis,ATM,48,Engineer,24,1,3944.12,1,Older Moderate-Balance
+484.24,Debit,Raleigh,Branch,67,Doctor,77,1,8042.3,1,Older Moderate-Balance
+301.47,Debit,Colorado Springs,Branch,21,Student,291,1,560.7300000000005,0,Young Low-Balance
+199.09,Debit,Detroit,Online,70,Doctor,89,1,1658.52,1,Older Moderate-Balance
+515.94,Debit,San Francisco,ATM,29,Engineer,37,1,1389.8900000000003,0,Young Low-Balance
+41.93000000000001,Debit,Fresno,ATM,48,Engineer,136,1,5081.26,1,Older Moderate-Balance
+95.35,Debit,Chicago,Online,21,Student,131,1,1639.9,0,Young Low-Balance
+93.14,Debit,Memphis,Online,67,Retired,151,1,5473.82,1,Older Moderate-Balance
+1427.71,Debit,New York,Branch,64,Doctor,159,1,1729.2600000000002,1,Older Moderate-Balance
+79.33000000000001,Credit,Las Vegas,Online,51,Doctor,109,1,14798.1,3,Senior High-Balance
+233.71,Debit,Jacksonville,Online,19,Student,297,1,1231.9799999999996,0,Young Low-Balance
+14.919999999999987,Debit,Las Vegas,Branch,26,Engineer,120,1,6611.26,2,Mid-Career Growing
+242.17,Debit,Jacksonville,ATM,60,Doctor,147,1,883.7200000000003,1,Older Moderate-Balance
+122.98000000000002,Debit,Jacksonville,Online,79,Retired,228,1,5055.99,1,Older Moderate-Balance
+129.35,Debit,Las Vegas,ATM,52,Engineer,130,1,7166.88,1,Older Moderate-Balance
+138.33,Debit,Dallas,Online,21,Student,69,1,232.5600000000004,0,Young Low-Balance
+39.31,Debit,Portland,Online,25,Student,178,1,1236.38,0,Young Low-Balance
+91.85,Debit,Seattle,Online,21,Student,148,1,802.0900000000001,0,Young Low-Balance
+277.7,Debit,Nashville,Branch,58,Engineer,107,1,1423.1999999999998,1,Older Moderate-Balance
+114.03,Debit,Portland,ATM,51,Doctor,172,1,13388.559999999998,3,Senior High-Balance
+302.63,Credit,San Jose,Branch,27,Engineer,10,1,2801.28,0,Young Low-Balance
+31.190000000000023,Debit,Charlotte,ATM,52,Engineer,74,1,5545.96,1,Older Moderate-Balance
+112.91,Credit,Tucson,Online,27,Engineer,135,1,4764.48,2,Mid-Career Growing
+742.26,Debit,San Diego,Online,27,Engineer,36,1,7868.19,2,Mid-Career Growing
+256.8,Debit,Charlotte,ATM,26,Student,80,1,1128.3799999999997,0,Young Low-Balance
+378.68,Debit,Fort Worth,ATM,60,Doctor,239,1,7627.04,1,Older Moderate-Balance
+571.93,Debit,Washington,Online,52,Retired,119,1,4026.03,1,Older Moderate-Balance
+26.31,Credit,Austin,Online,77,Retired,163,1,7095.76,1,Older Moderate-Balance
+533.61,Debit,Mesa,Online,48,Engineer,115,1,3656.93,1,Older Moderate-Balance
+428.62,Debit,Raleigh,Branch,55,Retired,72,1,3473.24,1,Older Moderate-Balance
+361.22,Debit,Raleigh,ATM,64,Retired,167,1,7061.73,1,Older Moderate-Balance
+837.29,Debit,Phoenix,Branch,25,Student,216,1,6012.67,2,Mid-Career Growing
+135.27,Debit,Atlanta,ATM,48,Doctor,131,1,9410.51,3,Senior High-Balance
+185.1,Debit,Albuquerque,Branch,53,Retired,23,1,6115.63,1,Older Moderate-Balance
+354.96,Debit,Fort Worth,Online,69,Doctor,96,1,6712.94,1,Older Moderate-Balance
+224.22,Debit,Fresno,Branch,53,Doctor,37,1,8400.87,3,Senior High-Balance
+737.1,Debit,Washington,ATM,60,Retired,92,1,4644.19,1,Older Moderate-Balance
+223.22,Debit,Fort Worth,ATM,27,Student,96,1,1734.2200000000005,0,Young Low-Balance
+557.26,Debit,San Jose,ATM,69,Doctor,53,1,5237.12,1,Older Moderate-Balance
+1496.57,Debit,Memphis,Online,33,Engineer,95,1,969.0600000000004,0,Young Low-Balance
+27.44,Debit,Boston,ATM,62,Retired,164,1,5950.48,1,Older Moderate-Balance
+310.09,Debit,Detroit,Branch,36,Doctor,166,1,9962.5,2,Mid-Career Growing
+80.38,Debit,Kansas City,Online,52,Doctor,116,1,9662.88,3,Senior High-Balance
+26.099999999999994,Credit,Detroit,Branch,66,Doctor,115,1,5243.0,1,Older Moderate-Balance
+845.14,Credit,Oklahoma City,Branch,73,Retired,183,1,1702.65,1,Older Moderate-Balance
+59.72999999999999,Debit,Fresno,ATM,27,Student,55,1,800.9299999999998,0,Young Low-Balance
+758.77,Debit,San Antonio,ATM,60,Engineer,114,1,7231.47,1,Older Moderate-Balance
+301.51,Debit,Charlotte,ATM,22,Student,284,1,1052.31,0,Young Low-Balance
+118.06,Credit,Las Vegas,Branch,32,Doctor,31,1,13560.629999999996,3,Senior High-Balance
+483.9200000000001,Debit,New York,ATM,70,Retired,115,1,3138.0,1,Older Moderate-Balance
+78.93,Debit,Mesa,ATM,38,Doctor,145,1,9916.24,2,Mid-Career Growing
+36.63,Debit,Miami,ATM,75,Retired,261,1,7941.73,1,Older Moderate-Balance
+87.84999999999998,Debit,Colorado Springs,Branch,49,Engineer,63,1,3753.24,1,Older Moderate-Balance
+1001.83,Debit,Philadelphia,Online,31,Doctor,55,1,9733.83,2,Mid-Career Growing
+705.34,Debit,Washington,Online,59,Doctor,124,1,5003.22,1,Older Moderate-Balance
+146.55,Debit,Virginia Beach,Online,54,Retired,124,5,4087.44,1,Older Moderate-Balance
+116.89,Debit,Columbus,Online,71,Retired,226,1,4880.31,1,Older Moderate-Balance
+106.40999999999998,Debit,Los Angeles,Branch,57,Retired,87,1,1310.38,1,Older Moderate-Balance
+1087.9,Debit,Boston,ATM,78,Retired,103,1,2513.51,1,Older Moderate-Balance
+584.41,Debit,Las Vegas,ATM,23,Student,41,1,4475.22,0,Young Low-Balance
+584.98,Credit,Chicago,Branch,55,Retired,121,1,6521.05,1,Older Moderate-Balance
+79.21000000000001,Debit,Colorado Springs,Branch,56,Retired,140,1,1615.04,1,Older Moderate-Balance
+173.13,Credit,Atlanta,Online,20,Student,288,1,1490.3400000000006,0,Young Low-Balance
+1225.5,Credit,Las Vegas,Online,50,Doctor,109,1,8611.17,3,Senior High-Balance
+422.81,Debit,Los Angeles,Branch,28,Student,193,1,1929.28,0,Young Low-Balance
+135.43,Debit,San Jose,ATM,57,Retired,92,1,5315.83,1,Older Moderate-Balance
+308.94,Debit,Los Angeles,Online,25,Student,167,1,1931.66,0,Young Low-Balance
+295.93,Debit,Boston,Branch,36,Doctor,117,1,1050.6299999999997,0,Young Low-Balance
+1512.99,Debit,Philadelphia,Online,19,Student,50,1,9963.39,2,Mid-Career Growing
+77.44,Debit,Washington,Branch,58,Retired,268,1,1950.63,1,Older Moderate-Balance
+92.5,Credit,Seattle,Online,40,Engineer,70,1,6295.45,2,Mid-Career Growing
+97.74,Credit,Los Angeles,Online,41,Engineer,137,1,4113.63,2,Mid-Career Growing
+291.68,Debit,Columbus,ATM,21,Student,90,1,1451.0199999999995,0,Young Low-Balance
+56.96000000000001,Debit,Albuquerque,ATM,22,Student,135,1,1597.85,0,Young Low-Balance
+436.80000000000007,Debit,Seattle,Online,27,Student,92,1,1256.3300000000004,0,Young Low-Balance
+259.49,Debit,Austin,Online,72,Retired,292,1,7320.61,1,Older Moderate-Balance
+726.26,Debit,Omaha,Online,57,Retired,147,1,2150.38,1,Older Moderate-Balance
+568.68,Debit,Houston,ATM,72,Retired,101,1,2940.04,1,Older Moderate-Balance
+999.28,Debit,Boston,Online,29,Engineer,40,1,4272.41,0,Young Low-Balance
+14.160000000000023,Credit,Oklahoma City,Branch,74,Retired,290,1,5399.76,1,Older Moderate-Balance
+1142.83,Credit,Omaha,Branch,61,Retired,48,1,2467.39,1,Older Moderate-Balance
+61.33000000000001,Debit,Raleigh,ATM,27,Engineer,129,1,7537.4,2,Mid-Career Growing
+27.64000000000001,Debit,New York,Online,54,Engineer,23,1,7498.51,1,Older Moderate-Balance
+3.849999999999966,Debit,San Jose,ATM,29,Doctor,32,1,10506.41,2,Mid-Career Growing
+431.22,Credit,Austin,Branch,73,Retired,129,1,6505.98,1,Older Moderate-Balance
+178.55,Debit,Houston,Branch,55,Engineer,67,1,7568.4,1,Older Moderate-Balance
+248.76,Debit,Denver,ATM,18,Student,55,1,546.4600000000005,0,Young Low-Balance
+76.16,Debit,San Francisco,ATM,23,Student,99,1,1072.2500000000005,0,Young Low-Balance
+347.25,Debit,Indianapolis,ATM,69,Doctor,250,1,7273.55,1,Older Moderate-Balance
+325.98,Debit,Washington,ATM,19,Student,277,1,782.3499999999999,0,Young Low-Balance
+249.56,Debit,New York,Branch,76,Retired,246,1,4444.95,1,Older Moderate-Balance
+17.430000000000007,Debit,Albuquerque,ATM,56,Doctor,33,1,10658.88,3,Senior High-Balance
+198.01,Credit,Austin,Branch,26,Student,40,1,250.9300000000003,0,Young Low-Balance
+585.5799999999999,Debit,Raleigh,Branch,23,Student,55,1,1729.02,0,Young Low-Balance
+434.67,Credit,Virginia Beach,Online,27,Student,124,1,1298.13,0,Young Low-Balance
+510.7000000000001,Credit,Nashville,Online,27,Student,294,1,5828.48,2,Mid-Career Growing
+331.98,Debit,Denver,ATM,74,Retired,12,1,7600.99,1,Older Moderate-Balance
+199.54,Debit,Portland,Online,56,Engineer,268,1,9603.73,3,Senior High-Balance
+212.97,Debit,Atlanta,Online,59,Engineer,178,1,4180.4,1,Older Moderate-Balance
+270.56,Debit,Philadelphia,Online,23,Student,139,1,1268.4399999999996,0,Young Low-Balance
+306.37,Debit,Colorado Springs,ATM,26,Engineer,120,1,9609.67,2,Mid-Career Growing
+643.02,Credit,Detroit,ATM,38,Doctor,85,1,11989.39,3,Senior High-Balance
+98.48,Debit,Miami,Branch,47,Engineer,12,1,9538.92,3,Senior High-Balance
+889.0099999999999,Debit,Virginia Beach,Online,36,Engineer,169,1,4826.88,2,Mid-Career Growing
+537.86,Debit,Kansas City,Online,27,Student,134,1,293.0600000000004,0,Young Low-Balance
+241.18,Debit,Mesa,ATM,25,Student,162,1,1445.5299999999995,0,Young Low-Balance
+130.54,Debit,Atlanta,ATM,64,Doctor,94,1,11204.620000000004,3,Senior High-Balance
+800.29,Credit,San Diego,Branch,20,Student,84,1,693.4000000000001,0,Young Low-Balance
+8.810000000000002,Debit,Dallas,Online,57,Doctor,165,1,13523.649999999998,3,Senior High-Balance
+28.52000000000004,Debit,Detroit,ATM,20,Student,163,1,662.5099999999998,0,Young Low-Balance
+431.31,Credit,Atlanta,Online,23,Student,99,1,342.7300000000005,0,Young Low-Balance
+885.33,Credit,Raleigh,ATM,47,Engineer,59,1,7764.16,2,Mid-Career Growing
+199.23,Debit,Tucson,ATM,29,Engineer,54,1,9834.0,2,Mid-Career Growing
+42.25999999999999,Debit,Raleigh,ATM,44,Doctor,171,1,268.7699999999995,0,Young Low-Balance
+166.06,Debit,Indianapolis,ATM,30,Engineer,172,1,5397.68,2,Mid-Career Growing
+588.37,Debit,Dallas,Online,28,Student,284,1,1926.08,0,Young Low-Balance
+72.82,Debit,Houston,Online,68,Doctor,127,1,6911.62,1,Older Moderate-Balance
+162.36,Debit,Tucson,Online,36,Engineer,147,1,7527.04,2,Mid-Career Growing
+584.82,Credit,Nashville,Online,43,Doctor,109,1,12071.1,3,Senior High-Balance
+38.150000000000006,Credit,Oklahoma City,Online,72,Retired,129,1,1425.4700000000005,1,Older Moderate-Balance
+639.57,Debit,Philadelphia,Branch,60,Doctor,43,1,11726.47,3,Senior High-Balance
+58.22999999999999,Debit,Phoenix,Online,28,Student,34,1,9189.76,2,Mid-Career Growing
+776.21,Credit,Raleigh,Online,78,Retired,99,1,4895.87,1,Older Moderate-Balance
+188.61,Debit,Boston,Online,67,Retired,26,1,7167.57,1,Older Moderate-Balance
+675.37,Credit,Jacksonville,Online,56,Retired,31,1,4704.91,1,Older Moderate-Balance
+94.82,Credit,Columbus,Branch,67,Retired,55,1,1267.7200000000005,1,Older Moderate-Balance
+425.18,Credit,Fresno,Online,59,Engineer,135,1,5790.55,1,Older Moderate-Balance
+50.28,Debit,Oklahoma City,Branch,60,Engineer,65,1,5729.1,1,Older Moderate-Balance
+70.68,Debit,El Paso,Online,25,Student,105,1,1478.41,0,Young Low-Balance
+261.77,Debit,Chicago,Online,28,Student,46,1,824.71,0,Young Low-Balance
+183.22,Debit,Milwaukee,ATM,27,Student,63,1,1024.42,0,Young Low-Balance
+58.31999999999999,Credit,Louisville,Branch,29,Engineer,275,4,6027.49,2,Mid-Career Growing
+156.86,Debit,Charlotte,ATM,51,Doctor,102,1,14453.35,3,Senior High-Balance
+120.67,Debit,Colorado Springs,ATM,42,Doctor,233,1,5374.54,2,Mid-Career Growing
+308.62,Credit,Sacramento,Branch,59,Engineer,101,1,9148.08,3,Senior High-Balance
+506.81000000000006,Debit,Milwaukee,ATM,59,Engineer,41,1,2757.23,1,Older Moderate-Balance
+328.39,Debit,New York,ATM,41,Engineer,108,1,2523.83,0,Young Low-Balance
+796.3,Debit,Austin,Branch,67,Retired,64,1,1498.7900000000004,1,Older Moderate-Balance
+72.47,Debit,Boston,Online,29,Doctor,72,1,1305.5600000000004,0,Young Low-Balance
+279.6,Debit,Fort Worth,ATM,25,Student,131,1,1910.9,0,Young Low-Balance
+304.2,Debit,Indianapolis,Online,25,Student,102,1,423.6400000000003,0,Young Low-Balance
+351.38,Debit,New York,Branch,64,Retired,21,1,7606.63,1,Older Moderate-Balance
+86.07,Debit,Dallas,Branch,31,Doctor,23,1,842.56,0,Young Low-Balance
+604.5,Debit,Portland,ATM,28,Student,80,1,709.4199999999996,0,Young Low-Balance
+258.7,Debit,Charlotte,ATM,27,Student,123,1,1358.37,0,Young Low-Balance
+994.63,Debit,Austin,Online,61,Doctor,158,1,13538.14,3,Senior High-Balance
+11.460000000000008,Credit,Austin,Branch,75,Retired,64,1,7258.33,1,Older Moderate-Balance
+63.75999999999999,Debit,San Antonio,ATM,69,Retired,100,1,4980.26,1,Older Moderate-Balance
+446.83,Credit,Miami,Branch,55,Retired,143,1,1623.5,1,Older Moderate-Balance
+63.53999999999999,Debit,Dallas,ATM,26,Engineer,136,1,4401.78,0,Young Low-Balance
+81.10999999999999,Debit,Charlotte,Online,48,Engineer,110,1,2051.37,1,Older Moderate-Balance
+441.26,Credit,Tucson,Branch,58,Doctor,87,5,13704.919999999998,3,Senior High-Balance
+170.96,Debit,Washington,Branch,64,Doctor,69,1,13374.89,3,Senior High-Balance
+48.50999999999999,Debit,Austin,Branch,22,Student,69,1,3363.23,0,Young Low-Balance
+325.03,Debit,Jacksonville,Branch,60,Doctor,106,1,13521.759999999998,3,Senior High-Balance
+738.94,Debit,Philadelphia,Branch,41,Doctor,173,1,13856.18,3,Senior High-Balance
+180.36,Credit,Oklahoma City,Online,33,Engineer,55,1,9905.23,2,Mid-Career Growing
+720.46,Debit,Tucson,Branch,54,Retired,44,1,3101.54,1,Older Moderate-Balance
+1116.5699999999997,Debit,Tucson,ATM,56,Retired,104,1,1393.1400000000003,1,Older Moderate-Balance
+291.46,Debit,Miami,ATM,57,Retired,135,1,7142.53,1,Older Moderate-Balance
+1192.95,Debit,Las Vegas,Branch,23,Student,73,1,325.14999999999964,0,Young Low-Balance
+98.24,Debit,Mesa,Online,28,Student,148,1,580.6599999999999,0,Young Low-Balance
+100.48,Credit,Milwaukee,Branch,18,Student,104,1,6149.81,2,Mid-Career Growing
+45.900000000000006,Debit,Columbus,Branch,56,Engineer,264,1,5698.25,1,Older Moderate-Balance
+258.21,Debit,San Antonio,Online,39,Doctor,225,1,9562.41,2,Mid-Career Growing
+1079.11,Debit,Las Vegas,Online,53,Engineer,211,1,2038.31,1,Older Moderate-Balance
+287.51,Debit,El Paso,Online,22,Student,255,1,187.64999999999964,0,Young Low-Balance
+501.30000000000007,Credit,San Antonio,Online,26,Engineer,146,1,8520.08,2,Mid-Career Growing
+26.099999999999994,Debit,Mesa,ATM,27,Student,32,1,1435.7199999999998,0,Young Low-Balance
+436.77,Debit,Jacksonville,ATM,20,Student,176,1,825.69,0,Young Low-Balance
+1026.4599999999998,Debit,Philadelphia,Branch,53,Retired,165,1,3134.47,1,Older Moderate-Balance
+123.35,Credit,Baltimore,Online,31,Doctor,10,1,6852.16,2,Mid-Career Growing
+139.52,Debit,Portland,Branch,23,Student,31,1,1570.2200000000005,0,Young Low-Balance
+122.85,Credit,Seattle,Online,47,Doctor,127,3,13185.39,3,Senior High-Balance
+2.5099999999999625,Debit,Baltimore,Online,63,Retired,32,1,4891.56,1,Older Moderate-Balance
+22.619999999999976,Debit,Virginia Beach,ATM,64,Doctor,102,1,7682.0,1,Older Moderate-Balance
+126.83,Debit,Austin,Branch,57,Retired,39,1,6100.98,1,Older Moderate-Balance
+46.6,Debit,Detroit,Online,55,Doctor,68,1,1562.9,1,Older Moderate-Balance
+243.8,Debit,San Francisco,Branch,57,Doctor,48,1,13732.809999999998,3,Senior High-Balance
+231.51,Credit,Oklahoma City,Branch,60,Retired,96,1,5790.7,1,Older Moderate-Balance
+762.74,Debit,Los Angeles,ATM,64,Doctor,244,1,207.1000000000004,1,Older Moderate-Balance
+34.02999999999997,Debit,Los Angeles,Branch,57,Engineer,38,1,3077.2,1,Older Moderate-Balance
+101.51,Credit,Tucson,Online,46,Engineer,199,1,3052.47,1,Older Moderate-Balance
+309.42,Debit,Fresno,Branch,27,Engineer,42,1,8564.46,2,Mid-Career Growing
+257.6,Credit,Fort Worth,Online,59,Retired,293,1,7950.74,1,Older Moderate-Balance
+82.01000000000002,Credit,Sacramento,Branch,23,Student,156,1,287.46000000000004,0,Young Low-Balance
+476.99,Debit,San Diego,Online,23,Student,187,1,1154.4800000000005,0,Young Low-Balance
+333.39,Debit,Philadelphia,ATM,68,Doctor,35,1,10628.59,3,Senior High-Balance
+10.300000000000011,Debit,Fresno,ATM,47,Engineer,197,1,7801.32,2,Mid-Career Growing
+737.46,Credit,Albuquerque,Branch,53,Doctor,75,4,634.1599999999994,1,Older Moderate-Balance
+98.95,Debit,Mesa,Branch,75,Retired,73,1,5670.82,1,Older Moderate-Balance
+1154.79,Debit,Columbus,ATM,51,Doctor,108,1,6180.3,1,Older Moderate-Balance
+215.13,Debit,Charlotte,Online,46,Engineer,114,1,3956.69,1,Older Moderate-Balance
+218.57,Credit,Memphis,Branch,62,Doctor,102,1,13869.86,3,Senior High-Balance
+341.88,Debit,Austin,ATM,43,Engineer,89,1,4159.52,2,Mid-Career Growing
+50.43000000000001,Debit,San Jose,Branch,32,Doctor,51,1,9794.26,2,Mid-Career Growing
+440.43,Debit,Colorado Springs,Branch,78,Retired,23,1,5123.24,1,Older Moderate-Balance
+1.979999999999989,Debit,Seattle,ATM,66,Doctor,170,1,11619.1,3,Senior High-Balance
+173.45,Debit,Philadelphia,ATM,31,Engineer,161,1,9077.62,2,Mid-Career Growing
+438.76,Debit,San Antonio,Branch,22,Student,73,1,1824.19,0,Young Low-Balance
+519.62,Credit,Washington,Online,71,Retired,40,1,4159.33,1,Older Moderate-Balance
+738.68,Debit,Chicago,Online,50,Doctor,124,1,14352.329999999998,3,Senior High-Balance
+151.14,Debit,Memphis,Online,64,Retired,38,1,2156.54,1,Older Moderate-Balance
+444.52,Debit,Louisville,Online,27,Engineer,17,1,5424.6,2,Mid-Career Growing
+5.289999999999964,Debit,Indianapolis,Online,52,Doctor,276,1,11263.89,3,Senior High-Balance
+97.63,Credit,Milwaukee,Online,48,Doctor,127,1,12467.31,3,Senior High-Balance
+256.95,Debit,San Diego,Branch,26,Engineer,71,1,2531.24,0,Young Low-Balance
+734.86,Credit,Boston,Branch,48,Engineer,290,1,6242.03,2,Mid-Career Growing
+1250.94,Debit,Columbus,ATM,36,Doctor,107,2,11565.97,3,Senior High-Balance
+84.28,Debit,Memphis,Branch,39,Doctor,142,1,13586.059999999998,3,Senior High-Balance
+202.49,Credit,Virginia Beach,ATM,48,Engineer,69,1,7447.1,2,Mid-Career Growing
+154.99,Debit,Mesa,Branch,25,Student,53,1,1419.31,0,Young Low-Balance
+481.53,Debit,Atlanta,Branch,58,Retired,277,1,6142.54,1,Older Moderate-Balance
+172.92,Debit,Miami,Online,20,Student,212,1,416.3699999999999,0,Young Low-Balance
+275.59,Credit,Philadelphia,Branch,53,Retired,238,1,6313.22,1,Older Moderate-Balance
+207.2,Debit,Columbus,Online,60,Engineer,133,1,8092.94,1,Older Moderate-Balance
+136.82,Debit,Chicago,Branch,31,Engineer,14,1,6229.13,2,Mid-Career Growing
+624.0,Debit,Houston,Branch,26,Engineer,132,5,4976.18,2,Mid-Career Growing
+10.150000000000006,Debit,Austin,ATM,59,Doctor,58,5,7155.04,1,Older Moderate-Balance
+26.30000000000001,Debit,Virginia Beach,ATM,32,Doctor,33,1,7473.73,2,Mid-Career Growing
+319.5,Credit,Virginia Beach,Branch,29,Engineer,69,1,2366.3,0,Young Low-Balance
+182.42,Debit,Kansas City,Branch,51,Retired,137,1,3051.29,1,Older Moderate-Balance
+716.6199999999999,Debit,Atlanta,ATM,44,Doctor,241,1,6987.4,2,Mid-Career Growing
+222.96,Credit,Fresno,ATM,65,Doctor,150,1,7370.41,1,Older Moderate-Balance
+79.77000000000001,Debit,San Francisco,ATM,68,Retired,167,1,5010.31,1,Older Moderate-Balance
+592.24,Debit,Tucson,ATM,52,Doctor,140,1,9817.05,3,Senior High-Balance
+200.19,Credit,San Antonio,Branch,52,Retired,108,1,4389.96,1,Older Moderate-Balance
+343.88,Debit,Nashville,Online,63,Retired,97,1,6486.18,1,Older Moderate-Balance
+162.1,Debit,Milwaukee,Branch,41,Engineer,151,1,8576.65,2,Mid-Career Growing
+36.120000000000005,Debit,Houston,Online,22,Student,234,1,1593.0299999999995,0,Young Low-Balance
+354.91,Debit,Boston,ATM,74,Retired,191,1,3872.55,1,Older Moderate-Balance
+38.410000000000025,Debit,Denver,ATM,40,Doctor,117,1,9129.68,2,Mid-Career Growing
+13.300000000000011,Debit,San Antonio,ATM,23,Student,63,1,213.0,0,Young Low-Balance
+189.65,Debit,Charlotte,ATM,21,Student,60,1,8457.09,2,Mid-Career Growing
+255.32,Debit,Baltimore,ATM,80,Retired,27,1,6290.62,1,Older Moderate-Balance
+230.51,Credit,Memphis,Branch,51,Engineer,55,1,9522.37,3,Senior High-Balance
+237.74,Debit,Tucson,ATM,61,Doctor,152,1,11795.12,3,Senior High-Balance
+85.01000000000002,Credit,Portland,ATM,25,Student,157,1,1299.4,0,Young Low-Balance
+444.47,Debit,San Jose,Online,57,Retired,60,1,6062.94,1,Older Moderate-Balance
+55.97999999999999,Credit,Kansas City,Branch,24,Student,87,1,7047.04,2,Mid-Career Growing
+54.91,Credit,Columbus,ATM,41,Engineer,275,1,7927.27,2,Mid-Career Growing
+1047.69,Debit,Austin,Online,20,Student,139,1,1889.78,0,Young Low-Balance
+393.74,Debit,Charlotte,Online,26,Student,90,1,1769.06,0,Young Low-Balance
+515.57,Debit,Columbus,ATM,27,Engineer,55,1,9269.67,2,Mid-Career Growing
+332.15,Debit,Dallas,ATM,59,Doctor,105,1,9749.46,3,Senior High-Balance
+177.94,Debit,Milwaukee,Online,19,Student,173,1,123.23999999999978,0,Young Low-Balance
+1431.54,Debit,Portland,Online,20,Student,84,1,1171.98,0,Young Low-Balance
+240.03,Debit,Atlanta,Online,33,Engineer,31,1,7807.73,2,Mid-Career Growing
+474.77,Debit,Boston,Online,46,Engineer,284,1,8494.53,2,Mid-Career Growing
+451.7,Debit,Chicago,Online,29,Engineer,103,1,8994.67,2,Mid-Career Growing
+243.85,Debit,Omaha,Branch,39,Engineer,43,1,4576.78,2,Mid-Career Growing
+435.08,Debit,San Francisco,Online,55,Engineer,78,1,2103.41,1,Older Moderate-Balance
+127.78,Debit,Miami,ATM,20,Student,170,1,1046.66,0,Young Low-Balance
+23.14000000000001,Credit,Mesa,Online,47,Doctor,93,1,10536.54,3,Senior High-Balance
+545.87,Debit,Miami,Branch,27,Engineer,41,1,4860.01,2,Mid-Career Growing
+21.20999999999998,Debit,Nashville,Online,55,Engineer,37,1,9575.42,3,Senior High-Balance
+423.53,Credit,Kansas City,Branch,50,Doctor,81,1,5453.4,1,Older Moderate-Balance
+114.15,Debit,Atlanta,ATM,19,Student,52,1,1612.4,0,Young Low-Balance
+275.98,Credit,Washington,Online,72,Retired,67,1,6151.05,1,Older Moderate-Balance
+590.68,Debit,Washington,Branch,27,Student,23,1,852.1999999999998,0,Young Low-Balance
+152.42,Debit,San Jose,ATM,42,Doctor,176,1,9141.79,2,Mid-Career Growing
+395.77,Credit,El Paso,Branch,43,Doctor,118,1,6425.99,2,Mid-Career Growing
+615.16,Debit,Boston,Online,26,Student,140,1,214.60999999999967,0,Young Low-Balance
+207.82,Credit,Las Vegas,Online,19,Student,30,1,229.02000000000044,0,Young Low-Balance
+220.52,Debit,Seattle,ATM,57,Retired,152,1,1793.09,1,Older Moderate-Balance
+281.47,Debit,Philadelphia,ATM,34,Engineer,142,1,4437.48,2,Mid-Career Growing
+57.91,Credit,Sacramento,Branch,58,Engineer,97,1,3641.06,1,Older Moderate-Balance
+30.47999999999999,Credit,Seattle,Branch,32,Doctor,78,1,11481.85,2,Mid-Career Growing
+1152.58,Debit,Austin,Branch,65,Retired,180,1,7567.17,1,Older Moderate-Balance
+424.47,Debit,Oklahoma City,Online,22,Student,116,1,5491.55,2,Mid-Career Growing
+228.4,Debit,Omaha,ATM,67,Doctor,116,1,9598.43,3,Senior High-Balance
+67.16999999999999,Debit,Seattle,Online,63,Doctor,48,1,14410.44,3,Senior High-Balance
+118.69,Debit,Omaha,Online,33,Doctor,296,1,749.3399999999997,0,Young Low-Balance
+221.33,Debit,Louisville,ATM,27,Student,276,1,1185.4300000000007,0,Young Low-Balance
+252.31,Credit,Seattle,ATM,26,Student,172,1,1584.6,0,Young Low-Balance
+433.53,Debit,Philadelphia,Branch,38,Doctor,231,1,6368.32,2,Mid-Career Growing
+178.26,Debit,Oklahoma City,ATM,59,Retired,59,1,1137.13,1,Older Moderate-Balance
+237.0,Debit,Tucson,Online,49,Doctor,115,1,14021.399999999998,3,Senior High-Balance
+1169.59,Debit,New York,Online,28,Student,114,1,5946.45,2,Mid-Career Growing
+347.63,Credit,Chicago,Online,25,Student,272,1,1400.0399999999995,0,Young Low-Balance
+517.68,Debit,Omaha,ATM,31,Doctor,24,1,11305.81,2,Mid-Career Growing
+36.25,Debit,Tucson,Branch,52,Doctor,76,1,193.0600000000004,1,Older Moderate-Balance
+46.53,Debit,San Francisco,ATM,42,Engineer,34,1,4468.12,2,Mid-Career Growing
+207.47,Debit,Miami,ATM,53,Doctor,12,1,1688.9,1,Older Moderate-Balance
+199.7,Debit,Indianapolis,ATM,43,Engineer,285,1,7574.45,2,Mid-Career Growing
+307.89,Credit,Nashville,Online,62,Retired,90,1,2637.55,1,Older Moderate-Balance
+403.63,Debit,Las Vegas,Branch,31,Engineer,167,3,3304.02,0,Young Low-Balance
+20.06,Debit,Memphis,ATM,27,Student,144,1,445.21,0,Young Low-Balance
+236.57,Debit,Sacramento,ATM,79,Retired,112,1,3488.77,1,Older Moderate-Balance
+0.3199999999999932,Debit,Boston,ATM,39,Engineer,136,1,7158.58,2,Mid-Career Growing
+14.28,Debit,Phoenix,ATM,23,Student,81,1,1597.5100000000002,0,Young Low-Balance
+232.35,Credit,Atlanta,Branch,33,Engineer,153,1,4186.25,2,Mid-Career Growing
+317.53,Debit,Miami,Online,44,Engineer,104,1,6237.68,2,Mid-Career Growing
+74.66999999999999,Debit,Indianapolis,ATM,43,Engineer,283,1,3449.35,2,Mid-Career Growing
+65.01000000000002,Credit,Austin,Online,29,Doctor,67,1,10235.19,2,Mid-Career Growing
+0.4499999999999886,Debit,Kansas City,Branch,34,Engineer,172,1,8670.23,2,Mid-Career Growing
+364.13,Debit,Fort Worth,ATM,63,Doctor,60,1,8198.0,1,Older Moderate-Balance
+15.810000000000002,Debit,Oklahoma City,Branch,69,Doctor,11,4,8384.85,1,Older Moderate-Balance
+222.66,Debit,Detroit,Online,39,Doctor,88,1,14466.379999999996,3,Senior High-Balance
+638.24,Debit,Phoenix,Branch,48,Engineer,64,1,5695.78,2,Mid-Career Growing
+241.21,Debit,Omaha,ATM,31,Engineer,108,1,1220.8599999999997,0,Young Low-Balance
+171.16,Debit,New York,Online,51,Retired,42,1,6126.5,1,Older Moderate-Balance
+37.650000000000006,Credit,San Jose,Online,27,Student,109,1,411.77999999999975,0,Young Low-Balance
+25.77000000000001,Debit,Memphis,Online,68,Retired,18,1,4331.54,1,Older Moderate-Balance
+789.8,Debit,Jacksonville,ATM,40,Doctor,94,1,13948.09,3,Senior High-Balance
+1454.52,Debit,Miami,ATM,27,Student,20,1,1189.0299999999995,0,Young Low-Balance
+806.97,Debit,Seattle,Online,25,Student,11,1,102.19999999999982,0,Young Low-Balance
+490.8200000000001,Debit,Kansas City,ATM,26,Engineer,114,1,8704.27,2,Mid-Career Growing
+1021.38,Debit,Detroit,Branch,61,Doctor,125,1,6223.26,1,Older Moderate-Balance
+311.28,Debit,Atlanta,Branch,49,Doctor,198,1,135.96000000000004,1,Older Moderate-Balance
+85.03,Debit,San Diego,ATM,51,Retired,48,1,4597.57,1,Older Moderate-Balance
+307.75,Debit,Detroit,Branch,64,Doctor,63,1,1061.5799999999997,1,Older Moderate-Balance
+333.67,Debit,Fort Worth,Online,36,Engineer,68,1,9238.08,2,Mid-Career Growing
+589.89,Debit,Jacksonville,Branch,56,Engineer,213,3,9404.63,3,Senior High-Balance
+372.08,Debit,Houston,Branch,66,Doctor,63,1,13330.739999999998,3,Senior High-Balance
+502.9,Credit,Fresno,Online,26,Student,141,1,341.2399999999998,0,Young Low-Balance
+103.81,Debit,Oklahoma City,ATM,36,Doctor,34,1,7044.63,2,Mid-Career Growing
+69.43,Debit,Las Vegas,ATM,30,Engineer,162,1,9281.85,2,Mid-Career Growing
+110.4,Credit,San Diego,ATM,56,Doctor,62,1,8639.36,3,Senior High-Balance
+251.8,Debit,Mesa,ATM,62,Doctor,102,1,11796.66,3,Senior High-Balance
+334.07,Debit,New York,Branch,59,Engineer,200,1,7306.79,1,Older Moderate-Balance
+52.44,Debit,Raleigh,Online,27,Student,87,1,3157.75,0,Young Low-Balance
+1030.8499999999997,Debit,San Diego,ATM,25,Student,39,1,1941.8,0,Young Low-Balance
+141.37,Debit,Denver,Online,46,Engineer,77,1,1019.7699999999996,0,Young Low-Balance
+211.7,Credit,Chicago,Online,50,Doctor,205,1,12272.78,3,Senior High-Balance
+61.400000000000006,Debit,San Jose,Branch,41,Engineer,20,2,7892.87,2,Mid-Career Growing
+308.23,Debit,Las Vegas,ATM,60,Retired,23,1,4150.63,1,Older Moderate-Balance
+111.40999999999998,Debit,Chicago,Branch,21,Student,181,1,1204.1099999999997,0,Young Low-Balance
+675.49,Debit,Charlotte,ATM,61,Retired,159,1,1893.0,1,Older Moderate-Balance
+294.61,Debit,Omaha,Branch,60,Retired,74,1,7375.59,1,Older Moderate-Balance
+106.43,Credit,Phoenix,ATM,52,Engineer,164,1,9403.12,3,Senior High-Balance
+381.52,Debit,Seattle,Online,36,Doctor,79,1,5798.92,2,Mid-Career Growing
+1142.76,Credit,Houston,Online,25,Student,71,1,1498.9300000000003,0,Young Low-Balance
+5.659999999999997,Debit,Fresno,Branch,40,Engineer,33,1,5434.64,2,Mid-Career Growing
+209.09,Debit,Virginia Beach,ATM,48,Doctor,203,1,9100.81,3,Senior High-Balance
+521.81,Debit,Virginia Beach,ATM,47,Engineer,34,1,4750.96,1,Older Moderate-Balance
+588.3599999999999,Debit,Charlotte,Online,33,Engineer,134,1,8434.99,2,Mid-Career Growing
+146.67,Debit,Albuquerque,Online,20,Student,273,1,1569.75,0,Young Low-Balance
+176.52,Credit,San Diego,Online,73,Retired,94,5,7132.08,1,Older Moderate-Balance
+57.34,Debit,Atlanta,Online,27,Student,81,1,1100.6400000000003,0,Young Low-Balance
+294.77,Debit,Philadelphia,Online,77,Retired,101,1,2272.17,1,Older Moderate-Balance
+162.59,Debit,Indianapolis,Branch,64,Retired,19,1,7104.83,1,Older Moderate-Balance
+56.150000000000006,Debit,Nashville,Branch,31,Doctor,77,1,13265.919999999998,3,Senior High-Balance
+524.55,Debit,El Paso,ATM,39,Doctor,175,1,8292.75,2,Mid-Career Growing
+535.4,Debit,San Diego,Branch,23,Student,110,1,651.8400000000001,0,Young Low-Balance
+56.84,Debit,Raleigh,ATM,45,Engineer,185,1,7977.779999999999,2,Mid-Career Growing
+124.05,Credit,Albuquerque,Branch,61,Doctor,220,1,7009.54,1,Older Moderate-Balance
+802.89,Debit,Chicago,ATM,19,Student,175,1,1973.63,0,Young Low-Balance
+193.16,Debit,Charlotte,ATM,64,Retired,109,1,2304.56,1,Older Moderate-Balance
+541.52,Credit,Indianapolis,Branch,48,Engineer,161,1,6087.24,2,Mid-Career Growing
+20.169999999999987,Debit,San Antonio,ATM,77,Retired,86,1,3869.37,1,Older Moderate-Balance
+35.97999999999999,Credit,Nashville,Branch,40,Doctor,133,1,11147.34,3,Senior High-Balance
+273.24,Debit,Fresno,Branch,51,Retired,173,1,2202.21,1,Older Moderate-Balance
+663.45,Debit,Albuquerque,ATM,67,Retired,147,1,5897.29,1,Older Moderate-Balance
+343.86,Debit,Charlotte,Branch,57,Engineer,70,1,3278.65,1,Older Moderate-Balance
+69.38,Debit,Detroit,Branch,69,Doctor,280,2,12072.11,3,Senior High-Balance
+75.43,Debit,Fresno,ATM,77,Retired,266,1,1441.8599999999997,1,Older Moderate-Balance
+86.79,Debit,Fort Worth,Branch,33,Doctor,166,1,8795.37,2,Mid-Career Growing
+1105.88,Debit,Omaha,ATM,34,Engineer,36,1,2636.32,0,Young Low-Balance
+14.100000000000025,Debit,Louisville,Branch,45,Engineer,73,1,6949.21,2,Mid-Career Growing
+63.33000000000001,Credit,Louisville,Branch,23,Student,124,1,792.3299999999999,0,Young Low-Balance
+606.27,Debit,Louisville,Branch,29,Doctor,42,1,9668.78,2,Mid-Career Growing
+4.469999999999999,Debit,Baltimore,Branch,27,Student,132,1,1381.75,0,Young Low-Balance
+338.69,Debit,Virginia Beach,Branch,18,Student,169,1,1137.8900000000003,0,Young Low-Balance
+97.73,Debit,Sacramento,Branch,69,Doctor,156,1,7885.210000000001,1,Older Moderate-Balance
+27.609999999999985,Credit,Fort Worth,ATM,54,Retired,26,1,3679.64,1,Older Moderate-Balance
+284.17,Debit,Memphis,ATM,51,Retired,189,1,3479.56,1,Older Moderate-Balance
+76.21000000000001,Debit,Los Angeles,Branch,22,Student,69,1,664.9299999999994,0,Young Low-Balance
+584.51,Debit,Denver,ATM,74,Retired,76,1,3254.56,1,Older Moderate-Balance
+432.18,Debit,Las Vegas,Branch,18,Student,162,1,678.8300000000004,0,Young Low-Balance
+134.55,Debit,San Jose,Online,59,Doctor,165,1,14852.419999999998,3,Senior High-Balance
+61.66,Debit,Sacramento,ATM,26,Student,86,1,5705.4,2,Mid-Career Growing
+12.349999999999994,Debit,Fresno,Branch,25,Student,22,1,1846.85,0,Young Low-Balance
+213.25,Debit,San Francisco,Branch,25,Student,63,1,677.79,0,Young Low-Balance
+34.93000000000001,Debit,Columbus,Branch,31,Engineer,72,1,2810.37,0,Young Low-Balance
+335.68,Debit,Tucson,Online,24,Student,142,1,1188.9499999999998,0,Young Low-Balance
+423.96,Debit,San Diego,ATM,43,Doctor,75,1,8374.38,2,Mid-Career Growing
+361.38,Credit,Milwaukee,Online,72,Retired,71,3,4972.92,1,Older Moderate-Balance
+220.82,Debit,Louisville,Branch,42,Engineer,31,1,4298.13,2,Mid-Career Growing
+406.12,Debit,Houston,ATM,42,Doctor,106,1,10501.53,3,Senior High-Balance
+427.8299999999999,Debit,Phoenix,ATM,47,Engineer,29,1,3293.06,1,Older Moderate-Balance
+21.90000000000001,Debit,Phoenix,ATM,28,Student,30,1,1052.2700000000004,0,Young Low-Balance
+393.68,Debit,San Diego,ATM,55,Doctor,141,1,10135.88,3,Senior High-Balance
+281.91,Debit,Denver,Branch,25,Student,269,1,225.5299999999997,0,Young Low-Balance
+239.85,Debit,Tucson,ATM,70,Retired,50,1,1477.63,1,Older Moderate-Balance
+237.84,Debit,Nashville,Branch,26,Student,16,1,8932.39,2,Mid-Career Growing
+459.29,Credit,Kansas City,Online,64,Retired,109,1,1006.12,1,Older Moderate-Balance
+196.49,Debit,Oklahoma City,Branch,41,Engineer,65,1,7516.56,2,Mid-Career Growing
+21.23000000000001,Debit,Virginia Beach,ATM,23,Student,103,4,319.1800000000003,0,Young Low-Balance
+95.23,Debit,Denver,Online,20,Student,60,3,966.88,0,Young Low-Balance
+344.87,Debit,Houston,Branch,58,Retired,25,1,7447.44,1,Older Moderate-Balance
+129.62,Credit,San Jose,ATM,23,Student,124,1,620.2799999999997,0,Young Low-Balance
+16.53,Debit,Houston,ATM,21,Student,220,1,707.9499999999998,0,Young Low-Balance
+277.02,Credit,Denver,ATM,46,Doctor,227,1,8586.38,2,Mid-Career Growing
+13.02000000000001,Debit,Charlotte,Branch,51,Doctor,42,1,6076.45,1,Older Moderate-Balance
+199.02,Debit,Memphis,ATM,22,Student,185,1,793.6299999999997,0,Young Low-Balance
+684.5,Debit,Fort Worth,Branch,29,Doctor,76,1,6258.63,2,Mid-Career Growing
+1173.74,Credit,Virginia Beach,Online,61,Doctor,60,1,10456.24,3,Senior High-Balance
+45.91999999999999,Debit,Nashville,ATM,26,Student,23,1,544.56,0,Young Low-Balance
+761.73,Debit,Columbus,ATM,19,Student,27,1,151.27999999999977,0,Young Low-Balance
+331.38,Debit,Miami,ATM,42,Engineer,122,1,844.5500000000002,0,Young Low-Balance
+602.8,Debit,Baltimore,Branch,60,Retired,173,1,7417.69,1,Older Moderate-Balance
+64.12,Credit,Indianapolis,Branch,57,Doctor,222,1,1029.09,1,Older Moderate-Balance
+94.64,Credit,New York,ATM,28,Student,144,1,586.7600000000002,0,Young Low-Balance
+155.56,Credit,Austin,Branch,19,Student,64,1,129.78999999999996,0,Young Low-Balance
+301.39,Credit,Denver,Online,47,Doctor,104,1,10548.58,3,Senior High-Balance
+136.31,Debit,Nashville,Online,74,Retired,65,1,4384.95,1,Older Moderate-Balance
+4.389999999999986,Debit,Philadelphia,ATM,26,Student,63,1,1429.6099999999992,0,Young Low-Balance
+429.25,Debit,Seattle,Online,29,Engineer,107,1,5019.68,2,Mid-Career Growing
+138.54,Credit,Austin,Branch,60,Engineer,93,1,8274.77,3,Senior High-Balance
+33.03,Debit,Washington,Branch,21,Student,28,1,935.88,0,Young Low-Balance
+76.39000000000001,Debit,Sacramento,Online,30,Doctor,80,1,11584.32,2,Mid-Career Growing
+25.319999999999965,Debit,Oklahoma City,ATM,19,Student,25,1,1642.34,0,Young Low-Balance
+330.91,Debit,Kansas City,ATM,36,Engineer,28,1,6481.35,2,Mid-Career Growing
+153.55,Debit,Denver,Online,37,Doctor,16,1,5619.91,2,Mid-Career Growing
+217.61,Debit,Omaha,Online,27,Student,120,1,1661.1,0,Young Low-Balance
+131.69,Credit,Denver,Branch,53,Engineer,59,1,2958.43,1,Older Moderate-Balance
+953.17,Debit,Raleigh,Online,60,Retired,84,1,3506.11,1,Older Moderate-Balance
+68.48999999999998,Debit,Nashville,Online,67,Retired,49,1,6683.31,1,Older Moderate-Balance
+1493.0,Debit,Colorado Springs,ATM,69,Retired,151,1,1619.16,1,Older Moderate-Balance
+470.62,Debit,Tucson,Branch,57,Doctor,127,1,12470.62,3,Senior High-Balance
+385.35,Debit,Miami,Branch,38,Doctor,269,1,5184.13,2,Mid-Career Growing
+275.87,Debit,Seattle,ATM,25,Student,112,1,1697.58,0,Young Low-Balance
+90.94,Credit,Colorado Springs,ATM,63,Retired,55,1,3896.08,1,Older Moderate-Balance
+206.25,Debit,Baltimore,ATM,74,Retired,55,1,3651.07,1,Older Moderate-Balance
+116.76,Debit,Philadelphia,ATM,51,Engineer,212,1,4480.43,1,Older Moderate-Balance
+91.5,Debit,Omaha,ATM,47,Doctor,77,1,667.6599999999994,0,Young Low-Balance
+489.31000000000006,Debit,Louisville,Branch,43,Engineer,36,1,5595.22,2,Mid-Career Growing
+1664.33,Debit,San Antonio,Branch,18,Student,65,1,1588.31,0,Young Low-Balance
+414.49,Credit,Phoenix,Online,58,Doctor,108,1,12709.58,3,Senior High-Balance
+28.380000000000024,Debit,Tucson,Branch,45,Doctor,260,1,8892.62,2,Mid-Career Growing
+456.05,Debit,Detroit,Branch,68,Doctor,20,1,11729.51,3,Senior High-Balance
+54.84,Debit,Kansas City,Online,52,Retired,124,1,3495.51,1,Older Moderate-Balance
+29.919999999999987,Credit,Denver,Online,68,Doctor,63,1,7855.01,1,Older Moderate-Balance
+133.06,Debit,Las Vegas,Online,35,Engineer,143,1,8843.44,2,Mid-Career Growing
+468.32,Debit,Fresno,Online,69,Retired,152,1,4710.04,1,Older Moderate-Balance
+245.62,Debit,San Antonio,Branch,23,Student,127,1,1879.82,0,Young Low-Balance
+981.9,Credit,Baltimore,Online,43,Doctor,112,1,9018.33,2,Mid-Career Growing
+83.6,Debit,San Jose,ATM,47,Doctor,192,1,13899.239999999998,3,Senior High-Balance
+331.22,Credit,Oklahoma City,Branch,61,Doctor,161,1,12613.25,3,Senior High-Balance
+57.49000000000001,Credit,Detroit,Online,24,Student,177,1,765.1500000000001,0,Young Low-Balance
+157.56,Debit,Indianapolis,Branch,43,Doctor,159,1,7541.16,2,Mid-Career Growing
+230.3,Debit,Colorado Springs,Online,46,Engineer,24,1,8356.88,2,Mid-Career Growing
+305.92,Debit,El Paso,ATM,72,Retired,88,1,1445.4700000000005,1,Older Moderate-Balance
+942.7,Debit,Boston,Online,35,Engineer,29,1,5141.32,2,Mid-Career Growing
+116.33,Debit,Fresno,Branch,27,Student,144,1,1696.15,0,Young Low-Balance
+537.71,Credit,Mesa,Online,19,Student,175,1,1806.08,0,Young Low-Balance
+538.17,Credit,Washington,Branch,27,Engineer,252,1,5908.04,2,Mid-Career Growing
+219.44,Debit,Washington,Online,42,Engineer,23,1,4207.27,2,Mid-Career Growing
+58.77000000000001,Debit,Memphis,Online,27,Engineer,191,1,7261.7,2,Mid-Career Growing
+403.01,Debit,Washington,Online,63,Doctor,286,3,10513.52,3,Senior High-Balance
+719.76,Debit,San Francisco,Branch,19,Student,190,1,690.52,0,Young Low-Balance
+163.22,Debit,Miami,Online,26,Student,217,1,1788.27,0,Young Low-Balance
+291.22,Credit,Baltimore,Online,41,Engineer,100,1,3677.63,2,Mid-Career Growing
+56.52000000000001,Debit,Omaha,ATM,42,Engineer,152,1,6911.2,2,Mid-Career Growing
+195.8,Debit,Raleigh,Online,39,Doctor,186,1,12027.68,3,Senior High-Balance
+66.76000000000002,Credit,Austin,Branch,36,Doctor,44,1,184.72000000000023,0,Young Low-Balance
+106.99,Debit,Omaha,Branch,38,Engineer,152,1,5771.4,2,Mid-Career Growing
+655.81,Debit,Omaha,ATM,55,Retired,164,2,4539.99,1,Older Moderate-Balance
+107.09999999999998,Credit,Philadelphia,Online,25,Student,175,1,193.80000000000013,0,Young Low-Balance
+79.91999999999999,Debit,Miami,ATM,44,Engineer,274,2,9138.76,2,Mid-Career Growing
+235.34,Debit,Washington,Branch,26,Student,68,1,566.8300000000004,0,Young Low-Balance
+86.35,Credit,Indianapolis,Branch,52,Retired,24,1,1550.48,1,Older Moderate-Balance
+337.99,Debit,Colorado Springs,ATM,70,Doctor,115,1,9038.63,3,Senior High-Balance
+577.13,Credit,San Jose,Branch,40,Engineer,66,1,6640.51,2,Mid-Career Growing
+213.33,Debit,Omaha,ATM,52,Retired,161,1,5400.44,1,Older Moderate-Balance
+883.9200000000001,Credit,Tucson,Online,53,Retired,129,1,2342.64,1,Older Moderate-Balance
+69.79999999999998,Credit,New York,Branch,27,Student,138,1,136.77000000000044,0,Young Low-Balance
+768.94,Debit,Indianapolis,Branch,64,Retired,53,1,6860.18,1,Older Moderate-Balance
+179.62,Debit,Tucson,Online,24,Student,119,1,409.2600000000002,0,Young Low-Balance
+425.91,Debit,Jacksonville,ATM,23,Student,47,1,383.5799999999999,0,Young Low-Balance
+263.34,Debit,Denver,ATM,64,Retired,55,1,2411.02,1,Older Moderate-Balance
+113.03,Credit,Tucson,Online,36,Doctor,12,1,6756.13,2,Mid-Career Growing
+11.02000000000001,Debit,Austin,Online,42,Doctor,42,1,7879.66,2,Mid-Career Growing
+865.17,Debit,Houston,Branch,24,Student,161,1,9297.5,2,Mid-Career Growing
+152.0,Debit,Albuquerque,ATM,51,Engineer,63,1,7531.43,2,Mid-Career Growing
+270.39,Debit,Jacksonville,ATM,25,Student,104,1,899.1500000000001,0,Young Low-Balance
+261.45,Credit,Oklahoma City,Online,50,Engineer,96,1,6735.74,2,Mid-Career Growing
+99.98,Credit,Washington,Online,73,Retired,152,1,3037.9700000000003,1,Older Moderate-Balance
+400.69,Debit,Las Vegas,Online,32,Engineer,26,1,9040.33,2,Mid-Career Growing
+411.47,Debit,Fort Worth,ATM,26,Student,120,1,796.6300000000006,0,Young Low-Balance
+204.63,Debit,Las Vegas,Online,52,Engineer,92,1,9199.52,3,Senior High-Balance
+421.56,Debit,San Jose,Online,53,Engineer,144,1,8037.87,3,Senior High-Balance
+193.38,Debit,Memphis,ATM,18,Student,285,1,1081.7899999999995,0,Young Low-Balance
+377.04,Debit,Chicago,ATM,34,Engineer,64,1,3812.87,0,Young Low-Balance
+54.1,Credit,Boston,Branch,28,Engineer,17,1,940.9100000000004,0,Young Low-Balance
+18.099999999999994,Debit,Louisville,ATM,57,Retired,66,1,6474.34,1,Older Moderate-Balance
+408.62,Credit,Fort Worth,Online,48,Engineer,159,1,2498.48,1,Older Moderate-Balance
+162.1,Debit,Baltimore,Branch,64,Doctor,221,1,9578.74,3,Senior High-Balance
+165.31,Debit,Boston,ATM,49,Doctor,28,1,7346.66,2,Mid-Career Growing
+267.48,Debit,Albuquerque,ATM,21,Student,159,2,811.8599999999997,0,Young Low-Balance
+856.9,Debit,New York,Branch,36,Engineer,150,1,8579.69,2,Mid-Career Growing
+271.22,Credit,Louisville,ATM,45,Doctor,87,1,6863.02,2,Mid-Career Growing
+307.68,Credit,Detroit,Online,75,Retired,162,1,2052.84,1,Older Moderate-Balance
+348.17,Debit,El Paso,ATM,21,Student,181,1,1887.84,0,Young Low-Balance
+557.78,Credit,Phoenix,Branch,26,Student,102,1,1289.48,0,Young Low-Balance
+325.6,Debit,Dallas,ATM,69,Doctor,88,1,13777.1,3,Senior High-Balance
+235.83,Credit,Memphis,Online,53,Engineer,169,1,4120.75,1,Older Moderate-Balance
+603.54,Debit,Albuquerque,Online,44,Doctor,26,1,10517.47,3,Senior High-Balance
+270.25,Debit,Tucson,ATM,31,Engineer,42,1,5414.97,2,Mid-Career Growing
+123.38,Debit,Sacramento,Online,59,Doctor,40,1,13542.41,3,Senior High-Balance
+577.12,Debit,Virginia Beach,ATM,39,Engineer,69,1,5265.88,2,Mid-Career Growing
+92.24,Debit,Philadelphia,Branch,60,Engineer,93,1,6937.48,1,Older Moderate-Balance
+856.21,Credit,Colorado Springs,Branch,33,Doctor,109,1,12690.79,3,Senior High-Balance
+251.54,Debit,Tucson,Branch,48,Doctor,177,1,254.75,0,Young Low-Balance
+28.629999999999995,Debit,San Diego,Branch,56,Retired,146,1,3382.91,1,Older Moderate-Balance
+185.97,Debit,Denver,Online,23,Student,19,1,1776.91,0,Young Low-Balance
+243.08,Credit,Jacksonville,Online,24,Student,93,1,131.25,0,Young Low-Balance
+12.180000000000009,Debit,New York,Branch,76,Retired,77,1,4909.24,1,Older Moderate-Balance
+232.12,Debit,Omaha,ATM,37,Engineer,51,1,6689.87,2,Mid-Career Growing
+198.62,Credit,Tucson,Branch,27,Student,84,1,1196.0699999999993,0,Young Low-Balance
